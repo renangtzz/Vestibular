@@ -43,7 +43,9 @@ src/
   app/
     (app)/                 telas com menu (exigem login)
       page.tsx             Painel: % de preparo, matérias, atalhos
-      materias/            lista, matéria (módulos por nível), módulo (10 aulas)
+      materias/            lista > matéria (módulos por nível) > módulo (10 aulas) > aula
+      materias/acoes.ts    marcar aula concluída, registrar tempo de estudo
+      modelo-de-aula/      mostra o formato padrão de aula (content/_modelo.mdx)
       exercicios/          placeholder → etapa 4
       cronograma/          placeholder → etapa 6
       configuracoes/       tema, pesos, sair
@@ -51,16 +53,22 @@ src/
     auth/confirmar/        destino do link de confirmação de e-mail
     manifest.ts            PWA (instalar no celular)
   components/              navegação, tema, peças de UI (Cartao, Barra, Anel, SeloNivel…)
-  data/curriculo.ts        FONTE ÚNICA do currículo (matérias, módulos, aulas)
+  data/curriculo.ts        FONTE ÚNICA do currículo (matérias, módulos, tipos de aula, navegação)
+  data/aulas/<materia>.ts  títulos das 940 aulas (10 por módulo)
+  data/conteudo.gerado.ts  GERADO: quais aulas já têm texto (npm run gerar-indice, roda sozinho no dev/build)
+  components/aula/         blocos das aulas (Destaque, Exemplo, Figura, MiniQuiz, Resumo, Cartoes) e botão de concluir
+  mdx-components.tsx       componentes liberados dentro dos .mdx
+  lib/progresso.ts         progresso do usuário nas aulas (lesson_progress)
   lib/
     supabase/              clientes do navegador, do servidor e do proxy
     ai/gemini.ts           acesso ao Gemini (servidor)
   proxy.ts                 renova a sessão e manda para /login quem não está logado
 supabase/migrations/
   0001_esquema.sql         tabelas, RLS, usuário único, permissões
-  0002_seed_curriculo.sql  GERADO: matérias e módulos (e aulas, quando existirem)
+  0002_seed_curriculo.sql  GERADO: matérias, módulos e as 940 aulas
+  0003_progresso_aulas.sql funções registrar_estudo e marcar_aula
 scripts/gerar-seed.ts      gera o 0002 a partir de src/data/curriculo.ts
-content/                   aulas em MDX (etapa 7): content/<materia>/mNN/aNN.mdx
+content/                   aulas em MDX (etapa 7): content/<materia>/mNN/aNN.mdx; formato em content/README.md e content/_modelo.mdx
 ```
 
 ## Banco de dados
@@ -104,9 +112,9 @@ o Site URL e os Redirect URLs precisam apontar para o domínio da Vercel
 
 | Etapa | Onde mexer | Observações |
 |---|---|---|
-| 2. Currículo | `src/data/curriculo.ts` (campo `aulas` de cada módulo), `npm run gerar-seed`, rodar o 0002 no Supabase; página da aula em `src/app/(app)/materias/[slug]/[modulo]/[aula]/` | A página do módulo já lista as aulas quando `aulas` existir. Aulas "Exercícios/Revisão/Simulado" usam `tipo` ≠ `conteudo` e viram atividades automáticas. |
-| 3. Interativos | `src/components/interativos/` | KaTeX, gráficos SVG/Canvas, three.js. Usados dentro do MDX das aulas. |
-| 4. Exercícios | `src/app/(app)/exercicios/`, tabelas `questions`, `quiz_sessions`, `attempts`, `question_reports` | Sorteio: 10/10/10 por dificuldade por aula, evitando questões vistas recentemente (`attempts_user_question_idx`). |
+| 2. Currículo (feita) | `src/data/aulas/`, `src/data/curriculo.ts`, página da aula em `src/app/(app)/materias/[slug]/[modulo]/[aula]/` | O tipo sai do título: começa com "Exercícios", "Revisão" ou "Simulado" → atividade automática; `aulasCobertas()` diz quais aulas de conteúdo cada atividade cobre (módulo, nível ou matéria). |
+| 3. Interativos | `src/components/interativos/`, registrar em `src/mdx-components.tsx` | KaTeX (`remark-math` + `rehype-katex` em `next.config.ts`, pelo nome, por causa do Turbopack), gráficos SVG/Canvas, three.js. |
+| 4. Exercícios | `src/app/(app)/exercicios/`, tabelas `questions`, `quiz_sessions`, `attempts`, `question_reports`; trocar os avisos "em breve" da página da aula por links | Atividades: `aulasCobertas(aula)`. Assuntos: `meta.assuntos` de cada .mdx = `questions.topic`. | Sorteio: 10/10/10 por dificuldade por aula, evitando questões vistas recentemente (`attempts_user_question_idx`). |
 | 5. % de preparo | Painel (`src/app/(app)/page.tsx`, `preparo` hoje é 0), `profiles.subject_weights` | Domínio por aula com pesos fácil 0,5 / médio 1 / difícil 1,5; decaimento após 30 dias. |
 | 6. Cronograma | `src/app/(app)/cronograma/`, tabelas `study_plans`, `plan_items` | Revisões 1, 7 e 30 dias depois. |
 | 7. Conteúdo | `content/<materia>/mNN/aNN.mdx`, inserts em `questions`, `src/lib/ai/gemini.ts` | Chave Gemini só como segredo. Plano gratuito tem limite diário: gerar em lotes. |
