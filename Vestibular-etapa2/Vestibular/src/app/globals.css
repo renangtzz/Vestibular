@@ -1,0 +1,165 @@
+@import "tailwindcss";
+
+/* ---------------------------------------------------------------
+   Tokens. Direção: painel noturno de engenharia, azul-prancheta
+   escuro com grade técnica sutil; verde, azul e roxo marcam os
+   três níveis de cada matéria. O tema claro redefine os mesmos tokens.
+   --------------------------------------------------------------- */
+:root,
+[data-theme="escuro"] {
+  --fundo: #0a0e16;
+  --superficie: #111723;
+  --superficie-2: #182031;
+  --borda: #243047;
+  --texto: #e7ecf5;
+  --texto-suave: #9aa6bd;
+  --texto-fraco: #6b7891;
+  --marca: #5b9bff;
+  --marca-texto: #06101f;
+  --grade: rgba(91, 155, 255, 0.05);
+
+  --nivel-1: #3ddc97;
+  --nivel-2: #4ea8ff;
+  --nivel-3: #b38cff;
+
+  --sucesso: #3ddc97;
+  --aviso: #ffc861;
+  --erro: #ff6b6b;
+  color-scheme: dark;
+}
+
+[data-theme="claro"] {
+  --fundo: #f4f6fa;
+  --superficie: #ffffff;
+  --superficie-2: #eef1f7;
+  --borda: #d8deea;
+  --texto: #121826;
+  --texto-suave: #4a556b;
+  --texto-fraco: #6b7487;
+  --marca: #1f5fd6;
+  --marca-texto: #ffffff;
+  --grade: rgba(31, 95, 214, 0.05);
+
+  --nivel-1: #0f8a5c;
+  --nivel-2: #1f6fd1;
+  --nivel-3: #7a4ad8;
+
+  --sucesso: #0f8a5c;
+  --aviso: #a86a00;
+  --erro: #c93030;
+  color-scheme: light;
+}
+
+@theme inline {
+  --color-fundo: var(--fundo);
+  --color-superficie: var(--superficie);
+  --color-superficie-2: var(--superficie-2);
+  --color-borda: var(--borda);
+  --color-texto: var(--texto);
+  --color-texto-suave: var(--texto-suave);
+  --color-texto-fraco: var(--texto-fraco);
+  --color-marca: var(--marca);
+  --color-marca-texto: var(--marca-texto);
+  --color-nivel-1: var(--nivel-1);
+  --color-nivel-2: var(--nivel-2);
+  --color-nivel-3: var(--nivel-3);
+  --color-sucesso: var(--sucesso);
+  --color-aviso: var(--aviso);
+  --color-erro: var(--erro);
+
+  --font-sans: var(--fonte-texto);
+  --font-titulo: var(--fonte-titulo);
+  --font-mono: var(--fonte-mono);
+
+  --radius-cartao: 12px;
+  --radius-controle: 8px;
+}
+
+html {
+  background: var(--fundo);
+}
+
+body {
+  background-color: var(--fundo);
+  background-image:
+    linear-gradient(var(--grade) 1px, transparent 1px),
+    linear-gradient(90deg, var(--grade) 1px, transparent 1px);
+  background-size: 32px 32px;
+  color: var(--texto);
+  font-family: var(--fonte-texto), system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+:focus-visible {
+  outline: 2px solid var(--marca);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0ms !important;
+    animation-duration: 0ms !important;
+  }
+}
+
+/* ---------------------------------------------------------------
+   Texto das aulas (MDX). Medida de leitura confortável, títulos
+   com respiro, tabelas e listas legíveis no celular.
+   --------------------------------------------------------------- */
+.aula-conteudo {
+  font-size: 1.0625rem;
+  line-height: 1.75;
+}
+.aula-conteudo > * + * { margin-top: 1rem; }
+.aula-conteudo h2 {
+  margin-top: 2.5rem;
+  font-family: var(--fonte-titulo), system-ui, sans-serif;
+  font-size: 1.5rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  line-height: 1.3;
+}
+.aula-conteudo h3 {
+  margin-top: 1.75rem;
+  font-family: var(--fonte-titulo), system-ui, sans-serif;
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+.aula-conteudo strong { color: var(--texto); font-weight: 600; }
+.aula-conteudo a { color: var(--marca); text-decoration: underline; text-underline-offset: 2px; }
+/* Só listas escritas em Markdown (sem class); componentes têm o próprio estilo. */
+.aula-conteudo ul:not([class]),
+.aula-bloco ul:not([class]) { list-style: disc; padding-left: 1.25rem; }
+.aula-conteudo ol:not([class]),
+.aula-bloco ol:not([class]) { list-style: decimal; padding-left: 1.25rem; }
+.aula-conteudo li + li,
+.aula-bloco li + li { margin-top: 0.25rem; }
+.aula-bloco > * + * { margin-top: 0.75rem; }
+.aula-conteudo code {
+  font-family: var(--fonte-mono), monospace;
+  font-size: 0.9em;
+  background: var(--superficie-2);
+  border-radius: 4px;
+  padding: 0.1em 0.35em;
+}
+.aula-conteudo table {
+  display: block;
+  max-width: 100%;
+  overflow-x: auto;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+}
+.aula-conteudo th,
+.aula-conteudo td {
+  border: 1px solid var(--borda);
+  padding: 0.5rem 0.75rem;
+  text-align: left;
+}
+.aula-conteudo th { background: var(--superficie-2); font-weight: 600; }
+.aula-conteudo blockquote {
+  border-left: 3px solid var(--borda);
+  padding-left: 1rem;
+  color: var(--texto-suave);
+}
