@@ -1,0 +1,53 @@
+{
+  "aula": "matematica-m01-a02",
+  "questoes": [
+    {
+      "dificuldade": "facil",
+      "assunto": "propriedades da adição",
+      "enunciado": "A propriedade que garante que $a + b = b + a$ chama-se:",
+      "alternativas": ["associativa", "comutativa", "elemento neutro", "distributiva", "fechamento"],
+      "correta": "B",
+      "explicacao": "**Comutativa**: a ordem das parcelas não altera a soma. A associativa trata do agrupamento: $(a + b) + c = a + (b + c)$."
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "algoritmo da adição",
+      "enunciado": "Qual é o valor de $2.478 + 1.356$?",
+      "alternativas": ["3.724", "3.834", "3.824", "3.734", "4.834"],
+      "correta": "B",
+      "explicacao": "Unidades: $8 + 6 = 14$ (fica 4, vai 1). Dezenas: $7 + 5 + 1 = 13$ (fica 3, vai 1). Centenas: $4 + 3 + 1 = 8$. Milhares: $2 + 1 = 3$. Resultado: $3.834$."
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "propriedades da adição",
+      "enunciado": "Para calcular $47 + 38 + 53$ de cabeça, é mais rápido fazer $(47 + 53) + 38 = 100 + 38$. Quais propriedades permitem essa troca?",
+      "alternativas": ["Só o elemento neutro", "Comutativa e associativa", "Distributiva", "Só o fechamento", "Nenhuma: o resultado muda"],
+      "correta": "B",
+      "explicacao": "Trocamos a ordem de 38 e 53 (**comutativa**) e reagrupamos as parcelas (**associativa**). O resultado não muda: $138$."
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "problemas de adição",
+      "enunciado": "Uma obra recebeu 1.250 kg de aço na segunda-feira, 875 kg na terça e 2.430 kg na quarta. Qual foi o total recebido?",
+      "alternativas": ["4.455 kg", "4.555 kg", "4.545 kg", "3.555 kg", "4.655 kg"],
+      "correta": "B",
+      "explicacao": "$1.250 + 875 = 2.125$ e $2.125 + 2.430 = 4.555$ kg."
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "soma de sequências",
+      "enunciado": "Qual é a soma de todos os números naturais de 1 a 100?",
+      "alternativas": ["5.000", "5.050", "5.100", "10.100", "4.950"],
+      "correta": "B",
+      "explicacao": "Truque de Gauss: some o primeiro com o último ($1 + 100 = 101$), o segundo com o penúltimo ($2 + 99 = 101$) e assim por diante. São 50 pares de 101: $50 \\cdot 101 = 5.050$."
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "variação da soma",
+      "enunciado": "Numa adição de três parcelas, a primeira aumenta 35 unidades, a segunda diminui 12 e a terceira aumenta 7. O que acontece com a soma?",
+      "alternativas": ["Aumenta 54", "Aumenta 30", "Diminui 30", "Aumenta 16", "Não muda"],
+      "correta": "B",
+      "explicacao": "A soma varia o mesmo que a soma das variações: $+35 - 12 + 7 = +30$."
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "aula": "fisica-m02-a03",
+  "questoes": [
+    { "dificuldade": "facil", "assunto": "velocidade média", "enunciado": "Um carro percorre 150 km em 2 h. Qual é a sua velocidade média?", "alternativas": ["300 km/h", "75 km/h", "152 km/h", "148 km/h", "50 km/h"], "correta": "B", "explicacao": "$v_m = \\dfrac{\\Delta s}{\\Delta t} = \\dfrac{150}{2} = 75\\ \\text{km/h}$." },
+    { "dificuldade": "medio", "assunto": "conversão de unidades", "enunciado": "Quanto vale 72 km/h em m/s?", "alternativas": ["7,2 m/s", "20 m/s", "259,2 m/s", "72 m/s", "2 m/s"], "correta": "B", "explicacao": "De km/h para m/s, divida por 3,6: $72 \\div 3{,}6 = 20\\ \\text{m/s}$." },
+    { "dificuldade": "dificil", "assunto": "velocidade média", "enunciado": "Um caminhão faz a primeira metade de um trajeto a 60 km/h e a segunda metade a 40 km/h. Qual é a velocidade média no trajeto todo?", "alternativas": ["50 km/h", "48 km/h", "45 km/h", "52 km/h", "100 km/h"], "correta": "B", "explicacao": "Não é a média simples (50). Se cada metade tem $d$, os tempos são $\\dfrac{d}{60}$ e $\\dfrac{d}{40}$. $v_m = \\dfrac{2d}{\\frac{d}{60} + \\frac{d}{40}} = \\dfrac{2 \\cdot 60 \\cdot 40}{60 + 40} = 48\\ \\text{km/h}$. O caminhão passa mais tempo no trecho lento." }
+  ]
+}

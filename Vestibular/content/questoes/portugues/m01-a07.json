@@ -1,0 +1,8 @@
+{
+  "aula": "portugues-m01-a07",
+  "questoes": [
+    { "dificuldade": "facil", "assunto": "proparoxítonas", "enunciado": "Qual palavra é acentuada por ser **proparoxítona**?", "alternativas": ["café", "lâmpada", "caráter", "herói", "saúde"], "correta": "B", "explicacao": "Em *lâm-pa-da* a sílaba tônica é a antepenúltima: proparoxítona. **Todas** as proparoxítonas são acentuadas." },
+    { "dificuldade": "medio", "assunto": "Novo Acordo Ortográfico", "enunciado": "Assinale a alternativa em que **todas** as palavras estão grafadas corretamente, segundo o Novo Acordo Ortográfico:", "alternativas": ["ideia, herói, chapéu", "idéia, herói, chapéu", "ideia, heroi, chapéu", "ideia, herói, chapeu", "idéia, heroi, chapeu"], "correta": "A", "explicacao": "O acordo tirou o acento dos ditongos abertos *ei* e *oi* nas **paroxítonas** (ideia, jiboia). Nas **oxítonas** e monossílabos ele continua: herói, chapéu, céu." },
+    { "dificuldade": "dificil", "assunto": "hiatos", "enunciado": "As palavras *saúde* e *baú* são acentuadas pela mesma regra. Qual é ela?", "alternativas": ["Oxítonas terminadas em u", "I e u tônicos de hiato, sozinhos na sílaba ou seguidos de s", "Paroxítonas terminadas em ditongo", "Proparoxítonas", "Acento diferencial"], "correta": "B", "explicacao": "Em *sa-ú-de* e *ba-ú*, o **u tônico** forma hiato com a vogal anterior e fica sozinho na sílaba. Oxítonas terminadas em *u* não levam acento por si (urubu, caju), então *baú* é acentuada pela regra do hiato." }
+  ]
+}

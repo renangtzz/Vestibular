@@ -1,0 +1,8 @@
+{
+  "aula": "quimica-m01-a02",
+  "questoes": [
+    { "dificuldade": "facil", "assunto": "propriedades gerais", "enunciado": "Qual das propriedades abaixo é uma propriedade **geral** da matéria, isto é, vale para qualquer material?", "alternativas": ["Cor", "Massa", "Ponto de fusão", "Densidade", "Sabor"], "correta": "B", "explicacao": "Massa, volume, inércia e impenetrabilidade valem para toda matéria. Cor, ponto de fusão e densidade são **específicas**: ajudam a identificar cada material." },
+    { "dificuldade": "medio", "assunto": "densidade", "enunciado": "Um bloco de 540 g ocupa 200 cm³. Qual é a sua densidade?", "alternativas": ["0,37 g/cm³", "2,7 g/cm³", "27 g/cm³", "1,08 g/cm³", "5,4 g/cm³"], "correta": "B", "explicacao": "$d = \\dfrac{m}{V} = \\dfrac{540\\ \\text{g}}{200\\ \\text{cm}^3} = 2{,}7\\ \\text{g/cm}^3$, a densidade do alumínio." },
+    { "dificuldade": "dificil", "assunto": "densidade", "enunciado": "Um cubo de concreto tem aresta de 0,5 m e densidade de 2.400 kg/m³. Qual é a sua massa?", "alternativas": ["1.200 kg", "600 kg", "300 kg", "4.800 kg", "150 kg"], "correta": "C", "explicacao": "Volume: $V = 0{,}5^3 = 0{,}125\\ \\text{m}^3$. Massa: $m = d \\cdot V = 2.400 \\cdot 0{,}125 = 300\\ \\text{kg}$. A resposta 1.200 kg aparece quem usa $0{,}5$ em vez de $0{,}5^3$." }
+  ]
+}

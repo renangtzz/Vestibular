@@ -1,0 +1,8 @@
+{
+  "aula": "fisica-m02-a04",
+  "questoes": [
+    { "dificuldade": "facil", "assunto": "características do MU", "enunciado": "No movimento uniforme (MU), a velocidade:", "alternativas": ["Aumenta com o tempo", "Diminui com o tempo", "É constante e diferente de zero", "É sempre zero", "Muda de sentido a cada instante"], "correta": "C", "explicacao": "No MU o corpo percorre **distâncias iguais em tempos iguais**: a velocidade é constante (e não nula), e a aceleração é zero." },
+    { "dificuldade": "medio", "assunto": "função horária do MU", "enunciado": "A posição de um corpo é dada por $s = 10 + 5t$ (unidades do SI). Qual é a posição em $t = 4\\ \\text{s}$?", "alternativas": ["20 m", "30 m", "50 m", "14 m", "60 m"], "correta": "B", "explicacao": "$s = 10 + 5 \\cdot 4 = 10 + 20 = 30\\ \\text{m}$. Na função $s = s_0 + vt$, a posição inicial é 10 m e a velocidade é 5 m/s." },
+    { "dificuldade": "dificil", "assunto": "encontro de móveis", "enunciado": "Dois carros estão a 300 m um do outro e andam um em direção ao outro, um a 20 m/s e o outro a 10 m/s. Em quanto tempo se encontram?", "alternativas": ["30 s", "15 s", "10 s", "20 s", "5 s"], "correta": "C", "explicacao": "Em sentidos opostos, as velocidades se somam (velocidade relativa): $20 + 10 = 30\\ \\text{m/s}$. Tempo: $\\dfrac{300}{30} = 10\\ \\text{s}$." }
+  ]
+}

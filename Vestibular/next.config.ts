@@ -17,11 +17,11 @@ const nextConfig: NextConfig = {
 };
 
 // Com Turbopack, plugins remark/rehype são passados pelo nome (string).
-// Etapa 3 acrescenta "remark-math" e "rehype-katex" para fórmulas.
+// Fórmulas nas aulas: $x^2$ no meio do texto e $$ ... $$ em bloco (KaTeX).
 const withMDX = createMDX({
   options: {
-    remarkPlugins: ["remark-gfm"],
-    rehypePlugins: [],
+    remarkPlugins: ["remark-gfm", "remark-math"],
+    rehypePlugins: [["rehype-katex", { strict: false, throwOnError: false }]],
   },
 });
 

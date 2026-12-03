@@ -15,6 +15,7 @@ import { CONTEUDO } from "@/data/conteudo.gerado";
 import { Cartao, SeloNivel } from "@/components/ui";
 import { ChipTipo, IconeTipo } from "@/components/aula/tipo";
 import { BotaoConcluir, RegistroEstudo } from "@/components/aula/controles";
+import { IniciarExercicios } from "@/components/exercicios/iniciar";
 import type { MetaAula } from "@/components/aula/tipos";
 import { getUsuario } from "@/lib/supabase/server";
 import { progressoDe } from "@/lib/progresso";
@@ -75,16 +76,23 @@ export default async function PaginaAula({ params }: { params: Params }) {
         )}
       </div>
 
+      {a.tipo === "conteudo" && (
+        <Cartao className="mt-12">
+          <h2 className="flex items-center gap-2 font-titulo text-lg font-semibold">
+            <IconeTipo tipo="exercicios" size={18} className="text-marca" /> Exercícios desta aula
+          </h2>
+          <p className="mb-5 mt-1 text-sm text-texto-suave">
+            Múltipla escolha sorteada do banco desta aula. Cada tentativa traz questões diferentes e mostra a explicação de cada resposta.
+          </p>
+          <IniciarExercicios modo="aula" aula={atual.id} />
+        </Cartao>
+      )}
+
       <footer className="mt-12 flex flex-col gap-8 border-t border-borda pt-8">
         <div className="flex flex-col gap-4 sm:flex-row sm:items-start sm:justify-between">
           <Suspense fallback={<div className="h-12 w-56 animate-pulse rounded-controle bg-superficie-2" />}>
             <Conclusao id={atual.id} />
           </Suspense>
-          {a.tipo === "conteudo" && (
-            <span className="inline-flex h-12 items-center gap-2 rounded-controle border border-borda px-4 text-sm text-texto-suave" title="O motor de exercícios chega na etapa 4">
-              <IconeTipo tipo="exercicios" /> Exercícios desta aula: em breve
-            </span>
-          )}
         </div>
         <nav aria-label="Navegação entre aulas" className="grid gap-3 sm:grid-cols-2">
           {anterior ? <LinkVizinha a={anterior} lado="anterior" /> : <span />}
@@ -160,8 +168,8 @@ function EmProducao() {
 
 const TEXTO_ATIVIDADE = {
   exercicios: "Lista de exercícios de múltipla escolha sorteada das aulas abaixo. Você escolhe a dificuldade, e cada tentativa traz questões diferentes.",
-  revisao: "Revisão automática: resumo das aulas abaixo e uma lista mista de questões, com prioridade para o que você mais errou.",
-  simulado: "Simulado cronometrado com questões das aulas abaixo, no estilo da prova da UFRGS. Ao final, você vê o resultado por assunto.",
+  revisao: "Revisão automática: uma lista mista das aulas abaixo que começa pelas questões que você errou e completa com questões novas.",
+  simulado: "Simulado cronometrado (3 minutos por questão) com questões das aulas abaixo, misturando as três dificuldades, no estilo da prova da UFRGS. A correção aparece só no final, com o resultado por assunto.",
 } as const;
 
 function Atividade({ atual }: { atual: AulaCompleta }) {
@@ -178,9 +186,9 @@ function Atividade({ atual }: { atual: AulaCompleta }) {
           Cobre {cobertas.length} aula{cobertas.length === 1 ? "" : "s"}
           {porModulo.size > 1 ? ` de ${porModulo.size} módulos` : ""}
         </p>
-        <span className="mt-5 inline-flex h-12 items-center gap-2 rounded-controle border border-borda px-5 text-sm text-texto-suave">
-          <IconeTipo tipo={tipo} /> O motor de exercícios chega na etapa 4
-        </span>
+        <div className="mt-6">
+          <IniciarExercicios modo={tipo === "exercicios" ? "lista" : tipo} aula={atual.id} />
+        </div>
       </Cartao>
       <section aria-labelledby="cobertas">
         <h2 id="cobertas" className="mb-3 font-titulo text-lg font-semibold">Aulas cobertas</h2>

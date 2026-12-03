@@ -163,3 +163,56 @@ body {
   padding-left: 1rem;
   color: var(--texto-suave);
 }
+
+/* ---------------------------------------------------------------
+   Componentes interativos (src/components/interativos).
+   --------------------------------------------------------------- */
+.aula-conteudo > .interativo { margin-top: 1.5rem; margin-bottom: 1.5rem; }
+.interativo { font-size: 1rem; line-height: 1.5; }
+
+/* Controle deslizante com a cor da marca (ou --cor-deslizante). */
+.deslizante {
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+  --c: var(--cor-deslizante, var(--marca));
+}
+.deslizante::-webkit-slider-runnable-track {
+  height: 4px;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--c) 30%, var(--borda));
+}
+.deslizante::-moz-range-track {
+  height: 4px;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--c) 30%, var(--borda));
+}
+.deslizante::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 20px;
+  height: 20px;
+  margin-top: -8px;
+  border-radius: 50%;
+  background: var(--c);
+  border: 3px solid var(--superficie);
+  box-shadow: 0 0 0 1px var(--c);
+}
+.deslizante::-moz-range-thumb {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: var(--c);
+  border: 3px solid var(--superficie);
+  box-shadow: 0 0 0 1px var(--c);
+}
+
+/* Cartões que viram em 3D. */
+.cartao-3d { perspective: 1000px; }
+.cartao-giro { transform-style: preserve-3d; transition: transform 0.45s ease; display: grid; }
+.cartao-giro.virado { transform: rotateY(180deg); }
+.cartao-face { grid-area: 1 / 1; backface-visibility: hidden; -webkit-backface-visibility: hidden; }
+.cartao-verso { transform: rotateY(180deg); }
+
+/* Fórmulas (KaTeX): rolagem lateral em fórmulas longas no celular. */
+.aula-conteudo .katex-display { overflow-x: auto; overflow-y: hidden; padding: 0.25rem 0; }
+.aula-conteudo .katex { font-size: 1.08em; }

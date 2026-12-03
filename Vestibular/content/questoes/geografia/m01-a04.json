@@ -1,0 +1,8 @@
+{
+  "aula": "geografia-m01-a04",
+  "questoes": [
+    { "dificuldade": "facil", "assunto": "escala numérica", "enunciado": "Num mapa na escala 1:100.000, 1 cm no papel equivale a quanto na realidade?", "alternativas": ["100 m", "1 km", "10 km", "100 km", "10 m"], "correta": "B", "explicacao": "1 cm no mapa = 100.000 cm reais = 1.000 m = **1 km**." },
+    { "dificuldade": "medio", "assunto": "escala em plantas", "enunciado": "Numa planta baixa na escala 1:50, uma parede mede 8 cm. Qual é o comprimento real da parede?", "alternativas": ["40 cm", "4 m", "40 m", "0,4 m", "400 m"], "correta": "B", "explicacao": "$8 \\cdot 50 = 400\\ \\text{cm} = 4\\ \\text{m}$. A escala 1:50 é comum em plantas de arquitetura." },
+    { "dificuldade": "dificil", "assunto": "cálculo da escala", "enunciado": "Dois pontos distantes 12 km na realidade aparecem a 4 cm um do outro num mapa. Qual é a escala do mapa?", "alternativas": ["1:3.000", "1:30.000", "1:300.000", "1:3.000.000", "1:48.000"], "correta": "C", "explicacao": "Passe tudo para centímetros: $12\\ \\text{km} = 1.200.000\\ \\text{cm}$. Escala $= \\dfrac{4}{1.200.000} = \\dfrac{1}{300.000}$." }
+  ]
+}

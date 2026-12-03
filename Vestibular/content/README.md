@@ -15,8 +15,10 @@ Siga `content/_modelo.mdx` (visível no site em `/modelo-de-aula`):
 1. `export const meta = { objetivos, duracaoMin, assuntos, preRequisitos? }`.
    Os `assuntos` são os mesmos do campo `topic` das questões da aula.
 2. **Para que serve**, com um exemplo da Engenharia Civil (`<Destaque tipo="engenharia">`).
-3. Explicação em partes curtas, uma `##` por parte, com imagens (`<Figura>`)
-   e interativos (etapa 3).
+3. Explicação em partes curtas, uma `##` por parte, com fórmulas (`$...$` e
+   `$$...$$`), imagens (`<Figura>`) e interativos (`<Grafico>`, `<Mapa>`,
+   `<Molecula3D>`...). Lista completa e opções em `content/INTERATIVOS.md`;
+   exemplos ao vivo em `/interativos`. Meta: pelo menos um interativo por aula.
 4. Exemplos resolvidos (`<Exemplo titulo="...">`).
 5. Uma ou duas perguntas rápidas no meio (`<MiniQuiz>`).
 6. `<Resumo>` e `<Cartoes itens={[...]}>` no fim.

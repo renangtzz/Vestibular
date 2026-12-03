@@ -61,43 +61,5 @@ export function MiniQuiz({
   );
 }
 
-/**
- * Cartões de memorização no fim da aula: frente e verso, toque para virar.
- * <Cartoes itens={[{ frente: "...", verso: "..." }]} />
- */
-export function Cartoes({ itens }: { itens: { frente: string; verso: string }[] }) {
-  const [virados, setVirados] = useState<Set<number>>(new Set());
-  const virar = (i: number) =>
-    setVirados((v) => {
-      const n = new Set(v);
-      if (n.has(i)) n.delete(i);
-      else n.add(i);
-      return n;
-    });
-  return (
-    <section className="my-8" aria-label="Cartões de memorização">
-      <h2 className="font-titulo text-xl font-semibold">Cartões de memorização</h2>
-      <p className="mt-1 text-sm text-texto-suave">Tente lembrar a resposta antes de virar.</p>
-      <ul className="mt-4 grid gap-3 sm:grid-cols-2">
-        {itens.map((c, i) => {
-          const verso = virados.has(i);
-          return (
-            <li key={i}>
-              <button
-                type="button"
-                onClick={() => virar(i)}
-                aria-pressed={verso}
-                className={`flex min-h-28 w-full flex-col justify-between gap-3 rounded-cartao border p-4 text-left transition-colors duration-150 ${
-                  verso ? "border-marca bg-superficie-2" : "border-borda bg-superficie hover:border-marca"
-                }`}
-              >
-                <span className="font-mono text-xs uppercase tracking-wider text-texto-fraco">{verso ? "Resposta" : `Cartão ${i + 1}`}</span>
-                <span className={verso ? "text-texto" : "font-medium"}>{verso ? c.verso : c.frente}</span>
-              </button>
-            </li>
-          );
-        })}
-      </ul>
-    </section>
-  );
-}
+// Cartões de memorização: agora em src/components/interativos/geral.tsx (etapa 3).
+export { Cartoes } from "@/components/interativos/geral";

@@ -1,0 +1,8 @@
+{
+  "aula": "historia-m01-a03",
+  "questoes": [
+    { "dificuldade": "facil", "assunto": "conceito de fonte", "enunciado": "Fontes históricas são:", "alternativas": ["Apenas documentos escritos oficiais", "Quaisquer vestígios da ação humana que ajudam a entender o passado", "Somente livros escritos por historiadores", "Apenas objetos guardados em museus", "Somente relatos orais"], "correta": "B", "explicacao": "Documentos, fotos, construções, ferramentas, músicas e depoimentos: **tudo que o ser humano produziu** pode servir de fonte." },
+    { "dificuldade": "medio", "assunto": "tipos de fonte", "enunciado": "Uma fotografia de 1920 mostrando uma obra no centro de Porto Alegre é uma fonte:", "alternativas": ["Primária iconográfica", "Secundária escrita", "Oral", "Primária escrita", "Não pode ser usada como fonte"], "correta": "A", "explicacao": "É **primária** porque foi produzida na própria época estudada, e **iconográfica** porque é uma imagem." },
+    { "dificuldade": "dificil", "assunto": "crítica das fontes", "enunciado": "Ao analisar uma carta escrita por um governador colonial, o historiador deve principalmente:", "alternativas": ["Aceitar tudo como verdade, pois é documento oficial", "Descartá-la, por ser parcial", "Considerar quem escreveu, para quem, quando e com que interesse, cruzando com outras fontes", "Usá-la só se houver uma foto do fato", "Compará-la apenas com livros didáticos"], "correta": "C", "explicacao": "Toda fonte tem um ponto de vista. A **crítica das fontes** pergunta autor, destinatário, data e intenção, e confronta o documento com outros vestígios." }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "aula": "quimica-m01-a04",
+  "questoes": [
+    { "dificuldade": "facil", "assunto": "substâncias simples e compostas", "enunciado": "Qual das opções é uma substância **composta**?", "alternativas": ["$\\mathrm{O_2}$", "$\\mathrm{H_2O}$", "$\\mathrm{N_2}$", "$\\mathrm{Fe}$", "$\\mathrm{O_3}$"], "correta": "B", "explicacao": "Substância composta é formada por **mais de um elemento**. A água tem hidrogênio e oxigênio. As outras têm um elemento só (substâncias simples)." },
+    { "dificuldade": "medio", "assunto": "misturas homogêneas e heterogêneas", "enunciado": "Água e óleo formam uma mistura:", "alternativas": ["Homogênea, com 1 fase", "Heterogênea, com 2 fases", "Homogênea, com 2 fases", "Heterogênea, com 1 fase", "Que é uma substância pura"], "correta": "B", "explicacao": "Óleo e água não se misturam: dá para ver duas camadas, ou seja, **duas fases**. Mistura com mais de uma fase é heterogênea." },
+    { "dificuldade": "dificil", "assunto": "misturas homogêneas e heterogêneas", "enunciado": "O concreto fresco (cimento, areia, brita e água) é melhor classificado como:", "alternativas": ["Substância composta", "Mistura homogênea", "Mistura heterogênea", "Substância simples", "Solução verdadeira"], "correta": "C", "explicacao": "Dá para distinguir a brita e os grãos de areia a olho nu: há várias fases. É uma **mistura heterogênea**, por isso precisa ser bem misturado e vibrado para ficar uniforme na obra." }
+  ]
+}

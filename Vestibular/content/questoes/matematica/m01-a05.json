@@ -1,0 +1,53 @@
+{
+  "aula": "matematica-m01-a05",
+  "questoes": [
+    {
+      "dificuldade": "facil",
+      "assunto": "divisão exata",
+      "enunciado": "Qual é o quociente de $144 \\div 12$?",
+      "alternativas": ["11", "12", "13", "14", "1,2"],
+      "correta": "B",
+      "explicacao": "$12 \\cdot 12 = 144$, então $144 \\div 12 = 12$."
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "resto da divisão",
+      "enunciado": "Na divisão de 47 por 5, o resto é:",
+      "alternativas": ["9", "7", "2", "5", "0"],
+      "correta": "C",
+      "explicacao": "$5 \\cdot 9 = 45$ e $47 - 45 = 2$. Quociente 9, resto 2."
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "relação fundamental da divisão",
+      "enunciado": "Numa divisão, o divisor é 8, o quociente é 15 e o resto é 6. Qual é o dividendo?",
+      "alternativas": ["120", "126", "114", "129", "134"],
+      "correta": "B",
+      "explicacao": "Relação fundamental: dividendo = divisor · quociente + resto. $8 \\cdot 15 + 6 = 126$."
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "problemas de divisão",
+      "enunciado": "Uma laje precisa de 250 sacos de cimento, e um caminhão leva no máximo 36 sacos por viagem. Quantas viagens são necessárias, no mínimo?",
+      "alternativas": ["6", "7", "8", "6,9", "9"],
+      "correta": "B",
+      "explicacao": "$250 \\div 36$ dá quociente 6 e resto 34. Seis viagens levam 216 sacos; os 34 que sobram exigem mais uma. Total: **7 viagens**. Em problemas assim, o resto obriga a arredondar para cima."
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "resto da divisão",
+      "enunciado": "Qual é o maior resto possível numa divisão de números naturais por 13?",
+      "alternativas": ["13", "12", "1", "6", "0"],
+      "correta": "B",
+      "explicacao": "O resto é sempre menor que o divisor. Se o resto fosse 13 ou mais, caberia mais uma vez o 13 no quociente. Logo o maior resto é $12$."
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "relação fundamental da divisão",
+      "enunciado": "Ao dividir um número $N$ por 7, obtém-se quociente $q$ e resto 5. Qual é o resto da divisão de $N + 4$ por 7?",
+      "alternativas": ["9", "5", "4", "2", "0"],
+      "correta": "D",
+      "explicacao": "$N = 7q + 5$, então $N + 4 = 7q + 9 = 7q + 7 + 2 = 7(q + 1) + 2$. O resto é $2$."
+    }
+  ]
+}

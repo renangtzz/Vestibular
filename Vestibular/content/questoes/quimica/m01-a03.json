@@ -1,0 +1,8 @@
+{
+  "aula": "quimica-m01-a03",
+  "questoes": [
+    { "dificuldade": "facil", "assunto": "mudanças de estado", "enunciado": "A passagem do estado sólido para o líquido chama-se:", "alternativas": ["Fusão", "Solidificação", "Vaporização", "Condensação", "Sublimação"], "correta": "A", "explicacao": "Sólido → líquido é **fusão**. O caminho inverso (líquido → sólido) é a solidificação." },
+    { "dificuldade": "medio", "assunto": "pontos de fusão e ebulição", "enunciado": "Uma substância tem ponto de fusão de −20 °C e ponto de ebulição de 80 °C. A 25 °C ela está no estado:", "alternativas": ["Sólido", "Líquido", "Gasoso", "Sólido e líquido ao mesmo tempo", "Líquido e gasoso ao mesmo tempo"], "correta": "B", "explicacao": "25 °C está acima do ponto de fusão (já derreteu) e abaixo do ponto de ebulição (ainda não ferveu). Logo, **líquido**." },
+    { "dificuldade": "dificil", "assunto": "substâncias puras e misturas no aquecimento", "enunciado": "Ao aquecer água com sal até ferver, observa-se que a temperatura continua subindo lentamente durante a ebulição. Isso acontece porque:", "alternativas": ["A água pura também se comporta assim", "É uma mistura, e misturas comuns não têm ponto de ebulição constante", "O sal evapora antes da água", "A pressão dentro da panela aumenta", "O sal é sólido e absorve o calor"], "correta": "B", "explicacao": "Substâncias puras mudam de estado a temperatura constante (patamar no gráfico). Na mistura, conforme a água evapora o sal fica mais concentrado e a temperatura de ebulição sobe aos poucos." }
+  ]
+}
