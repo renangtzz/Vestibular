@@ -1,0 +1,170 @@
+{/*
+  CATÁLOGO DOS COMPONENTES INTERATIVOS (visível em /interativos).
+  Cada exemplo abaixo é exatamente o que se escreve numa aula .mdx.
+  Referência completa das opções: content/INTERATIVOS.md.
+*/}
+
+Esta página mostra todos os componentes interativos que as aulas podem usar. Cada um funciona no celular e no computador, nos temas escuro e claro.
+
+## Fórmulas
+
+Fórmula no meio do texto: a área do círculo é $A = \pi r^2$. Fórmula em destaque:
+
+$$
+x = \frac{-b \pm \sqrt{b^2 - 4ac}}{2a}
+$$
+
+## Matemática
+
+### Gráfico com controles
+
+<Grafico
+  titulo="Parábola: o papel de a, b e c"
+  funcoes={["a*x^2 + b*x + c"]}
+  parametros={[
+    { nome: "a", min: -3, max: 3, passo: 0.1, valor: 1 },
+    { nome: "b", min: -6, max: 6, passo: 0.5, valor: -2 },
+    { nome: "c", min: -6, max: 6, passo: 0.5, valor: -3 },
+  ]}
+  pontos={[{ x: "-b/(2a)", y: "c - b^2/(4a)", rotulo: "V" }]}
+  x={[-6, 6]}
+  y={[-8, 8]}
+  legenda="O sinal de a abre ou fecha a parábola; c é onde ela corta o eixo y."
+/>
+
+<Grafico
+  titulo="Exponencial × logaritmo"
+  funcoes={[{ expr: "2^x", rotulo: "2ˣ" }, { expr: "log2(x)", rotulo: "log₂ x" }, { expr: "x", rotulo: "y = x", tracejada: true }]}
+  x={[-4, 6]}
+  y={[-4, 6]}
+/>
+
+### Círculo trigonométrico
+
+<CirculoTrigonometrico angulo={30} />
+
+### Derivada como reta tangente
+
+<RetaTangente funcao="x^3/3 - x" x0={-1.5} x={[-3, 3]} y={[-3, 3]} secante mostrarDerivada />
+
+### Área sob a curva
+
+<AreaSobCurva funcao="x^2/2 + 1" a={0} b={3} x={[-1, 4]} y={[-1, 10]} retangulos={6} />
+
+### Sólidos geométricos 3D
+
+<Solido3D forma="cilindro" raio={1.2} altura={3} trocar={["cubo", "paralelepipedo", "prisma", "piramide", "cilindro", "cone", "tronco", "esfera"]} />
+
+## Física
+
+<PlanoInclinado angulo={30} massa={2} atrito={0.3} />
+
+<Projetil velocidade={20} angulo={45} />
+
+<Circuito tipo="serie" tensao={12} resistores={[10, 20, 30]} />
+
+<Onda amplitude={1} comprimento={4} frequencia={0.5} />
+
+<Onda titulo="Interferência" superposicao amplitude={0.8} comprimento={4} frequencia={0.4} />
+
+<Optica tipo="convergente" foco={10} distancia={25} />
+
+## Química
+
+<TabelaPeriodica selecionado="Fe" />
+
+<Molecula3D nome="agua" trocar={["agua", "co2", "metano", "amonia", "bf3", "pcl5", "sf6", "etanol", "benzeno", "cloreto-de-sodio"]} />
+
+<Balanceamento reagentes={["C3H8", "O2"]} produtos={["CO2", "H2O"]} />
+
+<Balanceamento titulo="Produção de ferro no alto-forno" reagentes={["Fe2O3", "CO"]} produtos={["Fe", "CO2"]} />
+
+<Equilibrio reacao="N₂O₄ ⇌ 2 NO₂" nomeA="N₂O₄" nomeB="NO₂" a={1} b={2} k1={0.8} k2={0.6} />
+
+## História
+
+<LinhaDoTempo
+  titulo="Rio Grande do Sul no século XIX"
+  eventos={[
+    { ano: 1807, titulo: "Criação da Capitania de São Pedro do Rio Grande do Sul", categoria: "RS" },
+    { ano: 1822, titulo: "Independência do Brasil", texto: "D. Pedro rompe com Portugal em 7 de setembro.", categoria: "Brasil" },
+    { ano: 1824, titulo: "Chegada dos imigrantes alemães a São Leopoldo", categoria: "RS" },
+    { ano: 1835, fim: 1845, titulo: "Revolução Farroupilha", texto: "Guerra dos estancieiros gaúchos contra o Império; termina com o Tratado de Ponche Verde.", categoria: "RS" },
+    { ano: 1840, fim: 1889, titulo: "Segundo Reinado", categoria: "Brasil" },
+    { ano: 1864, fim: 1870, titulo: "Guerra do Paraguai", categoria: "Brasil" },
+    { ano: 1875, titulo: "Chegada dos imigrantes italianos à Serra gaúcha", categoria: "RS" },
+    { ano: 1888, titulo: "Lei Áurea", categoria: "Brasil" },
+    { ano: 1889, titulo: "Proclamação da República", categoria: "Brasil" },
+    { ano: 1893, fim: 1895, titulo: "Revolução Federalista", categoria: "RS" },
+  ]}
+/>
+
+<Mapa
+  titulo="Primeira Guerra Mundial: alianças em 1914"
+  recorte="europa"
+  grupos={[
+    { nome: "Tríplice Entente", cor: "#4ea8ff", regioes: ["França", "Reino Unido", "Rússia", "Sérvia", "Bélgica"] },
+    { nome: "Impérios Centrais", cor: "#ff6b6b", regioes: ["Alemanha", "Áustria", "Hungria", "Turquia", "Bulgária"] },
+  ]}
+  marcadores={[{ lon: 18.41, lat: 43.86, rotulo: "Sarajevo", texto: "Assassinato do arquiduque Francisco Ferdinando (28/6/1914), estopim da guerra." }]}
+  legenda="Fronteiras atuais como referência: em 1914, Áustria e Hungria eram um só império."
+/>
+
+<Mapa
+  titulo="Grandes navegações"
+  recorte="atlantico"
+  rotas={[
+    { rotulo: "Bartolomeu Dias (1488)", cor: "#ffc861", pontos: [[-9.1, 38.7], [-19, 20], [-12, 0], [3, -20], [18.5, -34.4]] },
+    { rotulo: "Cabral (1500)", cor: "#3ddc97", pontos: [[-9.1, 38.7], [-20, 15], [-30, -5], [-39, -16.4]] },
+    { rotulo: "Colombo (1492)", cor: "#b38cff", pontos: [[-6.9, 37.2], [-17.3, 28.1], [-50, 25], [-74.5, 24]] },
+  ]}
+/>
+
+## Geografia
+
+<Mapa
+  titulo="IDH dos estados do Sul (2021)"
+  recorte="sul"
+  valores={{ RS: 0.771, SC: 0.792, PR: 0.769 }}
+  rotulosRegioes
+  credito="PNUD/IPEA/FJP, Atlas do Desenvolvimento Humano"
+/>
+
+<Climograma cidade="porto-alegre" comparar={["porto-alegre", "manaus", "brasilia", "petrolina", "londres", "moscou"]} />
+
+<PiramideEtaria />
+
+## Português
+
+<AnaliseSintatica
+  partes={[
+    { texto: "Os engenheiros da obra", funcao: "sujeito", nota: "Quem pratica a ação; núcleo: engenheiros." },
+    { texto: "entregaram", funcao: "verbo", nota: "Verbo transitivo direto e indireto." },
+    { texto: "o relatório", funcao: "objeto-direto", nota: "Entregaram o quê?" },
+    { texto: "à prefeitura", funcao: "objeto-indireto", nota: "Entregaram a quem? Com preposição (a + a = à)." },
+    { texto: "ontem", funcao: "adjunto-adverbial", nota: "Circunstância de tempo." },
+    { texto: "." },
+  ]}
+/>
+
+## Para todas as matérias
+
+<ImagemComPontos
+  titulo="Partes de uma ponte estaiada"
+  src="/aulas/geral/ponte-estaiada.svg"
+  alt="Desenho de uma ponte estaiada com mastro central"
+  credito="ilustração própria do site"
+  pontos={[
+    { x: 50, y: 10, titulo: "Mastro (torre)", texto: "Recebe a força dos estais e a leva até a fundação." },
+    { x: 30, y: 50, titulo: "Estais", texto: "Cabos de aço tracionados que sustentam o tabuleiro." },
+    { x: 12, y: 75, titulo: "Tabuleiro", texto: "A pista: trabalha à flexão entre os pontos de ancoragem." },
+    { x: 50, y: 96, titulo: "Fundação", texto: "Leva as cargas do mastro ao solo, abaixo do leito do rio." },
+  ]}
+/>
+
+<Cartoes itens={[
+  { frente: "Fórmula de Bhaskara", verso: "x = (−b ± √Δ) / 2a, com Δ = b² − 4ac" },
+  { frente: "2ª lei de Newton", verso: "F = m · a (força resultante)" },
+  { frente: "Equação de Gauss (óptica)", verso: "1/f = 1/p + 1/p′" },
+  { frente: "Ano da Revolução Farroupilha", verso: "1835 a 1845" },
+]} />

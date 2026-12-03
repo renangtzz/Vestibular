@@ -1,8 +1,10 @@
 import Link from "next/link";
+import { Suspense } from "react";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
 import { ChevronLeft } from "lucide-react";
-import { AULAS_POR_MODULO, MATERIAS, getMateria, type Nivel } from "@/data/curriculo";
+import { AULAS_POR_MODULO, MATERIAS, aulaId, getMateria, type Materia, type Modulo, type Nivel } from "@/data/curriculo";
+import { contarConcluidas, progressoDe, type ProgressoAula } from "@/lib/progresso";
 import { Barra, Cabecalho, SeloNivel, corNivel } from "@/components/ui";
 
 export function generateStaticParams() {
@@ -28,6 +30,24 @@ export default async function PaginaMateria({ params }: { params: Promise<{ slug
         titulo={materia.nome}
         descricao={`${materia.modulos.length} módulos, ${materia.modulos.length * AULAS_POR_MODULO} aulas. Peso de ${materia.peso}% no seu preparo geral.`}
       />
+      <Suspense fallback={<Niveis materia={materia} progresso={new Map()} />}>
+        <NiveisComProgresso materia={materia} />
+      </Suspense>
+    </>
+  );
+}
+
+async function NiveisComProgresso({ materia }: { materia: Materia }) {
+  return <Niveis materia={materia} progresso={await progressoDe(`${materia.slug}-`)} />;
+}
+
+function pctModulo(materia: Materia, m: Modulo, progresso: Map<string, ProgressoAula>) {
+  const ids = m.aulas.map((a) => aulaId(materia.slug, m.numero, a.numero));
+  return { feitas: contarConcluidas(progresso, ids), total: ids.length };
+}
+
+function Niveis({ materia, progresso }: { materia: Materia; progresso: Map<string, ProgressoAula> }) {
+  return (
       <div className="flex flex-col gap-10">
         {([1, 2, 3] as Nivel[]).map((nivel) => {
           const modulos = materia.modulos.filter((m) => m.nivel === nivel);
@@ -44,9 +64,16 @@ export default async function PaginaMateria({ params }: { params: Promise<{ slug
                       className="group flex h-full flex-col gap-3 rounded-cartao border border-borda bg-superficie p-4 transition-colors duration-150 hover:border-marca"
                       style={{ borderLeft: `3px solid ${corNivel(nivel)}` }}
                     >
-                      <span className="font-mono text-xs text-texto-fraco">Módulo {m.numero}</span>
+                      <span className="flex justify-between font-mono text-xs tabular-nums text-texto-fraco">
+                        <span>Módulo {m.numero}</span>
+                        <span>{pctModulo(materia, m, progresso).feitas}/{m.aulas.length}</span>
+                      </span>
                       <span className="font-medium group-hover:text-marca">{m.titulo}</span>
-                      <Barra valor={0} cor={corNivel(nivel)} rotulo={`Progresso no módulo ${m.numero}`} />
+                      <Barra
+                        valor={(pctModulo(materia, m, progresso).feitas / m.aulas.length) * 100}
+                        cor={corNivel(nivel)}
+                        rotulo={`Progresso no módulo ${m.numero}`}
+                      />
                     </Link>
                   </li>
                 ))}
@@ -55,6 +82,5 @@ export default async function PaginaMateria({ params }: { params: Promise<{ slug
           );
         })}
       </div>
-    </>
   );
 }

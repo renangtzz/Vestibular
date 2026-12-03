@@ -1,0 +1,8 @@
+{
+  "aula": "quimica-m01-a05",
+  "questoes": [
+    { "dificuldade": "facil", "assunto": "fenômenos químicos", "enunciado": "Qual destes é um fenômeno **químico**?", "alternativas": ["Gelo derretendo", "Ferro enferrujando", "Vidro quebrando", "Água evaporando", "Açúcar se dissolvendo na água"], "correta": "B", "explicacao": "Na ferrugem o ferro reage com oxigênio e água e forma uma **nova substância** (óxido de ferro). Os outros só mudam forma ou estado." },
+    { "dificuldade": "medio", "assunto": "evidências de reação", "enunciado": "Qual observação é evidência de uma transformação química?", "alternativas": ["Mudança de forma", "Mudança de estado físico", "Liberação de gás com formação de nova substância", "Dissolução de sal em água", "Moagem de uma rocha"], "correta": "C", "explicacao": "Formação de gás, mudança de cor, liberação de luz ou calor e formação de precipitado indicam que **novas substâncias** surgiram." },
+    { "dificuldade": "dificil", "assunto": "fenômenos químicos", "enunciado": "A pega (endurecimento) do cimento depois de misturado com água é um fenômeno:", "alternativas": ["Físico, porque só muda de estado", "Químico, porque reações de hidratação formam novas substâncias", "Físico, porque a água apenas evapora", "Químico, porque o cimento derrete", "Nem físico nem químico"], "correta": "B", "explicacao": "Os componentes do cimento **reagem** com a água (hidratação) e formam cristais novos, que dão a resistência. Não é secagem: por isso o concreto precisa ficar úmido (cura) nos primeiros dias." }
+  ]
+}

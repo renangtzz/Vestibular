@@ -1,0 +1,59 @@
+{
+  "aula": "matematica-m01-a07",
+  "questoes": [
+    {
+      "dificuldade": "facil",
+      "assunto": "ordem das operações",
+      "enunciado": "Qual é o valor de $20 - 4 \\cdot 3$?",
+      "alternativas": ["48", "8", "12", "4", "52"],
+      "correta": "B",
+      "explicacao": "A multiplicação vem antes da subtração: $4 \\cdot 3 = 12$ e $20 - 12 = 8$. Fazer $20 - 4 = 16$ primeiro levaria ao erro 48."
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "parênteses",
+      "enunciado": "Qual é o valor de $(15 + 5) \\div 4$?",
+      "alternativas": ["5", "16,25", "20", "4", "10"],
+      "correta": "A",
+      "explicacao": "Primeiro o que está entre parênteses: $15 + 5 = 20$. Depois $20 \\div 4 = 5$."
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "potências em expressões",
+      "enunciado": "Qual é o valor de $3 + 2 \\cdot (8 - 3)^2$?",
+      "alternativas": ["125", "53", "103", "28", "63"],
+      "correta": "B",
+      "explicacao": "Parênteses: $8 - 3 = 5$. Potência: $5^2 = 25$. Multiplicação: $2 \\cdot 25 = 50$. Soma: $3 + 50 = 53$."
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "parênteses, colchetes e chaves",
+      "enunciado": "Qual é o valor de $\\{2 \\cdot [10 - (3 + 1)]\\} \\div 3$?",
+      "alternativas": ["4", "12", "6", "2", "8"],
+      "correta": "A",
+      "explicacao": "De dentro para fora: $(3 + 1) = 4$; $[10 - 4] = 6$; $\\{2 \\cdot 6\\} = 12$; $12 \\div 3 = 4$."
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "ordem das operações",
+      "enunciado": "Qual é o valor de $48 \\div 4 \\cdot 2 - 3^2 + 1$?",
+      "alternativas": ["7", "16", "−2", "22", "34"],
+      "correta": "B",
+      "explicacao": "Potência primeiro: $3^2 = 9$. Divisão e multiplicação têm a mesma prioridade e são feitas **da esquerda para a direita**: $48 \\div 4 = 12$, $12 \\cdot 2 = 24$. Depois $24 - 9 + 1 = 16$. Quem faz $4 \\cdot 2$ antes chega a 7, que está errado."
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "montar expressões",
+      "enunciado": "Um pedreiro comprou 3 caixas com 24 pisos cada e 5 pacotes com 12 pisos cada. Usou 50 pisos. Qual expressão calcula quantos sobraram, e qual o resultado?",
+      "alternativas": [
+        "$3 \\cdot 24 + 5 \\cdot 12 - 50 = 82$",
+        "$3 + 24 \\cdot 5 + 12 - 50 = 85$",
+        "$(3 \\cdot 24 + 5) \\cdot 12 - 50 = 874$",
+        "$3 \\cdot 24 + 5 \\cdot 12 + 50 = 182$",
+        "$3 \\cdot 24 + 5 \\cdot (12 - 50) = -118$"
+      ],
+      "correta": "A",
+      "explicacao": "Total comprado: $3 \\cdot 24 = 72$ mais $5 \\cdot 12 = 60$, ou seja, 132 pisos. Tirando os 50 usados: $132 - 50 = 82$."
+    }
+  ]
+}

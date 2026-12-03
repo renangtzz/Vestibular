@@ -1,0 +1,87 @@
+export const meta = {
+  objetivos: [
+    "Reconhecer quando duas grandezas são diretamente proporcionais",
+    "Montar e resolver uma regra de três simples",
+    "Usar a regra de três para estimar material de obra",
+  ],
+  duracaoMin: 20,
+  assuntos: ["grandezas diretamente proporcionais", "regra de três simples"],
+  preRequisitos: ["matematica-m02-a08"],
+};
+
+{/*
+  MODELO DO FORMATO PADRÃO DE AULA. Copie este arquivo para
+  content/<materia>/mNN/aNN.mdx e troque o texto. Ordem das seções:
+  1. meta (acima)  2. Para que serve  3. Explicação em partes curtas (## por parte)
+  4. Exemplos resolvidos  5. Perguntas rápidas no meio  6. Resumo  7. Cartões.
+  Componentes disponíveis sem import: Destaque, Exemplo, Figura, MiniQuiz,
+  Resumo, Cartoes e os interativos (lista em content/INTERATIVOS.md).
+  Fórmulas: $...$ no texto e $$...$$ em bloco.
+*/}
+
+## Para que serve
+
+Numa obra, quase tudo é proporcional: se 1 m³ de concreto leva 7 sacos de cimento, 3 m³ levam 21. A regra de três é a ferramenta que transforma essa ideia em conta.
+
+<Destaque tipo="engenharia">
+Orçamento de obra, consumo de material por metro quadrado e conversão de escalas de planta usam regra de três o tempo todo.
+</Destaque>
+
+## Grandezas diretamente proporcionais
+
+Duas grandezas são **diretamente proporcionais** quando, ao multiplicar uma por um número, a outra fica multiplicada pelo mesmo número.
+
+| Concreto (m³) | Cimento (sacos) |
+| --- | --- |
+| 1 | 7 |
+| 2 | 14 |
+| 3 | 21 |
+
+<MiniQuiz
+  pergunta="Se 2 m³ de concreto levam 14 sacos, quantos sacos levam 5 m³?"
+  alternativas={["28", "35", "70", "10"]}
+  correta={1}
+  explicacao="Cada m³ leva 7 sacos, então 5 m³ levam 5 × 7 = 35 sacos."
+/>
+
+No gráfico, grandezas diretamente proporcionais formam uma reta que passa pela origem: $y = k \cdot x$, em que $k$ é a constante de proporcionalidade. Mova $k$ e veja.
+
+<Grafico
+  titulo="Sacos de cimento × volume de concreto"
+  funcoes={[{ expr: "k*x", rotulo: "sacos = k · volume" }]}
+  parametros={[{ nome: "k", rotulo: "k (sacos por m³)", min: 4, max: 10, passo: 0.5, valor: 7 }]}
+  pontos={[{ x: 3, y: "3k", rotulo: "3 m³" }]}
+  x={[0, 6]}
+  y={[0, 60]}
+  rotuloX="m³"
+  rotuloY="sacos"
+/>
+
+## Montando a regra de três
+
+Escreva as grandezas em colunas, coloque o valor desconhecido como x e multiplique cruzado.
+
+<Exemplo titulo="Um piso de 40 m² usa 46 caixas de cerâmica. Quantas caixas para 70 m²?">
+40 está para 46 assim como 70 está para x.
+
+$$
+\frac{40}{46} = \frac{70}{x} \quad\Rightarrow\quad 40x = 46 \cdot 70 \quad\Rightarrow\quad x = \frac{3220}{40} = 80{,}5
+$$
+
+Arredondando para cima: **81 caixas**.
+</Exemplo>
+
+<Destaque tipo="atencao">
+Material de obra se arredonda sempre para cima: meia caixa não se compra.
+</Destaque>
+
+<Resumo>
+- Grandezas diretamente proporcionais crescem na mesma razão.
+- Na regra de três, monte as colunas e multiplique cruzado.
+- Em obra, arredonde quantidades de material para cima.
+</Resumo>
+
+<Cartoes itens={[
+  { frente: "O que são grandezas diretamente proporcionais?", verso: "Quando uma é multiplicada por k, a outra também é multiplicada por k." },
+  { frente: "Como resolver a regra de três simples?", verso: "Montar as colunas e multiplicar cruzado." },
+]} />

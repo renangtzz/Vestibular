@@ -1,0 +1,53 @@
+{
+  "aula": "matematica-m01-a01",
+  "questoes": [
+    {
+      "dificuldade": "facil",
+      "assunto": "valor posicional",
+      "enunciado": "No número 4.725, qual é o valor posicional do algarismo 7?",
+      "alternativas": ["7", "70", "700", "7.000", "725"],
+      "correta": "C",
+      "explicacao": "O 7 está na casa das **centenas** (terceira posição da direita para a esquerda). Valor posicional = $7 \\cdot 100 = 700$."
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "sucessor e antecessor",
+      "enunciado": "Qual é o sucessor de 999?",
+      "alternativas": ["998", "1.000", "9.991", "1.001", "990"],
+      "correta": "B",
+      "explicacao": "O sucessor de um número natural $n$ é $n + 1$. Logo, $999 + 1 = 1.000$."
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "contagem de naturais",
+      "enunciado": "Quantos números naturais existem de 15 até 84, incluindo os dois?",
+      "alternativas": ["68", "69", "70", "71", "84"],
+      "correta": "C",
+      "explicacao": "De $a$ até $b$, incluindo os extremos, há $b - a + 1$ números: $84 - 15 + 1 = 70$. O erro comum é fazer só $84 - 15 = 69$ e esquecer um dos extremos."
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "forma decomposta",
+      "enunciado": "O número $3 \\cdot 10^4 + 5 \\cdot 10^2 + 8$ é igual a:",
+      "alternativas": ["3.580", "30.508", "35.008", "30.580", "300.508"],
+      "correta": "B",
+      "explicacao": "$3 \\cdot 10^4 = 30.000$, $5 \\cdot 10^2 = 500$ e somamos 8: $30.000 + 500 + 8 = 30.508$. Repare que não há dezenas nem milhares, por isso aparecem zeros nessas casas."
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "valor posicional",
+      "enunciado": "Usando cada um dos algarismos 3, 0, 7 e 5 exatamente uma vez, qual é a diferença entre o **maior** e o **menor** número natural de quatro algarismos que se pode formar?",
+      "alternativas": ["4.473", "7.530", "4.523", "7.035", "4.427"],
+      "correta": "A",
+      "explicacao": "Maior: algarismos em ordem decrescente, $7.530$. Menor: o 0 não pode começar (o número teria só três algarismos), então começa pelo menor não nulo: $3.057$. Diferença: $7.530 - 3.057 = 4.473$."
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "contagem de algarismos",
+      "enunciado": "Numa obra, as estacas de fundação são numeradas de 1 a 120. Quantos algarismos são pintados ao todo?",
+      "alternativas": ["120", "240", "252", "261", "360"],
+      "correta": "C",
+      "explicacao": "De 1 a 9: $9$ números de 1 algarismo = 9. De 10 a 99: $90$ números de 2 algarismos = 180. De 100 a 120: $21$ números de 3 algarismos = 63. Total: $9 + 180 + 63 = 252$."
+    }
+  ]
+}
