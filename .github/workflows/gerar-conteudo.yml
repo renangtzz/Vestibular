@@ -1,0 +1,84 @@
+# Produção diária de conteúdo (etapa 7 do Site Vestibular).
+# Todo dia, depois que a cota grátis do Gemini renova, escreve as próximas aulas
+# e questões (na ordem: módulo 1 de todas as matérias, depois o 2...), confere
+# que o site compila, envia as questões ao Supabase e faz commit na main
+# (a Vercel publica sozinha). Para quando a cota do dia acaba.
+#
+# Segredos do repositório (Settings > Secrets and variables > Actions):
+#   GEMINI_API_KEY       chave do Google AI Studio (obrigatória; sem ela o job não faz nada)
+#   SUPABASE_URL         https://<ref>.supabase.co (opcional: sem ela, só o commit)
+#   SUPABASE_SECRET_KEY  chave secreta do Supabase (opcional, junto com a de cima)
+#
+# Pausar: Actions > "Produzir conteúdo" > ... > Disable workflow.
+name: Produzir conteúdo
+
+on:
+  schedule:
+    - cron: "30 9 * * *" # 06:30 em Porto Alegre (a cota do Gemini renova à meia-noite do Pacífico)
+  workflow_dispatch:
+    inputs:
+      alvo:
+        description: "todas, ou uma matéria (matematica, fisica...), opcionalmente com módulo: 'fisica 2'"
+        default: "todas"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: gerar-conteudo
+  cancel-in-progress: false
+
+jobs:
+  produzir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    defaults:
+      run:
+        working-directory: Vestibular
+    env:
+      GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+      SUPABASE_SECRET_KEY: ${{ secrets.SUPABASE_SECRET_KEY }}
+    steps:
+      - name: Conferir chave
+        id: chave
+        working-directory: .
+        run: |
+          if [ -z "$GEMINI_API_KEY" ]; then echo "Sem GEMINI_API_KEY: nada a fazer."; echo "ok=false" >> "$GITHUB_OUTPUT"; else echo "ok=true" >> "$GITHUB_OUTPUT"; fi
+
+      - uses: actions/checkout@v4
+        if: steps.chave.outputs.ok == 'true'
+
+      - uses: actions/setup-node@v4
+        if: steps.chave.outputs.ok == 'true'
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: Vestibular/package-lock.json
+
+      - name: Instalar
+        if: steps.chave.outputs.ok == 'true'
+        run: npm ci --no-audit --no-fund
+
+      - name: Escrever aulas e questões (até acabar a cota do dia)
+        if: steps.chave.outputs.ok == 'true'
+        run: npm run gerar-conteudo -- ${{ github.event.inputs.alvo || 'todas' }} --max-aulas 80
+
+      - name: Conferir que o site compila
+        if: steps.chave.outputs.ok == 'true'
+        run: npm run build
+
+      - name: Enviar questões ao Supabase
+        if: steps.chave.outputs.ok == 'true'
+        run: npm run enviar-questoes
+
+      - name: Commit
+        if: steps.chave.outputs.ok == 'true'
+        run: |
+          git config user.name "producao-de-conteudo"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add content src/data/conteudo.gerado.ts
+          if git diff --cached --quiet; then echo "Nada novo hoje."; exit 0; fi
+          AULAS=$(git diff --cached --name-only -- 'content/*/m*/a*.mdx' | wc -l)
+          git commit -m "Conteúdo: ${AULAS} aula(s) nova(s) e questões ($(date -u +%F))"
+          git pull --rebase --quiet && git push
