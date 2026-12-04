@@ -1,0 +1,455 @@
+{
+  "aula": "fisica-m01-a05",
+  "questoes": [
+    {
+      "dificuldade": "facil",
+      "assunto": "ordem de grandeza",
+      "enunciado": "Ao comparar duas medidas estruturais, você encontra os valores $3{,}2 \\times 10^5$ N e $8{,}5 \\times 10^7$ N. Qual é o principal objetivo de utilizar a notação científica nesse contexto de engenharia?",
+      "alternativas": [
+        "Facilitar a leitura, a escrita e a comparação de valores extremos sem erros com zeros",
+        "Aumentar o valor numérico para impressionar o cliente",
+        "Transformar números inteiros em frações algébricas complexas",
+        "Evitar o uso de unidades de medida no Sistema Internacional",
+        "Garantir que a mantissa seja sempre um número primo"
+      ],
+      "correta": "A",
+      "explicacao": "A notação científica serve principalmente para simplificar a representação de valores muito grandes ou muito pequenos, evitando erros de contagem de zeros e facilitando comparações diretas de grandeza.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "notação científica",
+      "enunciado": "Um projetista precisa somar duas medidas retiradas de plantas diferentes: $1{,}2 \\times 10^4$ m e $3{,}0 \\times 10^3$ m. Qual é o resultado correto dessa operação expresso em notação científica?",
+      "alternativas": [
+        "$4{,}2 \\times 10^7 m$",
+        "$1{,}5 \\times 10^7 m$",
+        "$1{,}5 \\times 10^4 m$",
+        "$4{,}2 \\times 10^3 m$",
+        "$1{,}23 \\times 10^4 m$"
+      ],
+      "correta": "C",
+      "explicacao": "Para somar, igualamos os expoentes. Transformando $3{,}0 \\times 10^3$ para $0{,}3 \\times 10^4$, temos $(1{,}2 \\times 10^4) + (0{,}3 \\times 10^4) = 1{,}5 \\times 10^4$ m. Somar diretamente os expoentes ou as mantissas sem ajustar as bases são erros comuns.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "mantissa",
+      "enunciado": "Você precisa converter a expressão incorreta $0{,}0045 \\times 10^8$ para a notação científica padrão. Qual será o resultado final correto?",
+      "alternativas": [
+        "$4{,}5 \\times 10^{-3}$",
+        "$4{,}5 \\times 10^{11}$",
+        "$4{,}5 \\times 10^6$",
+        "$45 \\times 10^4$",
+        "$4{,}5 \\times 10^5$"
+      ],
+      "correta": "E",
+      "explicacao": "Primeiro, convertemos $0{,}0045$ para notação científica: $0{,}0045 = 4{,}5 \\times 10^{-3}$. Substituindo na expressão original: $(4{,}5 \\times 10^{-3}) \\times 10^8 = 4{,}5 \\times 10^{-3+8} = 4{,}5 \\times 10^5$.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "notação científica",
+      "enunciado": "A constante de gravidade universal é aproximadamente $6{,}67 \\times 10^{-11} \\text{ N}\\cdot\\text{m}^2/\\text{kg}^2$. Se você multiplicar essa constante por $3{,}0 \\times 10^5$, qual será o resultado correto em notação científica?",
+      "alternativas": [
+        "$2{,}0 \\times 10^{-5}$",
+        "$2{,}001 \\times 10^{-5}$",
+        "$2{,}001 \\times 10^{-6}$",
+        "$20{,}01 \\times 10^{-6}$",
+        "$2{,}001 \\times 10^{-4}$"
+      ],
+      "correta": "B",
+      "explicacao": "Multiplicamos as mantissas: $6{,}67 \\times 3{,}0 = 20{,}01$. Somamos os expoentes: $-11 + 5 = -6$. Obtemos $20{,}01 \\times 10^{-6}$. Convertendo para o formato padrão, movemos a vírgula uma casa para a esquerda e somamos 1 ao expoente: $2{,}001 \\times 10^{-5}$. O erro comum é esquecer de ajustar a mantissa para menor que 10.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "mantissa",
+      "enunciado": "Um pesquisador precisa efetuar a seguinte operação com dados de engenharia: $(5{,}0 \\times 10^4) + (3{,}0 \\times 10^3) - (2{,}0 \\times 10^4)$. Qual é o resultado escrito em notação científica?",
+      "alternativas": [
+        "$3{,}0 \\times 10^4$",
+        "$6{,}0 \\times 10^3$",
+        "$3{,}3 \\times 10^3$",
+        "$3{,}3 \\times 10^4$",
+        "$6{,}0 \\times 10^4$"
+      ],
+      "correta": "D",
+      "explicacao": "Colocamos todos os termos na mesma potência de 10 (por exemplo, 10^4): $5{,}0 \\times 10^4 + 0{,}3 \\times 10^4 - 2{,}0 \\times 10^4$. Somando e subtraindo as mantissas: $(5{,}0 + 0{,}3 - 2{,}0) \\times 10^4 = 3{,}3 \\times 10^4$. Erros comuns envolvem somar diretamente as potências de dez sem igualar os expoentes.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "notação científica",
+      "enunciado": "Se a massa específica do concreto é de aproximadamente $2.400 \\text{ kg/m}^3$ e você tem um volume de $3{,}5 \\times 10^2 \\text{ m}^3$, qual é a massa total dessa estrutura em notação científica?",
+      "alternativas": [
+        "$8{,}4 \\times 10^5 \\text{ kg}$",
+        "$6{,}0 \\times 10^5 \\text{ kg}$",
+        "$8{,}4 \\times 10^4 \\text{ kg}$",
+        "$84 \\times 10^4 \\text{ kg}$",
+        "$8{,}4 \\times 10^6 \\text{ kg}$"
+      ],
+      "correta": "A",
+      "explicacao": "Convertemos $2.400$ para notação científica: $2{,}4 \\times 10^3$. Multiplicamos pela volume: $(2{,}4 \\times 10^3) \\times (3{,}5 \\times 10^2)$. Multiplicando as mantissas: $2{,}4 \\times 3{,}5 = 8{,}4$. Somando os expoentes: $3 + 2 = 5$. O resultado é $8{,}4 \\times 10^5 \\text{ kg}$.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "mantissa",
+      "enunciado": "Ao resolver um problema estrutural, um aluno encontrou o resultado intermediário de $(0{,}00025) \\times (0{,}004)$. Escrevendo a resposta final em notação científica rigorosa, obtém-se:",
+      "alternativas": [
+        "$1{,}0 \\times 10^{-7}$",
+        "$1{,}0 \\times 10^{-6}$",
+        "$10 \\times 10^{-7}$",
+        "$1{,}0 \\times 10^{-5}$",
+        "$2{,}5 \\times 10^{-6}$"
+      ],
+      "correta": "B",
+      "explicacao": "Convertendo ambos para notação científica: $0{,}00025 = 2{,}5 \\times 10^{-4}$ e $0{,}004 = 4{,}0 \\times 10^{-3}$. Multiplicando as mantissas: $2{,}5 \\times 4{,}0 = 10{,}0$. Somando os expoentes: $-4 + (-3) = -7$. Obtemos $10{,}0 \\times 10^{-7}$. Ajustando para o formato padrão (mantissa menor que 10), movemos a vírgula uma casa para a esquerda, somando 1 ao expoente: $1{,}0 \\times 10^{-6}$.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "notação científica",
+      "enunciado": "Se a velocidade de propagação de uma onda sonora na água é de $1{,}5 \\times 10^3 \\text{ m/s}$, qual é a distância percorrida por essa onda em um intervalo de tempo de $2{,}0 \\times 10^{-2} \\text{ s}$, expressa em notação científica?",
+      "alternativas": [
+        "$3{,}0 \\times 10^2 \\text{ m}$",
+        "$3{,}0 \\times 10^{-1} \\text{ m}$",
+        "$3{,}0 \\times 10^0 \\text{ m}$",
+        "$30 \\times 10^1 \\text{ m}$",
+        "$3{,}0 \\times 10^1 \\text{ m}$"
+      ],
+      "correta": "E",
+      "explicacao": "A distância é o produto da velocidade pelo tempo: $d = v \\times t = (1{,}5 \\times 10^3) \\times (2{,}0 \\times 10^{-2})$. Multiplicando as mantissas: $1{,}5 \\times 2{,}0 = 3{,}0$. Somando os expoentes: $3 + (-2) = 1$. O resultado é $3{,}0 \\times 10^1 \\text{ m}$ (que equivale a 30 metros).",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "potências de dez",
+      "enunciado": "Qual é o valor da expressão numérica $X = 10^5 + 2{,}0 \\times 10^4 - 5{,}0 \\times 10^3$ representada em notação científica?",
+      "alternativas": [
+        "$1{,}15 \\times 10^6$",
+        "$1{,}05 \\times 10^5$",
+        "$1{,}15 \\times 10^5$",
+        "$1{,}50 \\times 10^5$",
+        "$7{,}50 \\times 10^4$"
+      ],
+      "correta": "C",
+      "explicacao": "Igualando todas as potências para a base $10^5$: $1{,}0 \\times 10^5 + 0{,}2 \\times 10^5 - 0{,}05 \\times 10^5$. Somando e subtraindo as mantissas: $(1{,}0 + 0{,}2 - 0{,}05) \\times 10^5 = 1{,}15 \\times 10^5$. Erros comuns ocorrem ao operar diretamente os números sem alinhar os expoentes da base 10.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "mantissa",
+      "enunciado": "Uma conversão de unidades em engenharia resulta na expressão $0{,}0000782 \\times 10^{12}$. Qual é a representação correta após ajustar a mantissa e o expoente para o formato de notação científica?",
+      "alternativas": [
+        "$78{,}2 \\times 10^6$",
+        "$7{,}82 \\times 10^6$",
+        "$7{,}82 \\times 10^8$",
+        "$7{,}82 \\times 10^7$",
+        "$7{,}82 \\times 10^9$"
+      ],
+      "correta": "D",
+      "explicacao": "Primeiro, escrevemos $0{,}0000782$ em notação científica pura: movemos a vírgula 5 casas para a direita, obtendo $7{,}82 \\times 10^{-5}$. Multiplicamos pelo termo original: $(7{,}82 \\times 10^{-5}) \\times 10^{12} = 7{,}82 \\times 10^{-5 + 12} = 7{,}82 \\times 10^7$.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "notação científica",
+      "enunciado": "Para calcular a capacidade de carga de uma fundação, você registra o valor de $72.000 \\text{ N}$. Como esse valor pode ser escrito corretamente em notação científica?",
+      "alternativas": [
+        "$720 \\times 10^2 \\text{ N}$",
+        "$7{,}2 \\times 10^{-4} \\text{ N}$",
+        "$0{,}72 \\times 10^5 \\text{ N}$",
+        "$7{,}2 \\times 10^4 \\text{ N}$",
+        "$72 \\times 10^3 \\text{ N}$"
+      ],
+      "correta": "D",
+      "explicacao": "Para transformar o número em notação científica, deslocamos a vírgula 4 casas para a esquerda até que a mantissa fique entre 1 e 10, obtendo $7{,}2$. Como o número é maior que 1, o expoente é positivo, resultando em $7{,}2 \\times 10^4$. A alternativa com mantissa 72 desrespeita a regra de que $m$ deve ser menor que 10, e a com expoente negativo representa um número menor que 1.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "mantissa",
+      "enunciado": "Na expressão de notação científica $m \\times 10^n$, qual é a condição matemática obrigatória para o valor da mantissa $m$?",
+      "alternativas": [
+        "Ser maior que zero e menor ou igual a 100.",
+        "Ser estritamente menor que 1.",
+        "Poder assumir qualquer valor real positivo.",
+        "Ser obrigatoriamente um número inteiro positivo.",
+        "Ser maior ou igual a 1 e menor que 10."
+      ],
+      "correta": "E",
+      "explicacao": "Por definição padrão da notação científica, a mantissa deve satisfazer a condição $1 \\leq m < 10$. Isso garante a unicidade da representação e facilita comparações rápidas entre ordens de grandeza.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "potências de dez",
+      "enunciado": "Qual é a forma decimal correspondente ao número escrito em notação científica como $4{,}5 \\times 10^{-2}$?",
+      "alternativas": [
+        "450",
+        "$0{,}045$",
+        "45",
+        "$0{,}45$",
+        "$0{,}0045$"
+      ],
+      "correta": "B",
+      "explicacao": "Um expoente negativo igual a $-2$ indica que devemos deslocar a vírgula 2 casas para a esquerda. Movendo a vírgula de $4{,}5$ duas casas para a esquerda, obtemos $0{,}045$. Errar a contagem das casas leva a valores como $0{,}45$ ou $0{,}0045$.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "notação científica",
+      "enunciado": "Ao medir a espessura de uma película protetora em um laboratório de materiais, você anota o valor de $0{,}00038 \\text{ m}$. Qual é a representação correta desse valor em notação científica?",
+      "alternativas": [
+        "$3{,}8 \\times 10^{-4} \\text{ m}$",
+        "$380 \\times 10^{-6} \\text{ m}$",
+        "$0{,}38 \\times 10^{-3} \\text{ m}$",
+        "$3{,}8 \\times 10^4 \\text{ m}$",
+        "$38 \\times 10^{-5} \\text{ m}$"
+      ],
+      "correta": "A",
+      "explicacao": "Para números menores que 1, deslocamos a vírgula para a direita até o primeiro algarismo significativo, que é o 3. Movendo a vírgula 4 casas para a direita, temos a mantissa $3{,}8$. Como o número original é menor que 1, o expoente é $-4$. As outras opções usam mantissas fora do intervalo válido ou expoentes positivos.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "ordem de grandeza",
+      "enunciado": "Ao analisar dois orçamentos para projetos estruturais, você observa os custos representados por $3{,}1 \\times 10^6$ reais e $8{,}9 \\times 10^7$ reais. Olhando apenas para os expoentes, qual é a principal utilidade prática dessa formatação?",
+      "alternativas": [
+        "Transformar qualquer número decimal em uma fração ordinária.",
+        "Eliminar a necessidade de usar unidades de medida.",
+        "Permitir a identificação visual imediata de qual valor é muito maior.",
+        "Anular erros de arredondamento em cálculos trigonométricos.",
+        "Garantir que os números sejam sempre inteiros."
+      ],
+      "correta": "C",
+      "explicacao": "A notação científica padroniza a escrita de forma que a comparação dos expoentes da base 10 permita estimar rapidamente a escala e a magnitude dos números envolvidos, facilitando a visualização de grandezas distintas.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "potências de dez",
+      "enunciado": "Qual é o valor numérico expandido da potência de base dez representada por $10^5$?",
+      "alternativas": [
+        "100",
+        "1.000.000",
+        "1.000",
+        "100.000",
+        "10.000"
+      ],
+      "correta": "D",
+      "explicacao": "O expoente positivo 5 indica que o número 1 é seguido por cinco zeros, resultando em $100.000$. Escolher 1.000.000 seria o equivalente a $10^6$, e 10.000 seria $10^4$.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "notação científica",
+      "enunciado": "Transforme o número $6.400.000$ para a notação científica padrão.",
+      "alternativas": [
+        "$6{,}4 \\times 10^6$",
+        "$64 \\times 10^5$",
+        "$640 \\times 10^4$",
+        "$6{,}4 \\times 10^{-6}$",
+        "$0{,}64 \\times 10^7$"
+      ],
+      "correta": "A",
+      "explicacao": "Deslocando a vírgula 6 casas para a esquerda a partir do final do número inteiro, chegamos a $6{,}4$. Como o número é grande, o expoente é $+6$. A alternativa com $64 \\times 10^5$ tem a mantissa incorreta por não estar estritamente abaixo de 10.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "potências de dez",
+      "enunciado": "Qual é o valor decimal correspondente a $10^{-3}$?",
+      "alternativas": [
+        "-1.000",
+        "30",
+        "$0{,}3$",
+        "$0{,}03$",
+        "$0{,}003$"
+      ],
+      "correta": "E",
+      "explicacao": "O expoente negativo $-3$ indica uma divisão por $10^3$ ($1.000$), o que resulta em três casas decimais após a vírgula, ou seja, $0{,}003$. Confundir com $0{,}03$ é um erro comum de contagem de casas.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "mantissa",
+      "enunciado": "Analise a seguinte escrita de um dado de engenharia: $45{,}2 \\times 10^3$. Por que essa expressão não está na forma padrão de notação científica?",
+      "alternativas": [
+        "Porque falta indicar a unidade de medida.",
+        "Porque o expoente da base 10 deveria ser negativo.",
+        "Porque a mantissa $45{,}2$ é maior do que 10.",
+        "Porque a base decimal deveria ser 2 em vez de 10.",
+        "Porque o número original é menor do que 1."
+      ],
+      "correta": "C",
+      "explicacao": "A regra da notação científica exige que a mantissa $m$ esteja no intervalo $1 \\leq m < 10$. Como $45{,}2$ é maior que 10, a escrita correta exigiria ajustar para $4{,}52 \\times 10^4$.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "notação científica",
+      "enunciado": "Um projetista precisa padronizar uma medida que foi anotada incorretamente como $0{,}00048 \\times 10^6 \\text{ m}$. Qual é a forma correta e padronizada desta medida em notação científica?",
+      "alternativas": [
+        "$4{,}8 \\times 10^{10} \\text{ m}$",
+        "$4{,}8 \\times 10^2 \\text{ m}$",
+        "$48 \\times 10^1 \\text{ m}$",
+        "$4{,}8 \\times 10^9 \\text{ m}$",
+        "$4{,}8 \\times 10^{-4} \\text{ m}$"
+      ],
+      "correta": "B",
+      "explicacao": "Primeiro, convertemos o termo decimal isolado: $0{,}00048 = 4{,}8 \\times 10^{-4}$. Substituindo na expressão original, temos $(4{,}8 \\times 10^{-4}) \\times 10^6$. Na multiplicação de potências de mesma base, somamos os expoentes: $-4 + 6 = 2$. O resultado final é $4{,}8 \\times 10^2 \\text{ m}$. O erro comum seria subtrair os expoentes ou esquecer de ajustar a mantissa.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "potências de dez",
+      "enunciado": "Durante o cálculo de deformação de uma viga, você se depara com a operação $(2{,}0 \\times 10^4) \\times (3{,}0 \\times 10^{-2})$. Qual é o resultado dessa multiplicação escrito em notação científica?",
+      "alternativas": [
+        "$6{,}0 \\times 10^{-8}$",
+        "$6{,}0 \\times 10^{-2}$",
+        "$5{,}0 \\times 10^2$",
+        "$6{,}0 \\times 10^2$",
+        "$6{,}0 \\times 10^6$"
+      ],
+      "correta": "D",
+      "explicacao": "Multiplicamos os coeficientes (mantissas) e as potências de base dez separadamente: $(2{,}0 \\times 3{,}0) = 6{,}0$, e $(10^4 \\times 10^{-2}) = 10^{4 + (-2)} = 10^2$. Juntando os termos, obtemos $6{,}0 \\times 10^2$. Errar o sinal do expoente levaria a $10^{-2}$ ou $10^{-8}$.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "mantissa",
+      "enunciado": "Você precisa somar duas grandezas físicas dadas em potências diferentes: $5{,}0 \\times 10^4$ e $3{,}0 \\times 10^3$. Para efetuar a operação corretamente alinhando as potências, qual é a representação de $3{,}0 \\times 10^3$ na mesma base $10^4$?",
+      "alternativas": [
+        "$0{,}03 \\times 10^4$",
+        "$300 \\times 10^4$",
+        "$3{,}0 \\times 10^4$",
+        "$30 \\times 10^4$",
+        "$0{,}3 \\times 10^4$"
+      ],
+      "correta": "E",
+      "explicacao": "Para igualar o expoente para $10^4$ (aumentando o expoente em 1 unidade), devemos deslocar a vírgula da mantissa uma casa para a esquerda, transformando $3{,}0$ em $0{,}3$. Assim, $3{,}0 \\times 10^3 = 0{,}3 \\times 10^4$. Se movermos a vírgula para o lado errado, alteramos o valor do número.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "notação científica",
+      "enunciado": "Em um estudo de hidrologia, a vazão de um rio é calculada resultando em $0{,}00000052 \\text{ m}^3/\\text{s}$. Qual das alternativas apresenta corretamente essa vazão em notação científica?",
+      "alternativas": [
+        "$5{,}2 \\times 10^{-7} \\text{ m}^3/\\text{s}$",
+        "$0{,}52 \\times 10^{-6} \\text{ m}^3/\\text{s}$",
+        "$5{,}2 \\times 10^7 \\text{ m}^3/\\text{s}$",
+        "$52 \\times 10^{-8} \\text{ m}^3/\\text{s}$",
+        "$5{,}2 \\times 10^{-6} \\text{ m}^3/\\text{s}$"
+      ],
+      "correta": "A",
+      "explicacao": "Contamos o número de casas que a vírgula precisa andar para a direita até ficar logo após o primeiro dígito diferente de zero (o 5). Contando as casas, temos 7 deslocamentos, resultando em $5{,}2 \\times 10^{-7}$. Errar a contagem de zeros iniciais é o erro mais comum aqui, levando frequentemente ao expoente $-6$.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "potências de dez",
+      "enunciado": "Dividindo a medida de uma carga estrutural por uma constante, obtém-se a expressão $\\frac{8{,}4 \\times 10^5}{2{,}0 \\times 10^2}$. Qual é o resultado correto em notação científica?",
+      "alternativas": [
+        "$4{,}2 \\times 10^2$",
+        "$4{,}2 \\times 10^3$",
+        "$4{,}2 \\times 10^7$",
+        "$42 \\times 10^3$",
+        "$4{,}2 \\times 10^{-3}$"
+      ],
+      "correta": "B",
+      "explicacao": "Dividimos os coeficientes: $8{,}4 / 2{,}0 = 4{,}2$. Na divisão de potências de mesma base, subtraímos os expoentes: $10^5 / 10^2 = 10^{5 - 2} = 10^3$. O resultado é $4{,}2 \\times 10^3$. Subtrair os expoentes de forma errada ou somá-los levaria a expoentes incorretos.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "ordem de grandeza",
+      "enunciado": "Dadas duas medidas de comprimento em um projeto, $4{,}5 \\times 10^2 \\text{ m}$ e $6{,}0 \\times 10^4 \\text{ m}$, qual é o fator de proporção aproximado entre a segunda medida e a primeira?",
+      "alternativas": [
+        "Cerca de 1.000.000 vezes maior.",
+        "Cerca de 10.000 vezes maior.",
+        "Cerca de 100 vezes maior.",
+        "Cerca de 1.000 vezes maior.",
+        "Cerca de 10 vezes maior."
+      ],
+      "correta": "C",
+      "explicacao": "Fazendo a razão entre os valores: $\\frac{6{,}0 \\times 10^4}{4{,}5 \\times 10^2} \\approx 1{,}33 \\times 10^{4 - 2} = 1{,}33 \\times 10^2 = 133$. Considerando a ordem de grandeza, o valor é aproximadamente 100 vezes maior, pois $10^4$ dividido por $10^2$ resulta em $10^2$ ($100$). Confundir a diferença dos expoentes leva a estimativas erradas de milhar.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "notação científica",
+      "enunciado": "Um aluno realizou uma medição e obteve o valor de $895 \\times 10^3 \\text{ kg}$. Para apresentar o relatório final seguindo rigorosamente a norma de notação científica, como ele deve reescrever esse valor?",
+      "alternativas": [
+        "$0{,}895 \\times 10^6 \\text{ kg}$",
+        "$8{,}95 \\times 10^1 \\text{ kg}$",
+        "$89{,}5 \\times 10^4 \\text{ kg}$",
+        "$8{,}95 \\times 10^5 \\text{ kg}$",
+        "$8{,}95 \\times 10^{-5} \\text{ kg}$"
+      ],
+      "correta": "D",
+      "explicacao": "Primeiro transformamos a parte decimal: $895 = 8{,}95 \\times 10^2$. Substituindo na expressão, temos $(8{,}95 \\times 10^2) \\times 10^3 = 8{,}95 \\times 10^{2+3} = 8{,}95 \\times 10^5 \\text{ kg}$. Ajustar a mantissa exige somar as casas correspondentes ao expoente.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "mantissa",
+      "enunciado": "Qual das seguintes alternativas apresenta um número que está escrito estritamente de acordo com as regras da notação científica padrão?",
+      "alternativas": [
+        "0,85 × 10⁴",
+        "10,2 × 10⁻³",
+        "12,0 × 10²",
+        "$3,14 × 10^{2,5}$",
+        "5,43 × 10⁰"
+      ],
+      "correta": "E",
+      "explicacao": "A mantissa deve ser maior ou igual a 1 e menor que 10, e o expoente da base 10 deve ser um número inteiro. Em $5{,}43 \\times 10^0$, a mantissa está no intervalo correto ($1 \\leq 5{,}43 < 10$) e o expoente 0 é inteiro. As demais opções falham por ter mantissa menor que 1, mantissa maior ou igual a 10, ou expoente não inteiro.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "notação científica",
+      "enunciado": "Um engenheiro civil precisa somar duas parcelas de volume de concreto obtidas em diferentes etapas de cálculo: $V_1 = 4{,}2 \\times 10^5 \\text{ m}^3$ e $V_2 = 3{,}5 \\times 10^4 \\text{ m}^3$. Qual é o valor da soma total representado corretamente em notação científica?",
+      "alternativas": [
+        "$4{,}235 \\times 10^5 \\text{ m}^3$",
+        "$4{,}55 \\times 10^5 \\text{ m}^3$",
+        "$3{,}92 \\times 10^5 \\text{ m}^3$",
+        "$7{,}7 \\times 10^4 \\text{ m}^3$",
+        "$7{,}7 \\times 10^9 \\text{ m}^3$"
+      ],
+      "correta": "B",
+      "explicacao": "Para somar valores em notação científica com expoentes diferentes, devemos igualar as potências de dez. Reescrevendo $V_2$ na base $10^5$, temos $3{,}5 \\times 10^4 = 0{,}35 \\times 10^5$. Agora somamos os coeficientes mantendo a base: $(4{,}2 + 0{,}35) \\times 10^5 = 4{,}55 \\times 10^5 \\text{ m}^3$. O erro mais comum é somar diretamente os coeficientes sem ajustar os expoentes ou somar os expoentes entre si.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "mantissa",
+      "enunciado": "Ao verificar um relatório técnico, você encontra a seguinte operação incorreta que precisa ser corrigida para a notação científica padrão: $0{,}00056 \\times 10^8$. Qual é o passo intermediário correto e o resultado final em notação científica?",
+      "alternativas": [
+        "$5{,}6 \\times 10^{-4} \\times 10^8 = 5{,}6 \\times 10^4$",
+        "$5{,}6 \\times 10^{-5} \\times 10^8 = 5{,}6 \\times 10^3$",
+        "$0{,}56 \\times 10^{-3} \\times 10^8 = 5{,}6 \\times 10^5$",
+        "$5{,}6 \\times 10^4 \\times 10^8 = 5{,}6 \\times 10^{12}$",
+        "$56 \\times 10^{-5} \\times 10^8 = 5{,}6 \\times 10^4$"
+      ],
+      "correta": "A",
+      "explicacao": "Primeiro convertemos o número decimal isolado $0{,}00056$ movendo a vírgula 4 casas para a direita, obtendo $5{,}6 \\times 10^{-4}$. Multiplicando pelo termo que já estava na expressão, temos $(5{,}6 \\times 10^{-4}) \\times 10^8$. Somamos os expoentes da base 10: $-4 + 8 = 4$. O resultado final é $5{,}6 \\times 10^4$. Errar o sinal do expoente ao converter o decimal inicial é a armadilha mais comum.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "ordem de grandeza",
+      "enunciado": "Um projetista precisa subtrair duas medidas de precisão: $8{,}4 \\times 10^{-3} \\text{ m}$ e $5{,}0 \\times 10^{-4} \\text{ m}$. Qual é o resultado correto dessa subtração escrito em notação científica?",
+      "alternativas": [
+        "$3{,}4 \\times 10^{-4} \\text{ m}$",
+        "$3{,}4 \\times 10^{-3} \\text{ m}$",
+        "$7{,}9 \\times 10^{-3} \\text{ m}$",
+        "$8{,}35 \\times 10^{-3} \\text{ m}$",
+        "$7{,}9 \\times 10^{-4} \\text{ m}$"
+      ],
+      "correta": "C",
+      "explicacao": "Para subtrair, igualamos os expoentes. Transformando $5{,}0 \\times 10^{-4}$ para a base $10^{-3}$, deslocamos a vírgula uma casa para a esquerda, obtendo $0{,}50 \\times 10^{-3}$. Agora fazemos a subtração dos coeficientes: $(8{,}4 - 0{,}50) \\times 10^{-3} = 7{,}9 \\times 10^{-3} \\text{ m}$. O erro clássico consiste em subtrair diretamente os coeficientes sem ajustar as potências, ignorando os expoentes diferentes.",
+      "fonte": "gemini"
+    }
+  ]
+}

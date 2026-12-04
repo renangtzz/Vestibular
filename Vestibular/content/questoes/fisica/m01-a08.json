@@ -1,0 +1,455 @@
+{
+  "aula": "fisica-m01-a08",
+  "questoes": [
+    {
+      "dificuldade": "facil",
+      "assunto": "soma de vetores",
+      "enunciado": "Ao aplicar duas forças sobre um bloco, o resultado da soma vetorial difere da soma algébrica comum porque a física vetorial considera:",
+      "alternativas": [
+        "Apenas o módulo e a massa do objeto",
+        "A temperatura ambiente no momento da aplicação",
+        "O volume do objeto que recebe a força",
+        "Apenas a aceleração gerada no sistema",
+        "A direção e o sentido de cada força aplicada"
+      ],
+      "correta": "E",
+      "explicacao": "Enquanto a soma escalar soma apenas os valores numéricos, a soma de vetores exige a análise da geometria envolvida, ou seja, a direção e o sentido de cada vetor. Erros comuns envolvem somar diretamente os números ignorando o ângulo entre eles.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "vetor resultante",
+      "enunciado": "No Método do Polígono para a soma gráfica de vetores, o vetor resultante é definido geometricamente como aquele que:",
+      "alternativas": [
+        "Possui o mesmo tamanho da soma de todos os módulos sem olhar os ângulos",
+        "Liga o início do primeiro vetor diretamente ao fim do último vetor",
+        "Apunta sempre para o sentido oposto ao do primeiro vetor",
+        "Tem sempre o dobro do tamanho do maior vetor da sequência",
+        "Fica perpendicular a todos os vetores somados"
+      ],
+      "correta": "B",
+      "explicacao": "Pelo Método do Polígono, após alinhar a cauda de cada vetor na ponta do anterior, o vetor resultante fecha a figura, ligando a origem do primeiro até a extremidade do último. O erro de somar todos os tamanhos ignora a direção.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "decomposição de vetores",
+      "enunciado": "Um vetor de força $\\vec{V}$ possui módulo igual a 20 N e está posicionado inteiramente sobre o eixo horizontal $x$. Qual é o valor da sua componente vertical $y$?",
+      "alternativas": [
+        "Zero",
+        "$14{,}1 N$",
+        "40 N",
+        "10 N",
+        "20 N"
+      ],
+      "correta": "A",
+      "explicacao": "Se o vetor está totalmente sobre o eixo horizontal, ele não possui nenhuma inclinação para cima ou para baixo, fazendo com que sua projeção vertical seja nula. O erro comum é achar que o vetor sempre tem componentes em ambos os eixos independentemente de sua orientação.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "método analítico",
+      "enunciado": "Um operário puxa um bloco com uma força de 60 N para o Norte, enquanto outro puxa com 80 N para o Leste, formando um ângulo de 90° entre si. Utilizando o Teorema de Pitágoras, qual é o módulo da força resultante?",
+      "alternativas": [
+        "140 N",
+        "20 N",
+        "50 N",
+        "100 N",
+        "70 N"
+      ],
+      "correta": "D",
+      "explicacao": "Como as forças são perpendiculares, aplicamos Pitágoras: $R = \\sqrt{60^2 + 80^2} = \\sqrt{3600 + 6400} = \\sqrt{10000} = 100$ N. O erro de somar 60 com 80 resulta em 140 N, o que ignoraria o fato de as direções serem perpendiculares.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "soma de vetores",
+      "enunciado": "O que ocorre com um vetor $\\vec{v}$ quando ele é multiplicado por um número escalar negativo, por exemplo, $k = -1$?",
+      "alternativas": [
+        "O vetor mantém o sentido e tem seu módulo reduzido à metade",
+        "O vetor mantém o sentido e dobra de tamanho",
+        "O vetor mantém sua direção, mas tem seu sentido completamente invertido",
+        "O vetor passa a apontar obrigatoriamente para o eixo vertical",
+        "O vetor desaparece e vira zero"
+      ],
+      "correta": "C",
+      "explicacao": "A multiplicação por um escalar negativo inverte o sentido do vetor, mantendo sua direção original e alterando seu módulo pelo valor absoluto de $k$. O erro comum é achar que o sinal negativo apaga o vetor ou muda sua direção para outro eixo.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "decomposição de vetores",
+      "enunciado": "Na decomposição de uma força $\\vec{F}$ que forma um ângulo $\\theta$ com o eixo horizontal, a regra prática diz que a componente associada ao cosseno é:",
+      "alternativas": [
+        "A componente horizontal, pois está com o ângulo",
+        "Sempre nula, independentemente do ângulo",
+        "Sempre igual ao dobro do módulo total da força",
+        "A diagonal principal do paralelogramo",
+        "A componente vertical, pois está sem o ângulo"
+      ],
+      "correta": "A",
+      "explicacao": "O macete prático ensina que a componente colada ao ângulo (co-seno) corresponde ao eixo horizontal ($x$), enquanto a componente sem o ângulo usa o seno para o eixo vertical ($y$). Confundir seno com cosseno é um erro frequente.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "vetor resultante",
+      "enunciado": "Se um sistema mecânico está em equilíbrio estático, a soma de todas as forças aplicadas resulta em um vetor cuja intensidade é:",
+      "alternativas": [
+        "Igual ao maior vetor do sistema",
+        "Zero",
+        "Igual à soma de todos os valores absolutos",
+        "Igual a 90 N",
+        "Infinita"
+      ],
+      "correta": "B",
+      "explicacao": "O equilíbrio estático ocorre quando o vetor resultante de todas as forças do sistema é nulo (zero), significando que fecharam um ciclo gráfico perfeito. O erro comum é achar que o equilíbrio mantém as forças isoladas sem anulação.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "método analítico",
+      "enunciado": "Para realizar o cálculo analítico da força resultante em um sistema com várias direções, o primeiro passo fundamental antes de aplicar o Teorema de Pitágoras é:",
+      "alternativas": [
+        "Multiplicar todas as massas pela aceleração da gravidade",
+        "Desconsiderar as forças verticais do problema",
+        "Decompor todos os vetores inclinados nos eixos ortogonais $x$ e $y$",
+        "Somar diretamente todos os módulos de forma algébrica simples",
+        "Dividir o maior vetor pelo menor vetor do sistema"
+      ],
+      "correta": "C",
+      "explicacao": "O método analítico exige que se separem todas as forças em componentes $x$ e $y$ para depois somá-las separadamente e encontrar $R_x$ e $R_y$. O erro é tentar usar Pitágoras direto em vetores que não formam 90° entre si.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "soma de vetores",
+      "enunciado": "A operação de subtração entre dois vetores, representada por $\\vec{A} - \\vec{B}$, pode ser compreendida geometricamente como a soma do vetor $\\vec{A}$ com:",
+      "alternativas": [
+        "O próprio vetor $\\vec{B}$ sem alterações",
+        "Um vetor nulo obrigatoriamente",
+        "O produto dos módulos de $\\vec{A}$ e $\\vec{B}$",
+        "A componente vertical de $\\vec{B}$",
+        "O oposto do vetor $\\vec{B}$ (ou seja, $\\vec{A} + (-\\vec{B}))$"
+      ],
+      "correta": "E",
+      "explicacao": "Subtrair um vetor equivale a somar o seu oposto (inverter o sentido do vetor subtraído e realizar a soma normal). O erro comum é achar que a subtração geométrica diminui o comprimento de forma escalar direta.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "decomposição de vetores",
+      "enunciado": "Se um cabo de aço puxa uma estrutura com uma força de 100 N fazendo um ângulo de 0° com o eixo horizontal, qual é o valor da componente vertical dessa força?",
+      "alternativas": [
+        "70,7 N",
+        "200 N",
+        "100 N",
+        "Zero",
+        "50 N"
+      ],
+      "correta": "D",
+      "explicacao": "Um ângulo de 0° significa que o vetor está totalmente deitado sobre o eixo horizontal, logo o seno de 0° é zero, resultando em uma componente vertical nula. O erro é aplicar a fórmula do seno sem conferir o ângulo.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "soma de vetores",
+      "enunciado": "Dois ventos empurram um drone com forças perpendiculares de 9 N e 12 N. Para que o drone voe em linha reta sem ser desviado por essas forças, um operador aplica uma terceira força corretiva exatamente oposta à resultante das duas primeiras. Qual deve ser o módulo dessa força corretiva?",
+      "alternativas": [
+        "3 N",
+        "15 N",
+        "108 N",
+        "10,5 N",
+        "21 N"
+      ],
+      "correta": "B",
+      "explicacao": "Primeiro achamos a resultante das forças perpendiculares: $\\sqrt{9^2 + 12^2} = \\sqrt{81 + 144} = \\sqrt{225} = 15$ N. Para anular essa força, a corretiva deve ter o mesmo módulo (15 N) e sentido oposto. O erro seria somar 9 e 12 dando 21.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "decomposição de vetores",
+      "enunciado": "Um cabo de sustentação exerce uma força de 200 N em uma viga, inclinada a 60° com a horizontal. Sabendo que $\\cos(60^{\\circ}) = 0{,}5$ e $\\operatorname{sen}(60^{\\circ}) \\approx 0{,}87$, quais são os valores exatos das componentes horizontal ($F_x$) e vertical ($F_y$)?",
+      "alternativas": [
+        "$F_x = 100$ N e $F_y = 174$ N",
+        "$F_x = 174$ N e $F_y = 100$ N",
+        "$F_x = 200$ N e $F_y = 200$ N",
+        "$F_x = 116$ N e $F_y = 100$ N",
+        "$F_x = 87$ N e $F_y = 50$ N"
+      ],
+      "correta": "A",
+      "explicacao": "Calculamos $F_x = 200 \\cdot 0{,}5 = 100$ N e $F_y = 200 \\cdot 0{,}87 = 174$ N. O erro comum inverte o seno e o cosseno, trocando os valores das componentes.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "vetor resultante",
+      "enunciado": "Três forças atuam sobre um anel metálico. Duas delas formam um sistema equilibrado onde uma anula a exatamente a outra (vetores opostos de módulo 50 N). A terceira força tem módulo de 30 N e aponta para o Leste. Qual é o vetor resultante em módulo sobre o anel?",
+      "alternativas": [
+        "Zero",
+        "100 N",
+        "130 N",
+        "70 N",
+        "30 N"
+      ],
+      "correta": "E",
+      "explicacao": "As duas primeiras forças se anulam e geram soma zero. Sobra apenas a terceira força de 30 N, que passa a ser a própria resultante do sistema. O erro seria somar todas as forças descritas no enunciado sem verificar quais se anulam.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "método analítico",
+      "enunciado": "Um engenheiro analisa uma viga onde atuam duas forças na horizontal: 50 N para a direita e 20 N para a esquerda; e duas na vertical: 40 N para cima e 80 N para baixo. Qual é o módulo da força resultante total atuando nessa estrutura?",
+      "alternativas": [
+        "30 N",
+        "40 N",
+        "190 N",
+        "50 N",
+        "70 N"
+      ],
+      "correta": "D",
+      "explicacao": "Calculamos a resultante horizontal: $50 - 20 = 30$ N para a direita ($R_x$). Calculamos a resultante vertical: $80 - 40 = 40$ N para baixo ($R_y$). Aplicando Pitágoras: $\\sqrt{30^2 + 40^2} = 50$ N. O erro é somar todos os valores algebricamente.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "soma de vetores",
+      "enunciado": "Se você multiplicar um vetor velocidade $\\vec{v}$ de módulo 15 m/s por um escalar $k = -2$, qual será o módulo e o comportamento do vetor resultante?",
+      "alternativas": [
+        "Módulo de zero, pois o sinal negativo anula a velocidade",
+        "Módulo de 30 m/s, mantendo exatamente o mesmo sentido",
+        "Módulo de 30 m/s, com sentido invertido em relação ao original",
+        "Módulo de 7,5 m/s, com o mesmo sentido",
+        "Módulo de 15 m/s, mantendo o sentido original"
+      ],
+      "correta": "C",
+      "explicacao": "O módulo é multiplicado pelo valor absoluto de $k$, resultando em $15 \\cdot 2 = 30$ m/s. Como $k$ é negativo, o sentido é invertido. O erro comum é achar que o módulo fica negativo.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "decomposição de vetores",
+      "enunciado": "Um bloco de peso 100 N está sobre um plano inclinado que forma um ângulo de 30° com a horizontal. Qual é a componente do peso que empurra o bloco paralelamente plano abaixo, sabendo que essa componente é dada por $P \\cdot \\operatorname{sen}(30^{\\circ})$ e $\\operatorname{sen}(30^{\\circ}) = 0{,}5$?",
+      "alternativas": [
+        "100 N",
+        "86,6 N",
+        "200 N",
+        "50 N",
+        "25 N"
+      ],
+      "correta": "D",
+      "explicacao": "Basta multiplicar o peso pelo seno do ângulo: $100 \\cdot 0{,}5 = 50$ N. O erro comum é usar o cosseno para essa componente paralela, confundindo com a componente que pressiona o bloco contra o piso.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "vetor resultante",
+      "enunciado": "Três deslocamentos sucessivos formam um caminho fechado em um canteiro de obras, onde o operador sai do ponto A, passa por B e C, e retorna exatamente ao ponto A de origem. Qual é o módulo do vetor resultante desse percurso?",
+      "alternativas": [
+        "Zero",
+        "A soma dos comprimentos de todos os trechos",
+        "O dobro do trecho maior",
+        "Impossível calcular sem os ângulos internos",
+        "Igual ao comprimento do trecho BC"
+      ],
+      "correta": "A",
+      "explicacao": "Se o polígono gráfico se fecha e retorna ao ponto de partida, o início coincide com o fim, resultando em um vetor deslocamento resultante igual a zero. O erro é somar as distâncias percorridas como se fossem escalares (distância total).",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "método analítico",
+      "enunciado": "Em uma análise estrutural, um vetor de força horizontal $R_x = 6$ kN e um vetor de força vertical $R_y = 8$ kN compõem a reação em um apoio. Qual é a intensidade da força resultante e qual é a direção dela em relação ao eixo horizontal?",
+      "alternativas": [
+        "2 kN calculados por subtração direta",
+        "100 kN obtidos elevando os valores ao quadrado",
+        "10 kN calculados pelo Teorema de Pitágoras",
+        "48 kN obtidos multiplicando as componentes",
+        "14 kN e direção paralela ao eixo y"
+      ],
+      "correta": "C",
+      "explicacao": "O módulo é dado por $\\sqrt{6^2 + 8^2} = \\sqrt{36 + 64} = \\sqrt{100} = 10$ kN. O erro é somar 6 e 8 achando 14 kN, ignorando a ortogonalidade.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "soma de vetores",
+      "enunciado": "Se você somar dois vetores de módulos iguais a 5 unidades que possuem a mesma direção e o mesmo sentido, qual será o módulo do vetor resultante?",
+      "alternativas": [
+        "5,5 unidades",
+        "25 unidades",
+        "5 unidades",
+        "Zero",
+        "10 unidades"
+      ],
+      "correta": "E",
+      "explicacao": "Vetores na mesma direção e mesmo sentido somam seus módulos diretamente: $5 + 5 = 10$ unidades. O erro seria tentar aplicar Pitágoras ou subtrair quando os sentidos são idênticos.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "decomposição de vetores",
+      "enunciado": "Um vetor força $\\vec{F}$ de módulo 50 N possui uma componente horizontal $F_x = 30$ N. Sabendo que o vetor está no primeiro quadrante, qual deve ser o valor da componente vertical $F_y$?",
+      "alternativas": [
+        "30 N",
+        "40 N",
+        "80 N",
+        "20 N",
+        "50 N"
+      ],
+      "correta": "B",
+      "explicacao": "Como $F = \\sqrt{F_x^2 + F_y^2}$, temos $50 = \\sqrt{30^2 + F_y^2}$. Elevando ambos os lados ao quadrado: $2500 = 900 + F_y^2$, logo $F_y^2 = 1600$, resultando em $F_y = 40$ N. O erro comum é subtrair 30 de 50 linearmente.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "soma de vetores",
+      "enunciado": "Em um projeto de fundação, três forças atuam em um nó de treliça. A força $\\vec{F}_1$ tem módulo 6 N apontando para o Norte, $\\vec{F}_2$ tem módulo 8 N apontando para o Leste, e uma terceira força $\\vec{F}_3$ tem módulo 10 N apontando exatamente para o Sudoeste (fazendo 225° com o eixo x positivo, ou seja, componentes $x$ e $y$ negativas de $-5\\sqrt{2}$ cada, aprox. $-7{,}1$ N). Qual é o valor aproximado da componente vertical da força resultante total?",
+      "alternativas": [
+        "14 N",
+        "4 N",
+        "-1,1 N",
+        "6 N",
+        "0 N"
+      ],
+      "correta": "C",
+      "explicacao": "Somando as componentes verticais: $\\vec{F}_1$ contribui com $+6$ N (Norte), $\\vec{F}_2$ contribui com $0$ N (Leste), e $\\vec{F}_3$ (Sudoeste) contribui com aproximadamente $-7{,}1$ N. O resultado é $6 - 7{,}1 = -1{,}1$ N. O erro comum é ignorar a componente vertical da força diagonal.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "vetor resultante",
+      "enunciado": "Três cabos de amarraçãode uma torre exercem forças no topo. Os cabos A e B formam entre si um ângulo de 90° com módulos de 30 kN e 40 kN respectivamente. O cabo C exerce uma força de 50 kN exatamente oposta à resultante dos cabos A e B. Qual é a força resultante final sobre o topo da torre?",
+      "alternativas": [
+        "Zero",
+        "70 kN",
+        "10 kN",
+        "50 kN",
+        "120 kN"
+      ],
+      "correta": "A",
+      "explicacao": "A resultante entre os cabos A e B é $\\sqrt{30^2 + 40^2} = 50$ kN. Como o cabo C tem 50 kN e aponta para o sentido oposto, ele anula perfeitamente essa resultante, deixando o sistema em equilíbrio com vetor resultante zero. O erro é somar todos os valores algebricamente (30+40+50).",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "decomposição de vetores",
+      "enunciado": "Um bloco de 20 kg está em repouso sobre um plano inclinado de 30°. A força peso ($P = m \\cdot g$, com $g = 10$ m/s²) é decomposta em duas direções: paralela ao plano ($P_{\\parallel}$) e perpendicular ao plano ($P_{\\perp}$). Sabendo que $\\operatorname{sen}(30^{\\circ}) = 0{,}5$ e $\\cos(30^{\\circ}) \\approx 0{,}87$, qual é a diferença exata em Newtons entre a componente perpendicular e a componente paralela?",
+      "alternativas": [
+        "200 N",
+        "24 N",
+        "100 N",
+        "74 N",
+        "174 N"
+      ],
+      "correta": "D",
+      "explicacao": "O peso total é $P = 20 \\cdot 10 = 200$ N. A componente paralela é $P_{\\parallel} = 200 \\cdot \\operatorname{sen}(30^{\\circ}) = 200 \\cdot 0{,}5 = 100$ N. A componente perpendicular é $P_{\\perp} = 200 \\cdot \\cos(30^{\\circ}) = 200 \\cdot 0{,}87 = 174$ N. A diferença entre elas é $174 - 100 = 74$ N. O erro comum é subtrair os ângulos em vez das forças.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "vetor resultante",
+      "enunciado": "Quatro forças coplanares atuam em um gancho estrutural formando um quadrado perfeito nos eixos: 50 N para o Norte, 50 N para o Sul, 80 N para o Leste e 30 N para o Oeste. Qual é o módulo da força resultante e para onde ela aponta?",
+      "alternativas": [
+        "50 N apontando para o Oeste",
+        "50 N apontando para o Leste",
+        "Zero, pois o sistema está equilibrado",
+        "210 N apontando para o Norte",
+        "110 N apontando para o Leste"
+      ],
+      "correta": "B",
+      "explicacao": "No eixo vertical, 50 N para o Norte e 50 N para o Sul se anulam ($50 - 50 = 0$). No eixo horizontal, 80 N para o Leste e 30 N para o Oeste resultam em $80 - 30 = 50$ N para o Leste. Sobra apenas 50 N para o Leste. O erro seria somar todas as forças ignorando os sentidos opostos.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "soma de vetores",
+      "enunciado": "Em uma estrutura metálica, duas forças de mesmo módulo $F$ formam entre si um ângulo de 120°. Sabendo que o cosseno de 120° é $-0{,}5$, qual é o módulo da força resultante entre elas?",
+      "alternativas": [
+        "2F",
+        "1,41F",
+        "Zero",
+        "0,5F",
+        "F"
+      ],
+      "correta": "E",
+      "explicacao": "Pela lei dos cossenos para vetores (Regra do Paralelogramo): $R^2 = F^2 + F^2 + 2 \\cdot F \\cdot F \\cdot \\cos(120^{\\circ}) = 2F^2 + 2F^2 \\cdot (-0{,}5) = 2F^2 - F^2 = F^2$. Logo, $R = F$. O erro comum é usar a soma simples $2F$ ou aplicar Pitágoras ignorando que o ângulo não é 90°.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "vetor resultante",
+      "enunciado": "Três forças coplanares encontram-se em equilíbrio em um anel de fixação. Duas delas valem 30 N e 40 N e são perpendiculares entre si. Qual deve ser o módulo, a direção e o sentido da terceira força para garantir que o anel permaneça em absoluto repouso?",
+      "alternativas": [
+        "70 N na mesma direção das outras",
+        "50 N com sentido oposto à resultante das duas primeiras",
+        "10 N na direção perpendicular",
+        "50 N no mesmo sentido da resultante",
+        "Zero, pois duas forças já bastam para o equilíbrio"
+      ],
+      "correta": "B",
+      "explicacao": "A resultante das duas primeiras forças perpendiculares é $\\sqrt{30^2 + 40^2} = 50$ N. Para que o sistema entre em equilíbrio (resultante total zero), a terceira força deve ter exatamente a mesma intensidade (50 N) e apontar no sentido oposto à resultante parcial. O erro comum é achar que a terceira força deve ser a soma algébrica direta dos valores.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "soma de vetores",
+      "enunciado": "Em um canteiro de obras, três deslocamentos vetoriais sucessivos são realizados por um carrinho de transporte: $\\vec{A}$ com 12 m para o Leste, $\\vec{B}$ com 5 m para o Norte e $\\vec{C}$ com 12 m para o Oeste. Qual é o módulo do deslocamento total resultante que leva o carrinho do ponto inicial até a sua posição final?",
+      "alternativas": [
+        "13 m",
+        "17 m",
+        "5 m",
+        "7 m",
+        "29 m"
+      ],
+      "correta": "C",
+      "explicacao": "Para encontrar o vetor resultante, podemos somar as componentes na mesma direção. O vetor $\\vec{A}$ aponta para o Leste (+12) e o vetor $\\vec{C}$ aponta para o Oeste (-12), anulando-se mutuamente na direção horizontal. Resta apenas o vetor $\\vec{B}$, que aponta para o Norte com módulo de 5 m. Portanto, o deslocamento resultante tem módulo igual a 5 m. O erro de somar todos os valores resulta em 29 m, enquanto subtrair incorretamente ou usar Pitágoras sem verificar os eixos leva a outros desvios.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "decomposição de vetores",
+      "enunciado": "Um cabo de sustentação de uma ponte estaiada exerce uma força de tração de 500 N inclinada de um ângulo $\\theta$ em relação à horizontal. Sabendo que a componente horizontal dessa força vale 300 N e que a componente vertical vale 400 N, qual é o valor aproximado do seno desse ângulo $\\theta$?",
+      "alternativas": [
+        "0,50",
+        "1,33",
+        "0,60",
+        "0,80",
+        "0,75"
+      ],
+      "correta": "D",
+      "explicacao": "A componente vertical de um vetor é calculada por $F_y = F \\cdot \\operatorname{sen}(\\theta)$. Substituindo os valores conhecidos, temos $400 = 500 \\cdot \\operatorname{sen}(\\theta)$. Isolando o seno, obtemos $\\operatorname{sen}(\\theta) = 400 / 500 = 0{,}80$. O erro comum de inverter o seno com o cosseno levaria a 0,60, que corresponde ao valor do cosseno neste mesmo triângulo.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "método analítico",
+      "enunciado": "Um engenheiro analisa um nó de uma treliça onde atuam três forças coplanares. A força $\\vec{F}_1$ tem 10 N apontando estritamente para o Leste. A força $\\vec{F}_2$ tem 20 N apontando para o Norte. A força $\\vec{F}_3$ tem 10 N apontando para o Oeste. Qual é o módulo da força resultante total sobre este nó?",
+      "alternativas": [
+        "40 N",
+        "0 N",
+        "14,1 N",
+        "30 N",
+        "20 N"
+      ],
+      "correta": "E",
+      "explicacao": "Para encontrar a resultante pelo método analítico, somamos as componentes em cada eixo. No eixo horizontal ($x$), temos 10 N para o Leste e 10 N para o Oeste, que se cancelam totalmente, resultando em $R_x = 0$. No eixo vertical ($y$), temos apenas a força $\\vec{F}_2$ com 20 N para o Norte, logo $R_y = 20$ N. Aplicando o Teorema de Pitágoras, $R = \\sqrt{0^2 + 20^2} = 20$ N. O erro de somar algebricamente todos os módulos sem olhar a direção levaria a 40 N.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "soma de vetores",
+      "enunciado": "Em uma estrutura metálica, duas forças de mesmo módulo igual a 100 N formam entre si um ângulo de 180°. Se um técnico aplicar acidentalmente uma operação de subtração vetorial entre a primeira força e a segunda força ($\\vec{F}_1 - \\vec{F}_2$), qual será o módulo e o sentido do vetor resultante em relação à direção original da primeira força?",
+      "alternativas": [
+        "200 N, no mesmo sentido da primeira força",
+        "200 N, no sentido oposto",
+        "100 N, no sentido oposto",
+        "100 N, no mesmo sentido",
+        "0 N, pois elas se anulam"
+      ],
+      "correta": "A",
+      "explicacao": "Se duas forças de 100 N formam um ângulo de 180°, elas têm a mesma direção, mas sentidos opostos. Digamos que $\\vec{F}_1$ aponta para a direita (+100) e $\\vec{F}_2$ aponta para a esquerda (-100). A operação de subtração vetorial é $\\vec{F}_1 - \\vec{F}_2$. Substituindo os valores com seus sinais direcionais, temos $(+100) - (-100) = 100 + 100 = 200$ N. Como o resultado é positivo, o vetor resultante aponta no mesmo sentido da primeira força. O erro comum é confundir subtração com soma simples de vetores opostos, achando que o resultado seria zero.",
+      "fonte": "gemini"
+    }
+  ]
+}

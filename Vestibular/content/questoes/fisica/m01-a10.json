@@ -1,0 +1,455 @@
+{
+  "aula": "fisica-m01-a10",
+  "questoes": [
+    {
+      "dificuldade": "facil",
+      "assunto": "operações inversas",
+      "enunciado": "Dada a equação simples $y = x + 7$, qual operação você deve realizar em ambos os lados para isolar a incógnita $x$?",
+      "alternativas": [
+        "Subtrair 7 de ambos os lados",
+        "Multiplicar ambos os lados por 7",
+        "Dividir ambos os lados por 7",
+        "Somar 7 a ambos os lados",
+        "Aplicar a raiz quadrada em ambos os lados"
+      ],
+      "correta": "A",
+      "explicacao": "Como o número 7 está somando com o $x$, a operação inversa é a subtração. Subtraindo 7 dos dois lados, mantemos a balança equilibrada e isolamos o $x$. Somar 7 aumentaria o desequilíbrio.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "isolamento de variáveis",
+      "enunciado": "Na equação horária da velocidade $v = v_0 + a \\cdot t$, qual termo deve ser movido primeiro para o outro lado se quisermos isolar a aceleração $a$?",
+      "alternativas": [
+        "O número 2",
+        "A velocidade inicial $v_0$",
+        "A velocidade final $v$",
+        "Nenhum termo, pois $a$ já está isolado",
+        "O tempo $t$"
+      ],
+      "correta": "B",
+      "explicacao": "Seguindo a regra de descascar a cebola, primeiro removemos os termos que estão somando ou subtraindo mais longe da incógnita. O $v_0$ está somando, logo deve ser subtraído antes de lidarmos com o $t$ que multiplica $a$.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "álgebra aplicada",
+      "enunciado": "Se temos a fórmula da velocidade média $v = \\frac{d}{t}$ e queremos isolar a distância $d$, qual é o procedimento correto?",
+      "alternativas": [
+        "Elevar ambos os lados ao quadrado",
+        "Subtrair $t$ de ambos os lados",
+        "Aplicar a raiz quadrada em $v$",
+        "Multiplicar ambos os lados por $t$",
+        "Dividir ambos os lados por $t$"
+      ],
+      "correta": "D",
+      "explicacao": "Como o tempo $t$ está dividindo a distância $d$, a operação inversa para tirá-lo do denominador é a multiplicação por $t$ em ambos os lados da igualdade.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "equações físicas",
+      "enunciado": "Na física, o sinal de igual ($=$) em uma fórmula representa:",
+      "alternativas": [
+        "Uma exclusão de unidades de medida",
+        "Uma ordem para realizar uma conta qualquer",
+        "Uma igualdade matemática comparável a uma balança de dois pratos",
+        "Uma estimativa aproximada de valores",
+        "O valor máximo que a variável pode atingir"
+      ],
+      "correta": "C",
+      "explicacao": "O sinal de igual significa que o valor do lado esquerdo tem exatamente o mesmo peso matemático do lado direito, funcionando como uma balança que exige regras estritas de equilíbrio.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "isolamento de variáveis",
+      "enunciado": "Dada a equação de Newton $F = m \\cdot a$, se quisermos isolar a massa $m$, qual operação devemos fazer com a aceleração $a$?",
+      "alternativas": [
+        "Elevar ambos os lados ao quadrado",
+        "Subtrair $a$ de ambos os lados",
+        "Multiplicar ambos os lados por $a$",
+        "Somar $a$ em ambos os lados",
+        "Dividir ambos os lados por $a$"
+      ],
+      "correta": "E",
+      "explicacao": "Como a aceleração $a$ está multiplicando a massa $m$, a operação inversa é a divisão. Dividindo ambos os lados por $a$, obtemos $m = \\frac{F}{a}$.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "álgebra aplicada",
+      "enunciado": "Ao manipular equações físicas na Engenharia, se você multiplicar o lado esquerdo da igualdade por 3, o que você é obrigado a fazer com o lado direito para manter a validade matemática?",
+      "alternativas": [
+        "Subtrair 3",
+        "Dividir por 3",
+        "Multiplicar por 3",
+        "Somar 3",
+        "Não fazer nada"
+      ],
+      "correta": "C",
+      "explicacao": "Pelo princípio da equivalência da balança, tudo o que é feito de um lado da igualdade deve ser feito exatamente igual do outro lado para não desequilibrar a expressão.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "equações físicas",
+      "enunciado": "O que significa dizer que uma variável está no denominador de uma fração dentro de uma fórmula?",
+      "alternativas": [
+        "Ela está na parte de baixo da divisão",
+        "Ela não pode ser isolada sob hipótese alguma",
+        "Ela está somando com o numerador",
+        "Ela possui valor negativo obrigatório",
+        "Ela está multiplicando todo o restante da expressão"
+      ],
+      "correta": "A",
+      "explicacao": "O denominador é a parte inferior de uma fração. Variáveis nessa posição exigem cuidado especial, devendo ser multiplicadas para cima antes de qualquer isolamento direto.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "operações inversas",
+      "enunciado": "Se a operação atual em uma fórmula é a divisão por 5, qual é o antídoto matemático correto para aplicar na equação?",
+      "alternativas": [
+        "Aplicar a raiz quinta",
+        "Dividir por 5 novamente",
+        "Somar 5",
+        "Multiplicar por 5",
+        "Subtrair 5"
+      ],
+      "correta": "D",
+      "explicacao": "A operação inversa da divisão é a multiplicação. Multiplicar por 5 anula a divisão por 5 presente na expressão.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "isolamento de variáveis",
+      "enunciado": "O principal objetivo de saber isolar variáveis em uma fórmula física é:",
+      "alternativas": [
+        "Transformar equações em gráficos circulares",
+        "Poder descobrir qualquer parâmetro a partir de uma única lei geral",
+        "Evitar o uso de números decimais",
+        "Eliminar a necessidade de unidades de medida",
+        "Decorar mais equações desnecessárias"
+      ],
+      "correta": "B",
+      "explicacao": "Isolar variáveis permite extrair diferentes grandezas de uma mesma lei física, evitando a necessidade de decorar fórmulas separadas para cada caso prático.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "álgebra aplicada",
+      "enunciado": "Na expressão $y = 3 \\cdot x - 4$, qual é a ordem correta para isolar a incógnita $x$?",
+      "alternativas": [
+        "Primeiro somar 4, depois multiplicar por 3",
+        "Primeiro dividir por 3, depois somar 4",
+        "Primeiro subtrair 4, depois multiplicar por 3",
+        "Apenas isolar sem mexer nos números",
+        "Primeiro somar 4, depois dividir por 3"
+      ],
+      "correta": "E",
+      "explicacao": "Começamos eliminando o termo mais distante (o -4 que subtrai, fazendo a operação inversa de somar 4). Em seguida, lidamos com o 3 que multiplica, aplicando a divisão por 3.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "isolamento de variáveis",
+      "enunciado": "Dada a fórmula da Tensão mecânica $\\sigma = \\frac{F}{A}$, para isolar corretamente a Área $A$ quando ela está no denominador, o aluno deve:",
+      "alternativas": [
+        "Passar o $A$ subtraindo para o lado esquerdo",
+        "Apenas inverter os lados sem alterar as operações",
+        "Dividir ambos os lados por $F$",
+        "Subtrair $\\sigma$ de ambos os lados",
+        "Multiplicar ambos os lados por $A$ e depois dividir por $\\sigma$"
+      ],
+      "correta": "E",
+      "explicacao": "Como a incógnita $A$ está embaixo (denominador), o primeiro passo obrigatório é multiplicá-la para o outro lado ($A \\cdot \\sigma = F$). Depois, divide-se por $\\sigma$ para deixá-la isolada, resultando em $A = \\frac{F}{\\sigma}$.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "equações físicas",
+      "enunciado": "Dada a equação da energia cinética $E_c = \\frac{m \\cdot v^2}{2}$, qual é a expressão correta para a velocidade $v$ após o isolamento completo?",
+      "alternativas": [
+        "$v = \\sqrt{\\frac{2 \\cdot E_c}{m}}$",
+        "$v = \\frac{2 \\cdot E_c}{m}$",
+        "$v = \\sqrt{\\frac{m \\cdot E_c}{2}}$",
+        "$v = \\frac{\\sqrt{2 \\cdot E_c}}{m}$",
+        "$v = \\frac{E_c}{2 \\cdot m}$"
+      ],
+      "correta": "A",
+      "explicacao": "Primeiro multiplicamos por 2 ($2 \\cdot E_c = m \\cdot v^2$), depois dividimos por $m$ ($\\frac{2 \\cdot E_c}{m} = v^2$) e por fim tiramos a raiz quadrada, resultando em $v = \\sqrt{\\frac{2 \\cdot E_c}{m}}$.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "operações inversas",
+      "enunciado": "Se uma obra exige calcular o tempo $t$ na equação horária da posição $s = s_0 + v \\cdot t$, a forma correta de isolar $t$ é:",
+      "alternativas": [
+        "$t = (s - s_0) \\cdot v$",
+        "$t = \\frac{v}{s - s_0}$",
+        "$t = \\frac{s - s_0}{v}$",
+        "$t = s - s_0 - v$",
+        "$t = \\frac{s + s_0}{v}$"
+      ],
+      "correta": "C",
+      "explicacao": "Subtraímos $s_0$ dos dois lados ($s - s_0 = v \\cdot t$) e depois dividimos ambos os lados por $v$, obtendo $t = \\frac{s - s_0}{v}$. Erros comuns incluem inverter a divisão ou esquecer de subtrair o termo inicial.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "isolamento de variáveis",
+      "enunciado": "Na equação $y = \\frac{a \\cdot x + b}{c}$, para isolar a incógnita $x$ que está no numerador, o primeiro passo algébrico ideal é:",
+      "alternativas": [
+        "Dividir ambos os lados por $a$",
+        "Inverter todas as frações da igualdade",
+        "Subtrair $b$ de ambos os lados",
+        "Multiplicar ambos os lados por $c$",
+        "Aplicar raiz quadrada no termo $a \\cdot x$"
+      ],
+      "correta": "D",
+      "explicacao": "Como o $c$ divide toda a expressão do numerador, o primeiro passo para limpar o lado direito é multiplicar ambos os lados por $c$, obtendo $y \\cdot c = a \\cdot x + b$.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "álgebra aplicada",
+      "enunciado": "Deseja-se isolar a massa $m$ na fórmula da força gravitacional ou peso $P = m \\cdot g$. Sabendo que o peso vale 500 N e a gravidade vale 10 m/s², o valor numérico de $m$ e sua operação correspondente são:",
+      "alternativas": [
+        "$m = 500 \\text{ kg}$ (mantendo igual)",
+        "$m = 50 \\text{ kg}$ (dividindo o peso pela gravidade)",
+        "$m = 50 \\text{ kg}$ (somando)",
+        "$m = 490 \\text{ kg}$ (subtraindo)",
+        "$m = 5000 \\text{ kg}$ (multiplicando)"
+      ],
+      "correta": "B",
+      "explicacao": "Isolando $m$ em $P = m \\cdot g$, temos $m = \\frac{P}{g}$. Substituindo os valores, $m = \\frac{500}{10} = 50 \\text{ kg}$. O erro de multiplicar geraria 5000.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "equações físicas",
+      "enunciado": "Analise a relação matemática obtida ao isolar a aceleração na Segunda Lei de Newton ($a = \\frac{F}{m}$). É correto afirmar que:",
+      "alternativas": [
+        "A aceleração e a massa são diretamente proporcionais",
+        "A aceleração e a força são inversamente proporcionais",
+        "A aceleração e a força são diretamente proporcionais",
+        "A aceleração não depende nem da força nem da massa",
+        "A massa e a força são inversamente proporcionais"
+      ],
+      "correta": "C",
+      "explicacao": "Como $F$ está no numerador e $a$ cresce junto com $F$, elas são diretamente proporcionais. Já a massa está no denominador, indicando que quanto maior a massa, menor a aceleração (inversamente proporcionais).",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "isolamento de variáveis",
+      "enunciado": "Um estudante de engenharia precisa isolar o raio $R$ na fórmula da resistência elétrica de um fio $R = \\rho \\cdot \\frac{L}{A}$. Qual é o resultado correto para $R$? (Nota: a questão pede o formato da equação com as variáveis dadas)",
+      "alternativas": [
+        "$R = \\rho - \\frac{L}{A}$",
+        "A própria fórmula já fornece $R$ isolado",
+        "$R = \\rho \\cdot L \\cdot A$",
+        "$R = \\frac{\\rho \\cdot A}{L}$",
+        "$R = \\frac{A}{\\rho \\cdot L}$"
+      ],
+      "correta": "B",
+      "explicacao": "A armadilha da questão é atentar ao enunciado: a variável $R$ já está totalmente isolada no lado esquerdo da igualdade apresentada ($R = \\dots$), não exigindo nenhuma manipulação algébrica adicional.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "álgebra aplicada",
+      "enunciado": "Na equação de dilatação térmica linear $\\Delta L = L_0 \\cdot \\alpha \\cdot \\Delta T$, se quisermos isolar o coeficiente de dilatação térmica $\\alpha$, devemos:",
+      "alternativas": [
+        "Inverter a fração colocando $\\Delta L$ embaixo",
+        "Aplicar a raiz quadrada no termo $\\Delta L$",
+        "Subtrair $L_0$ e $\\Delta T$ da igualdade",
+        "Multiplicar ambos os lados por $L_0$",
+        "Dividir ambos os lados por $L_0 \\cdot \\Delta T$"
+      ],
+      "correta": "E",
+      "explicacao": "Como $L_0$ e $\\Delta T$ estão multiplicando o $\\alpha$, a operação inversa conjunta é dividir toda a expressão do lado esquerdo por esse produto, resultando em $\\alpha = \\frac{\\Delta L}{L_0 \\cdot \\Delta T}$.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "equações físicas",
+      "enunciado": "Se uma igualdade algébrica possui uma incógnita somada a uma fração do tipo $x + \\frac{y}{z} = w$, qual deve ser a prioridade de isolamento para a incógnita $x$?",
+      "alternativas": [
+        "Subtrair a fração $\\frac{y}{z}$ de ambos os lados da igualdade",
+        "Multiplicar toda a equação por $z$ antes de mexer em $x$",
+        "Isolar a fração multiplicando por $w$",
+        "Dividir $x$ por $z$",
+        "Passar o $w$ subtraindo o numerador $y$"
+      ],
+      "correta": "A",
+      "explicacao": "Como o $x$ está somando com a fração inteira, o termo mais distante a ser removido primeiro é a fração inteira. Subtrair $\\frac{y}{z}$ dos dois lados isola o $x$ de forma direta.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "isolamento de variáveis",
+      "enunciado": "Em um canteiro de obras, a análise de vazão de fluidos envolve a equação de Torricelli modificada para tubulações, dada por $v = \\sqrt{2 \\cdot g \\cdot h}$. Para isolar a altura $h$, a sequência correta de operações algébricas completas é:",
+      "alternativas": [
+        "Multiplicar por $h$ e depois elevar ao quadrado",
+        "Subtrair $2 \\cdot g$ e aplicar a raiz quadrada",
+        "Aplicar a raiz quadrada e depois multiplicar por $2 \\cdot g$",
+        "Elevar ambos os lados ao quadrado e depois dividir por $2 \\cdot g$",
+        "Dividir por $2 \\cdot g$ e depois tirar a raiz quadrada"
+      ],
+      "correta": "D",
+      "explicacao": "A incógnita $h$ está presa sob uma raiz quadrada. O primeiro passo é eliminar a raiz elevando ambos os lados ao quadrado ($v^2 = 2 \\cdot g \\cdot h$). Em seguida, como $2 \\cdot g$ multiplica $h$, passamos dividindo, resultando em $h = \\frac{v^2}{2 \\cdot g}$.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "álgebra aplicada",
+      "enunciado": "Dada a fórmula física complexa $P = \\frac{W}{t} + F \\cdot v$, se o engenheiro precisar isolar a força $F$, os passos corretos na ordem exata são:",
+      "alternativas": [
+        "Dividir por $v$, depois subtrair $\\frac{W}{t}$",
+        "Subtrair $\\frac{W}{t}$ de ambos os lados e depois dividir por $v$",
+        "Somar $v$ e subtrair $W$",
+        "Multiplicar por $t$ e depois dividir por $F$",
+        "Passar $v$ dividindo o termo $W / t$"
+      ],
+      "correta": "B",
+      "explicacao": "O termo $\\frac{W}{t}$ está somando com o bloco que contém $F$. Primeiro removemos esse bloco inteiro subtraindo-o de ambos os lados ($P - \\frac{W}{t} = F \\cdot v$). Depois, dividimos por $v$ para isolar o $F$.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "equações físicas",
+      "enunciado": "Considere a equação de deflexão de vigas estruturais simplificada: $y = \\frac{F \\cdot L^3}{3 \\cdot E \\cdot I}$. Para isolar o comprimento $L$, a sequência rigorosa de manipulação algébrica exige:",
+      "alternativas": [
+        "Passar o $3$ multiplicando o $y$ e somar $E$ e $I$",
+        "Tirar a raiz cúbica direto e depois multiplicar por $3EI/F$",
+        "Multiplicar por $3 \\cdot E \\cdot I$, dividir por $F$ e por fim aplicar a raiz cúbica",
+        "Subtrair $3 \\cdot E \\cdot I$ do lado esquerdo",
+        "Dividir tudo por $L^3$ e inverter a fração"
+      ],
+      "correta": "C",
+      "explicacao": "Primeiro tiramos os termos do denominador multiplicando cruzado ($y \\cdot 3 \\cdot E \\cdot I = F \\cdot L^3$). Depois dividimos por $F$ ($\\frac{3 \\cdot y \\cdot E \\cdot I}{F} = L^3$). Por fim, o cubo passa como raiz cúbica.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "operações inversas",
+      "enunciado": "Se uma fórmula de física térmica é dada por $Q = m \\cdot c \\cdot (T_f - T_0)$ e precisamos isolar a temperatura final $T_f$, qual é a pegadinha conceitual que deve ser evitada no tratamento dos parênteses?",
+      "alternativas": [
+        "Inverter a ordem da subtração de temperaturas sem alterar o sinal",
+        "Tratar a temperatura inicial como um expoente negativo",
+        "Aplicar raiz quadrada no termo $T_f - T_0$",
+        "Multiplicar os parênteses por $Q$ antes de qualquer divisão",
+        "Tentar isolar $T_f$ antes de passar $m$ e $c$ dividindo, ou tentar somar $T_0$ prematuramente"
+      ],
+      "correta": "E",
+      "explicacao": "O erro clássico é tentar mexer dentro do parêntese ($T_f - T_0$) antes de eliminar as multiplicações externas. O correto é primeiro passar $m$ e $c$ dividindo ($ \\frac{Q}{m \\cdot c} = T_f - T_0 $) e só então somar $T_0$ aos dois lados.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "isolamento de variáveis",
+      "enunciado": "Dada a equação de uma onda mecânica $v = \\lambda \\cdot f$, se um projetista precisa isolar a frequência $f$ e simultaneamente substituir o comprimento de onda $\\lambda$ por $\\frac{v}{2}$, qual expressão intermediária incorreta revela uma violação das regras da balança?",
+      "alternativas": [
+        "Multiplicar apenas o lado direito por 2 achando que compensa a troca",
+        "Manter a igualdade operando ambos os lados com o mesmo fator",
+        "Escrever $f = \\frac{v}{\\lambda}$ e depois substituir",
+        "Passar o $v$ dividindo o $\\lambda$ sem isolar a variável alvo",
+        "Isolar $f$ corretamente como $f = \\frac{v}{\\lambda}$"
+      ],
+      "correta": "A",
+      "explicacao": "Multiplicar apenas um lado da equação por um fator viola a regra de ouro da balança matemática, desequilibrando instantaneamente a relação física descrita.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "equações físicas",
+      "enunciado": "Dada a fórmula da aceleração centrípeta $a_c = \\frac{v^2}{R}$, se quisermos isolar a velocidade $v$, qual armadilha algébrica deve ser evitada ao lidar com o quadrado e o raio?",
+      "alternativas": [
+        "Elevar o lado esquerdo ao quadrado",
+        "Isolar o raio $R$ no lugar da velocidade",
+        "Multiplicar por $R$ antes de tirar a raiz quadrada",
+        "Tirar a raiz quadrada de $a_c$ antes de multiplicar o $R$ para o outro lado",
+        "Dividir ambos os lados por $v^2$"
+      ],
+      "correta": "D",
+      "explicacao": "Se você tirar a raiz quadrada antes de tirar o $R$ do denominador, cairá em um erro grave de manipulação de frações com raízes. O correto é primeiro multiplicar por $R$ ($a_c \\cdot R = v^2$) e só depois aplicar a raiz quadrada ($v = \\sqrt{a_c \\cdot R}$).",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "operações inversas",
+      "enunciado": "Considere a equação estrutural $F = k \\cdot x^3$, onde $k$ é a rigidez de um material não-linear. Para isolar a deformação $x$, a ordem correta e completa das operações inversas é:",
+      "alternativas": [
+        "Aplicar raiz cúbica primeiro e depois dividir por $k$",
+        "Elevar ao cubo e multiplicar por $k$",
+        "Dividir por $k$ e depois extrair a raiz cúbica de ambos os lados",
+        "Subtrair $k$ e depois elevar a 1/3",
+        "Passar o $x$ multiplicando o $F$"
+      ],
+      "correta": "C",
+      "explicacao": "O $k$ multiplica $x^3$, logo dividimos primeiro por $k$ ($\\frac{F}{k} = x^3$). O expoente 3 é desfeito pela operação inversa da potência cúbica, que é a raiz cúbica (ou expoente $1/3$), resultando em $x = \\sqrt[3]{\\frac{F}{k}}$.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "álgebra aplicada",
+      "enunciado": "Dada a equação de dispersão de energia $E = \\frac{1}{2} \\cdot k \\cdot x^2$, ao isolar a constante elástica $x$ (neste caso, considerando $x$ como a incógnita principal e reordenando), qual é o resultado correto para $x$?",
+      "alternativas": [
+        "$x = \\sqrt{\\frac{E}{2 \\cdot k}}$",
+        "$x = \\frac{2 \\cdot E}{k}$",
+        "$x = \\frac{\\sqrt{2 \\cdot E}}{k}$",
+        "$x = \\sqrt{\\frac{2 \\cdot E}{k}}$",
+        "$x = 2 \\cdot E \\cdot k^2$"
+      ],
+      "correta": "D",
+      "explicacao": "Multiplicamos por 2 ($2E = k \\cdot x^2$), dividimos por $k$ ($\\frac{2E}{k} = x^2$) e tiramos a raiz quadrada, obtendo $x = \\sqrt{\\frac{2E}{k}}$. O erro comum seria esquecer de multiplicar o 2 ou inverter a posição de $k$.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "operações inversas",
+      "enunciado": "Em um canteiro de obras, você precisa calcular o tempo de queda de um destrito a partir de uma laje alta. A fórmula simplificada da posição é $s = \\frac{1}{2} \\cdot g \\cdot t^2$. Para isolar o tempo $t$, qual é a sequência correta de operações a ser aplicada após passar o número $2$ multiplicando o lado esquerdo?",
+      "alternativas": [
+        "Dividir por 2 e depois subtrair a gravidade",
+        "Dividir pela aceleração gravitacional $g$ e depois extrair a raiz quadrada",
+        "Elevar ao quadrado e multiplicar pelo inverso da gravidade",
+        "Extrair a raiz quadrada e depois dividir pela aceleração gravitacional $g$",
+        "Subtrair a aceleração gravitacional $g$ e depois dividir por 2"
+      ],
+      "correta": "B",
+      "explicacao": "Primeiro, multiplicamos por 2 para eliminar a fração, resultando em $2 \\cdot s = g \\cdot t^2$. Em seguida, dividimos ambos os lados por $g$ para deixar $t^2$ isolado ($\\frac{2 \\cdot s}{g} = t^2$). Por fim, aplicamos a operação inversa da potência, que é a raiz quadrada, obtendo $t = \\sqrt{\\frac{2 \\cdot s}{g}}$. O erro comum de extrair a raiz antes de dividir por $g$ deixa a gravidade dentro da raiz de forma incorreta.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "isolamento de variáveis",
+      "enunciado": "Um projetista precisa isolar a temperatura final $T_2$ na equação de balanço térmico de estruturas metálicas dada por $Q = m \\cdot c \\cdot (T_2 - T_1)$. Qual é a expressão algébrica correta após o isolamento completo?",
+      "alternativas": [
+        "$T_2 = \\frac{Q}{m \\cdot c} - T_1$",
+        "$T_2 = \\frac{Q + T_1}{m \\cdot c}$",
+        "$T_2 = \\frac{Q - m \\cdot c}{T_1}$",
+        "$T_2 = Q \\cdot m \\cdot c + T_1$",
+        "$T_2 = \\frac{Q}{m \\cdot c} + T_1$"
+      ],
+      "correta": "E",
+      "explicacao": "Primeiro, dividimos ambos os lados por $(m \\cdot c)$ para eliminar a multiplicação que afeta o parêntese, ficando com $\\frac{Q}{m \\cdot c} = T_2 - T_1$. Em seguida, para isolar $T_2$, aplicamos a operação inversa da subtração, somando $T_1$ aos dois lados. Isso resulta em $T_2 = \\frac{Q}{m \\cdot c} + T_1$. O erro comum é subtrair $T_1$ em vez de somar, ou esquecer de dividir o termo $Q$ pelo produto da massa e do calor específico.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "álgebra aplicada",
+      "enunciado": "Ao calcular a resistência equivalente de um circuito elétrico simplificado com dois resistores em paralelo, a relação é dada por $\\frac{1}{R_{eq}} = \\frac{1}{R_1} + \\frac{1}{R_2}$. Se o engenheiro precisa isolar a resistência $R_1$, qual é a expressão algébrica correta?",
+      "alternativas": [
+        "$R_1 = \\frac{R_{eq} \\cdot R_2}{R_2 - R_{eq}}$",
+        "$R_1 = \\frac{R_2 - R_{eq}}{R_{eq} \\cdot R_2}$",
+        "$R_1 = \\frac{1}{R_{eq}} - \\frac{1}{R_2}$",
+        "$R_1 = R_{eq} - R_2$",
+        "$R_1 = R_2 - R_{eq}$"
+      ],
+      "correta": "A",
+      "explicacao": "Para isolar $\\frac{1}{R_1}$, primeiro subtraímos $\\frac{1}{R_2}$ de ambos os lados, obtendo $\\frac{1}{R_1} = \\frac{1}{R_{eq}} - \\frac{1}{R_2}$. Fazendo o denominador comum no lado direito, temos $\\frac{1}{R_1} = \\frac{R_2 - R_{eq}}{R_{eq} \\cdot R_2}$. Por fim, como a incógnita está no denominador, invertemos (ou multiplicamos cruzado) ambos os lados da equação para obter $R_1 = \\frac{R_{eq} \\cdot R_2}{R_2 - R_{eq}}$. O erro comum é apenas subtrair os valores diretamente sem considerar as frações.",
+      "fonte": "gemini"
+    }
+  ]
+}

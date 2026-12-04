@@ -1,0 +1,455 @@
+{
+  "aula": "quimica-m01-a06",
+  "questoes": [
+    {
+      "dificuldade": "facil",
+      "assunto": "sistema internacional de unidades",
+      "enunciado": "No Sistema Internacional de unidades (SI), qual é a unidade fundamental utilizada para medir a grandeza física de quantidade de substância?",
+      "alternativas": [
+        "Segundo",
+        "Quilograma",
+        "Kelvin",
+        "Mol",
+        "Metro"
+      ],
+      "correta": "D",
+      "explicacao": "No SI, a quantidade de substância é medida em mol. Quilograma mede massa, metro mede comprimento, kelvin mede temperatura e segundo mede tempo.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "conversão de unidades",
+      "enunciado": "Durante uma atividade prática no laboratório, você mediu um volume de 450 cm³ de um líquido. Qual é o valor desse volume expresso em mililitros (mL)?",
+      "alternativas": [
+        "0,45 mL",
+        "4,5 mL",
+        "450 mL",
+        "4.500 mL",
+        "45 mL"
+      ],
+      "correta": "C",
+      "explicacao": "Sabemos que 1 cm³ equivale exatamente a 1 mL. Portanto, 450 cm³ correspondem a 450 mL. Erros comuns ocorrem ao dividir ou multiplicar por 1.000 por confusão com litros.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "densidade",
+      "enunciado": "Um bloco de metal possui massa de 200 g e ocupa um volume de 50 cm³. Qual é a densidade desse material?",
+      "alternativas": [
+        "0,25 g/cm³",
+        "2,5 g/cm³",
+        "10,0 g/cm³",
+        "150,0 g/cm³",
+        "4,0 g/cm³"
+      ],
+      "correta": "E",
+      "explicacao": "A densidade é calculada dividindo a massa pelo volume. Logo, d = 200 g / 50 cm³, o que resulta em 4,0 g/cm³. Dividir 50 por 200 leva incorretamente a 0,25.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "escalas de temperatura",
+      "enunciado": "Em um dia quente de verão em Porto Alegre, a temperatura registrada é de 27 °C. Qual é essa temperatura convertida para a escala Kelvin, utilizando a aproximação padrão de 273?",
+      "alternativas": [
+        "546 K",
+        "300 K",
+        "273 K",
+        "303 K",
+        "246 K"
+      ],
+      "correta": "B",
+      "explicacao": "Para converter Celsius para Kelvin, somamos 273 ao valor em Celsius. Assim, 27 + 273 = 300 K. Subtrair 273 leva ao erro de 246 K.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "sistema internacional de unidades",
+      "enunciado": "Qual das seguintes grandezas físicas NÃO pertence ao grupo das unidades fundamentales do Sistema Internacional (SI) apresentadas no texto?",
+      "alternativas": [
+        "Volume",
+        "Massa",
+        "Temperatura",
+        "Comprimento",
+        "Tempo"
+      ],
+      "correta": "A",
+      "explicacao": "O volume é uma grandeza derivada, obtida pela multiplicação de comprimentos. Comprimento, massa, tempo e temperatura são grandezas fundamentais no SI.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "conversão de unidades",
+      "enunciado": "Um reservatório na engenharia armazena 3 m³ de água. Sabendo que 1 m³ equivale a 1.000 litros, qual é o volume total de água em litros?",
+      "alternativas": [
+        "3.000 L",
+        "30.000 L",
+        "300 L",
+        "30 L",
+        "3.000.000 L"
+      ],
+      "correta": "A",
+      "explicacao": "Basta multiplicar o valor em metros cúbicos por 1.000. Logo, 3 x 1.000 = 3.000 litros. Errar a quantidade de zeros leva aos valores de 300 ou 30.000.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "densidade",
+      "enunciado": "A densidade da água pura é de aproximadamente 1,0 g/cm³. Se você cortar um bloco de gelo de 1 kg exatamente ao meio, o que acontecerá com a densidade da nova peça de gelo?",
+      "alternativas": [
+        "A densidade cairá pela metade",
+        "A densidade dobrará",
+        "A densidade cairá para zero",
+        "A densidade aumentará quatro vezes",
+        "A densidade continuará exatamente a mesma"
+      ],
+      "correta": "E",
+      "explicacao": "A densidade é uma propriedade específica da matéria. Dividir o objeto ao meio divide proporcionalmente sua massa e seu volume, mantendo a razão entre eles constante.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "escalas de temperatura",
+      "enunciado": "O zero absoluto corresponde à temperatura teórica onde o movimento das partículas cessa. Qual é esse valor na escala Kelvin?",
+      "alternativas": [
+        "-273,15 K",
+        "373,15 K",
+        "0 K",
+        "273,15 K",
+        "100 K"
+      ],
+      "correta": "C",
+      "explicacao": "A escala Kelvin é a escala absoluta, cujo ponto de menor valor possível, o zero absoluto, é definido como 0 K.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "sistema internacional de unidades",
+      "enunciado": "Qual é a unidade padrão de massa no Sistema Internacional (SI)?",
+      "alternativas": [
+        "Libra",
+        "Quilograma",
+        "Tonelada",
+        "Miligrama",
+        "Grama"
+      ],
+      "correta": "B",
+      "explicacao": "A unidade padrão oficial de massa no SI é o quilograma (kg), e não o grama, embora o grama seja muito usado na química laboratorial.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "conversão de unidades",
+      "enunciado": "O prefixo 'mili' (m) utilizado no Sistema Internacional representa qual potência de dez?",
+      "alternativas": [
+        "10 elevado a 3",
+        "10 elevado a -2",
+        "10 elevado a 2",
+        "10 elevado a -3",
+        "10 elevado a -1"
+      ],
+      "correta": "D",
+      "explicacao": "O prefixo mili indica a divisão por 1.000, o que corresponde a 10 elevado a -3 (ou 0,001).",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "densidade",
+      "enunciado": "Um cilindro de laboratório contém um líquido desconhecido. Se 400 mL desse líquido possuem uma massa de 320 g, qual é a sua densidade em g/cm³?",
+      "alternativas": [
+        "80,0 g/cm³",
+        "0,8 g/cm³",
+        "1.280 g/cm³",
+        "8,0 g/cm³",
+        "1,25 g/cm³"
+      ],
+      "correta": "B",
+      "explicacao": "Como 1 mL equivale a 1 cm³, o volume é 400 cm³. Dividindo a massa pelo volume (320 / 400), encontramos 0,8 g/cm³. Inverter a divisão resulta em 1,25.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "conversão de unidades",
+      "enunciado": "Um engenheiro civil precisa calcular a massa de uma viga de concreto cujo volume é de 0,02 m³. Sabendo que a densidade do concreto empregado é de 2.500 kg/m³, qual é a massa da viga em quilogramas?",
+      "alternativas": [
+        "5 kg",
+        "25 kg",
+        "500 kg",
+        "50 kg",
+        "125.000 kg"
+      ],
+      "correta": "D",
+      "explicacao": "Isolando a massa na fórmula da densidade, temos massa igual a densidade multiplicada pelo volume. Multiplicando 2.500 por 0,02, cancelamos o metro cúbico e obtemos 50 kg.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "escalas de temperatura",
+      "enunciado": "Um experimento científico requer que a temperatura de uma solução seja mantida exatamente a 320 K. Qual é essa temperatura na escala Celsius?",
+      "alternativas": [
+        "593 °C",
+        "93 °C",
+        "53 °C",
+        "25 °C",
+        "47 °C"
+      ],
+      "correta": "E",
+      "explicacao": "Utilizando a relação T(K) = T(°C) + 273, isolamos a temperatura em Celsius subtraindo 273 de 320, o que resulta em 47 °C.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "sistema internacional de unidades",
+      "enunciado": "Na física e na engenharia, diferencia-se massa de peso. Assinale a alternativa que descreve corretamente a principal diferença conceitual entre essas duas grandezas.",
+      "alternativas": [
+        "A massa é uma quantidade de matéria constante, e o peso é a força de atração gravitacional sobre essa massa.",
+        "A massa depende da gravidade do local, enquanto o peso é constante.",
+        "O peso é medido em quilogramas e a massa em Newtons.",
+        "O peso mede a quantidade de matéria, enquanto a massa mede uma força.",
+        "A massa e o peso possuem exatamente a mesma unidade de medida no SI."
+      ],
+      "correta": "A",
+      "explicacao": "A massa é a quantidade de matéria inalterável do corpo, medida em kg. O peso é a força gravitacional exercida sobre essa massa, medida em Newtons.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "densidade",
+      "enunciado": "Dois líquidos imiscíveis, A e B, possuem densidades de 0,7 g/cm³ e 1,2 g/cm³, respectivamente. Se eles forem colocados juntos em um béquer com água pura (densidade de 1,0 g/cm³), como eles se organizarão de cima para baixo?",
+      "alternativas": [
+        "Líquido A, depois Líquido B, depois Água",
+        "Os três líquidos irão se misturar homogeneamente",
+        "Líquido A, depois Água, depois Líquido B",
+        "Água, depois Líquido A, depois Líquido B",
+        "Líquido B, depois Água, depois Líquido A"
+      ],
+      "correta": "C",
+      "explicacao": "Os materiais menos densos ficam na camada superior e os mais densos afundam. Como o líquido A tem densidade 0,7 (menor que a água), ele fica no topo; a água fica no meio; e o líquido B, com densidade 1,2, vai para o fundo.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "conversão de unidades",
+      "enunciado": "Um frasco de reagente químico contém 1,5 litros de solução. Qual é o volume dessa solução expresso em centímetros cúbicos (cm³)?",
+      "alternativas": [
+        "1.500.000 cm³",
+        "150 cm³",
+        "1.500 cm³",
+        "1,5 cm³",
+        "15 cm³"
+      ],
+      "correta": "C",
+      "explicacao": "Sabemos que 1 litro equivale a 1 dm³, que por sua vez equivale a 1.000 cm³. Multiplicando 1,5 litros por 1.000, obtemos 1.500 cm³.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "sistema internacional de unidades",
+      "enunciado": "Ao analisar um projeto estrutural, um engenheiro se depara com a unidade megapascal (MPa) para medir pressão. Utilizando os prefixos do SI, o prefixo 'mega' representa qual potência de dez?",
+      "alternativas": [
+        "10 elevado a 3",
+        "10 elevado a 9",
+        "10 elevado a -3",
+        "10 elevado a 6",
+        "10 elevado a -6"
+      ],
+      "correta": "D",
+      "explicacao": "O prefixo mega representa um fator de um milhão, ou seja, 10 elevado a 6. O prefixo quilo é 10 elevado a 3.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "densidade",
+      "enunciado": "Um bloco maciço de um metal desconhecido tem formato cúbico, com aresta de 2 cm. Se a sua massa medida em uma balança analítica é de 64 g, qual é a densidade desse metal?",
+      "alternativas": [
+        "8 g/cm³",
+        "4 g/cm³",
+        "16 g/cm³",
+        "32 g/cm³",
+        "128 g/cm³"
+      ],
+      "correta": "A",
+      "explicacao": "Primeiro calculamos o volume do cubo elevando a aresta ao cubo: 2 cm x 2 cm x 2 cm = 8 cm³. Em seguida, dividimos a massa pelo volume: 64 g / 8 cm³ = 8 g/cm³.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "escalas de temperatura",
+      "enunciado": "Uma substância sofreu uma variação de temperatura de 50 °C durante um processo químico. Qual foi o valor dessa mesma variação de temperatura expressa na escala Kelvin?",
+      "alternativas": [
+        "323 K",
+        "500 K",
+        "273 K",
+        "373 K",
+        "50 K"
+      ],
+      "correta": "E",
+      "explicacao": "Como as escalas Celsius e Kelvin possuem a mesma graduação (o tamanho do grau é o mesmo), uma variação de temperatura é numericamente idêntica em ambas as escalas. A constante 273 só é somada ao converter valores absolutos, não variações.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "conversão de unidades",
+      "enunciado": "Transformando 5.400 segundos em horas, qual é o tempo correspondente?",
+      "alternativas": [
+        "0,9 horas",
+        "1,5 horas",
+        "9,0 horas",
+        "90 horas",
+        "54 horas"
+      ],
+      "correta": "B",
+      "explicacao": "Uma hora possui 3.600 segundos (ou 60 minutos x 60 segundos). Dividindo 5.400 por 3.600, encontramos 1,5 horas.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "conversão de unidades",
+      "enunciado": "Uma tubulação de água em um grande projeto de engenharia civil conduz um fluxo de 500 litros por minuto. Qual é a vazão dessa tubulação expressa em metros cúbicos por segundo (m³/s)?",
+      "alternativas": [
+        "0,0083 m³/s",
+        "8,333 m³/s",
+        "0,833 m³/s",
+        "30,0 m³/s",
+        "0,083 m³/s"
+      ],
+      "correta": "A",
+      "explicacao": "Primeiro convertemos litros para metros cúbicos dividindo por 1.000, o que resulta em 0,5 m³ por minuto. Em seguida, dividimos por 60 segundos para obter a unidade temporal por segundo: 0,5 / 60 aproximadamente 0,00833 m³/s.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "densidade",
+      "enunciado": "Um bloco de madeira maciça tem dimensões de 10 cm x 20 cm x 50 cm e massa de 6 kg. Se esse bloco for colocado em uma piscina preenchida com água salgada (densidade de 1,025 g/cm³), qual porcentagem do volume do bloco ficará submersa na água?",
+      "alternativas": [
+        "48,8%",
+        "60,0%",
+        "58,5%",
+        "82,3%",
+        "75,5%"
+      ],
+      "correta": "C",
+      "explicacao": "Primeiro calculamos o volume total do bloco: 10 x 20 x 50 = 10.000 cm³. A densidade do bloco é a massa dividida pelo volume: 6.000 g / 10.000 cm³ = 0,6 g/cm³. Pelo princípio de Arquimedes, a fração submersa é a razão entre a densidade do objeto e a densidade do líquido: 0,6 / 1,025 = 0,5853, o que corresponde a 58,5%.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "escalas de temperatura",
+      "enunciado": "Existe uma temperatura específica na qual a leitura na escala Fahrenheit coincide numericamente com a leitura na escala Celsius (F = C). Sabendo que a relação de conversão entre Celsius e Kelvin é T(K) = T(°C) + 273,15, qual é essa temperatura coincidente expressa na escala Kelvin?",
+      "alternativas": [
+        "350,15 K",
+        "-40 K",
+        "313,15 K",
+        "273,15 K",
+        "233,15 K"
+      ],
+      "correta": "E",
+      "explicacao": "A temperatura em que Celsius e Fahrenheit coincidem é -40°C. Para converter esse valor para Kelvin, somamos 273,15: -40 + 273,15 = 233,15 K. Alunos que confundem o ponto de congelação da água acabam marcando 273,15 K incorretamente.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "sistema internacional de unidades",
+      "enunciado": "Uma obra de engenharia civil utiliza uma viga de sustentação submetida a uma tensão mecânica de 250 megapascais (MPa). Sabendo que 1 Pa equivale a 1 N/m² e que o mega representa 10 elevado a 6, qual é a força exercida, em Newtons, sobre uma área de seção transversal de 5 cm²?",
+      "alternativas": [
+        "1,25 N",
+        "125.000 N",
+        "1.250.000 N",
+        "125 N",
+        "1.250 N"
+      ],
+      "correta": "B",
+      "explicacao": "A pressão é Força / Área, logo Força = Pressão x Área. Convertendo a pressão para unidades básicas: 250 MPa = 250 x 10 elevado a 6 N/m². Convertendo a área para metros quadrados: 5 cm² = 5 x 10 elevado a -4 m². Multiplicando os dois valores: (250 x 10 elevado a 6) x (5 x 10 elevado a -4) = 1.250 x 10 elevado a 2 = 125.000 N.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "escalas de temperatura",
+      "enunciado": "Um reator químico opera a uma temperatura de 450 K. Um técnico precisa elevar essa temperatura em 36% do seu valor atual. Qual será a nova temperatura do reator expressa na escala Celsius?",
+      "alternativas": [
+        "177 °C",
+        "450 °C",
+        "885 °C",
+        "339 °C",
+        "612 °C"
+      ],
+      "correta": "D",
+      "explicacao": "Primeiro calculamos o acréscimo em Kelvin: 36% de 450 K = 0,36 x 450 = 162 K. A nova temperatura em Kelvin é 450 + 162 = 612 K. Em seguida, convertemos para Celsius subtraindo 273: 612 - 273 = 339 °C.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "densidade",
+      "enunciado": "Um frasco volumétrico perfeitamente limpo e seco tem massa de 50 g quando vazio. Quando completamente preenchido com água pura (densidade de 1,0 g/cm³), sua massa total passa a ser de 150 g. Quando o mesmo frasco é preenchido totalmente com um ácido concentrado, sua massa total passa a ser de 230 g. Qual é a densidade relativa desse ácido em relação à água?",
+      "alternativas": [
+        "4,60",
+        "2,30",
+        "1,80",
+        "1,53",
+        "1,30"
+      ],
+      "correta": "C",
+      "explicacao": "A massa de água que preenche o frasco é 150 - 50 = 100 g, o que indica um volume interno de 100 cm³ (já que a densidade da água é 1,0 g/cm³). A massa do ácido é 230 - 50 = 180 g. A densidade do ácido é a sua massa dividida pelo volume do frasco: 180 g / 100 cm³ = 1,80 g/cm³. Como a densidade da água é 1,0 g/cm³, a densidade relativa é 1,80.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "sistema internacional de unidades",
+      "enunciado": "Em um canteiro de obras, uma tubulação metálica conduz água a uma vazão volumétrica constante de 3.000 litros por hora. Considerando as unidades oficiais do Sistema Internacional (SI) para comprimento e tempo, qual é a representação correta dessa vazão?",
+      "alternativas": [
+        "0,000833 m³/s",
+        "0,05 m³/s",
+        "3.000 m³/s",
+        "8,33 m³/s",
+        "3 m³/s"
+      ],
+      "correta": "A",
+      "explicacao": "A unidade do SI para volume é o metro cúbico (m³) e para o tempo é o segundo (s). Sabemos que 1.000 litros equivalem a 1 m³, logo 3.000 litros correspondem a 3 m³. O tempo de uma hora equivale a 3.600 segundos. Dividindo o volume em m³ pelo tempo em segundos, temos 3 / 3.600 = 0,000833 m³/s. Quem errou a conversão do tempo multiplicou em vez de dividir, ou confundiu as unidades fundamentais.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "densidade",
+      "enunciado": "Um frasco de laboratório vazio possui massa de 40 g. Quando totalmente preenchido com um líquido A, a massa total passa a ser 120 g. Quando preenchido totalmente com um líquido B, cuja densidade é de 1,5 g/cm³, a massa total do frasco com o líquido passa a ser 160 g. Qual é a densidade do líquido A?",
+      "alternativas": [
+        "0,8 g/cm³",
+        "1,2 g/cm³",
+        "1,33 g/cm³",
+        "0,5 g/cm³",
+        "1,0 g/cm³"
+      ],
+      "correta": "E",
+      "explicacao": "A massa do líquido B é a massa total (160 g) menos a massa do frasco (40 g), o que resulta em 120 g. Sabendo que a densidade do líquido B é 1,5 g/cm³, calculamos o volume do frasco: V = m / d = 120 / 1,5 = 80 cm³. Como o frasco está totalmente cheio em ambos os casos, o volume do líquido A também é 80 cm³. A massa do líquido A é 120 g - 40 g = 80 g. A densidade de A é 80 g / 80 cm³ = 1,0 g/cm³. Erros comuns ocorrem ao esquecer de subtrair a massa do frasco vazio.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "escalas de temperatura",
+      "enunciado": "Em um processo industrial monitorado por sensores, um reator químico opera a uma temperatura absoluta de 400 K. Devido a uma alteração nos parâmetros, a temperatura precisa ser elevada em exatamente 45 °C. Qual será a nova temperatura do reator expressa na escala Kelvin?",
+      "alternativas": [
+        "673,15 K",
+        "445,00 K",
+        "425,00 K",
+        "328,15 K",
+        "471,85 K"
+      ],
+      "correta": "B",
+      "explicacao": "Uma variação de temperatura em graus Celsius é numericamente igual à variação na escala Kelvin, pois o tamanho das divisões das duas escalas é o mesmo. Assim, elevar a temperatura em 45 °C equivale a somar 45 K diretamente à temperatura atual em Kelvin. Portanto, 400 K + 45 K = 445 K. Um erro comum é tentar converter 400 K para Celsius primeiro ou somar 273,15 de forma incorreta achando que se trata de uma conversão de ponto fixo.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "conversão de unidades",
+      "enunciado": "Um bloco maciço e cúbico de um metal nobre possui aresta igual a 5 centímetros. Sabendo que a massa total desse bloco é de 2.650 gramas, qual é a densidade desse metal expressa em quilogramas por metro cúbico (kg/m³)?",
+      "alternativas": [
+        "530,0 kg/m³",
+        "2.650,0 kg/m³",
+        "53.000,0 kg/m³",
+        "21.200,0 kg/m³",
+        "21,2 kg/m³"
+      ],
+      "correta": "D",
+      "explicacao": "O volume do cubo é calculado elevando a aresta ao cubo: V = (5 cm)³ = 125 cm³. Convertendo a massa para quilogramas: m = 2.650 g = 2,65 kg. Convertendo o volume para metros cúbicos, lembre-se que 1 m = 100 cm, logo 1 m³ = 1.000.000 cm³. O volume em m³ é 125 / 1.000.000 = 0,000125 m³. A densidade é d = m / V = 2,65 kg / 0,000125 m³ = 21.200 kg/m³. Outra forma é calcular direto em g/cm³ (2.650 / 125 = 21,2 g/cm³) e multiplicar por 1.000 para passar para kg/m³. O erro mais comum é esquecer de elevar a conversão de cm para m ao cubo.",
+      "fonte": "gemini"
+    }
+  ]
+}

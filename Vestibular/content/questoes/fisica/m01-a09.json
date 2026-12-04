@@ -1,0 +1,455 @@
+{
+  "aula": "fisica-m01-a09",
+  "questoes": [
+    {
+      "dificuldade": "facil",
+      "assunto": "interpretação de gráficos",
+      "enunciado": "Se um gráfico de Posição em função do Tempo apresenta uma linha perfeitamente horizontal, o que isso significa sobre o corpo analisado?",
+      "alternativas": [
+        "O corpo está acelerando constantemente",
+        "O corpo está em movimento retilíneo uniforme e rápido",
+        "O corpo está retornando para a origem",
+        "O corpo está em repouso",
+        "O tempo parou de passar"
+      ],
+      "correta": "D",
+      "explicacao": "Uma linha horizontal em um gráfico de posição x tempo indica que a posição não se altera conforme o tempo passa, ou seja, a variação de espaço é zero e o objeto está parado. A alternativa que diz que o tempo parou está conceitualmente errada, pois o eixo horizontal continua avançando.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "inclinação da reta",
+      "enunciado": "Em um gráfico de Velocidade em função do Tempo, o que a inclinação da reta (coeficiente angular) representa fisicamente?",
+      "alternativas": [
+        "A inércia",
+        "A força aplicada",
+        "O deslocamento",
+        "A posição",
+        "A aceleração"
+      ],
+      "correta": "E",
+      "explicacao": "A inclinação da reta em um gráfico de velocidade por tempo é a variação da velocidade dividida pela variação do tempo, o que define exatamente a aceleração. Escolher posição ou deslocamento são confusões comuns com gráficos de posição.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "área sob a curva",
+      "enunciado": "Para calcular o deslocamento de um veículo a partir de um gráfico de Velocidade versus Tempo, qual ferramenta matemática devemos utilizar?",
+      "alternativas": [
+        "A área sob a curva",
+        "A inclinação da reta",
+        "O produto entre o tempo inicial e o tempo final",
+        "O ponto de intercepto com o eixo vertical",
+        "A raiz quadrada da velocidade máxima"
+      ],
+      "correta": "A",
+      "explicacao": "O deslocamento em um gráfico de velocidade x tempo é obtido calculando o espaço acumulado entre a linha do gráfico e o eixo horizontal, que corresponde à área sob a curva. A inclinação daria a aceleração, e não o deslocamento.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "plano cartesiano",
+      "enunciado": "No plano cartesiano usado na análise de fenômenos físicos, como é chamado o eixo vertical (eixo y)?",
+      "alternativas": [
+        "Eixo da base",
+        "Eixo das ordenadas",
+        "Eixo das abscissas",
+        "Eixo do tempo",
+        "Eixo horizontal"
+      ],
+      "correta": "B",
+      "explicacao": "O eixo vertical é formalmente conhecido como eixo das ordenadas ou eixo y, onde colocamos a variável dependente. O eixo horizontal é o das abscissas.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "interpretação de gráficos",
+      "enunciado": "Em um canteiro de obras, você analisa o gráfico de deformação de uma viga. Uma reta inclinada para cima indica que:",
+      "alternativas": [
+        "A grandeza do eixo vertical diminui rapidamente",
+        "O material perdeu totalmente a resistência",
+        "A grandeza do eixo vertical aumenta de forma proporcional ao eixo horizontal",
+        "A estrutura está colapsando instantaneamente",
+        "Não há nenhuma relação entre as grandezas"
+      ],
+      "correta": "C",
+      "explicacao": "Uma reta inclinada para cima indica que, à medida que a variável independente cresce, a variável dependente também cresce de maneira proporcional. Reta para baixo indicaria diminuição.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "interpretação de gráficos",
+      "enunciado": "O que acontece com a taxa de variação de uma grandeza quando a linha de um gráfico físico é uma reta perfeitamente horizontal?",
+      "alternativas": [
+        "A taxa de variação cresce sem parar",
+        "A taxa de variação é máxima",
+        "A taxa de variação é zero",
+        "A taxa de variação é imprevisível",
+        "A taxa de variação é negativa"
+      ],
+      "correta": "C",
+      "explicacao": "Se a reta é horizontal, a grandeza não sofre variações ao longo do eixo horizontal, o que significa que a sua taxa de variação (inclinação) é nula (zero).",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "plano cartesiano",
+      "enunciado": "Qual alternativa descreve corretamente o papel da variável independente em um gráfico físico?",
+      "alternativas": [
+        "Corresponde apenas ao ponto onde a reta cruza o eixo y",
+        "É o valor obtido pela área sob a curva",
+        "É sempre a velocidade do corpo",
+        "Fica no eixo vertical e depende do resultado",
+        "Fica no eixo horizontal e é controlada ou avança de forma autônoma"
+      ],
+      "correta": "E",
+      "explicacao": "A variável independente é aquela que escolhemos ou que decorre autonomamente (como o tempo), sendo posicionada no eixo horizontal. A dependente fica no eixo vertical.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "inclinação da reta",
+      "enunciado": "Em um gráfico de Posição em função do Tempo, um objeto que se move com velocidade constante terá sua representação gráfica como:",
+      "alternativas": [
+        "Uma linha em zigue-zague",
+        "Um círculo perfeito",
+        "Uma linha vertical",
+        "Uma reta inclinada",
+        "Uma curva parabólica"
+      ],
+      "correta": "D",
+      "explicacao": "Como a velocidade é a inclinação da reta no gráfico de posição x tempo, uma velocidade constante gera uma inclinação constante, ou seja, uma linha reta inclinada. Curvas indicam aceleração variável.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "área sob a curva",
+      "enunciado": "Se a unidade do eixo vertical é metros por segundo ($m/s$) e a unidade do eixo horizontal é segundos ($s$), qual é a unidade resultante da multiplicação dessas grandezas para o cálculo da área?",
+      "alternativas": [
+        "Joule ($J$)",
+        "Metros ($m$)",
+        "Metros por segundo ao quadrado ($m/s^2$)",
+        "Segundos ao quadrado ($s^2$)",
+        "Newton ($N$)"
+      ],
+      "correta": "B",
+      "explicacao": "Multiplicando $(m/s) \\cdot s$, os segundos se cancelam, resultando apenas em metros ($m$), que é a unidade de medida de comprimento ou deslocamento.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "inclinação da reta",
+      "enunciado": "Um objeto move-se de modo que sua posição muda de $10\\ m$ para $40\\ m$ enquanto o tempo passa de $2\\ s$ a $7\\ s$. Qual é a velocidade desse objeto, obtida pela inclinação da reta no gráfico de posição x tempo?",
+      "alternativas": [
+        "$6{,}0\\ m/s$",
+        "$3{,}0\\ m/s$",
+        "$5{,}0\\ m/s$",
+        "$8{,}0\\ m/s$",
+        "$10{,}0\\ m/s$"
+      ],
+      "correta": "A",
+      "explicacao": "A velocidade é a variação do espaço dividida pela variação do tempo: $v = \\frac{40 - 10}{7 - 2} = \\frac{30}{5} = 6{,}0\\ m/s$. Erros comuns incluem subtrair os valores errados ou inverter numerador e denominador.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "área sob a curva",
+      "enunciado": "Um veículo parte do repouso e sua velocidade aumenta de forma constante até atingir $30\\ m/s$ em um intervalo de $10\\ s$. Qual foi a distância total percorrida pelo veículo nesse período?",
+      "alternativas": [
+        "$150\\ m$",
+        "$300\\ m$",
+        "$75\\ m$",
+        "$3.000\\ m$",
+        "$30\\ m$"
+      ],
+      "correta": "A",
+      "explicacao": "O gráfico de velocidade x tempo forma um triângulo de base $10\\ s$ e altura $30\\ m/s$. A área sob a curva é $\\frac{10 \\cdot 30}{2} = 150\\ m$. Multiplicar base por altura sem dividir por dois leva ao erro de $300\\ m$.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "interpretação de gráficos",
+      "enunciado": "Analise um gráfico de Velocidade x Tempo onde a reta começa em $0\\ m/s$ no instante $0\\ s$ e chega a $20\\ m/s$ no instante $4\\ s$. Qual é a aceleração do móvel?",
+      "alternativas": [
+        "$80{,}0\\ m/s^2$",
+        "$10{,}0\\ m/s^2$",
+        "$5{,}0\\ m/s^2$",
+        "$8{,}0\\ m/s^2$",
+        "$2{,}5\\ m/s^2$"
+      ],
+      "correta": "C",
+      "explicacao": "A aceleração é a inclinação da reta no gráfico de velocidade x tempo: $a = \\frac{20 - 0}{4 - 0} = \\frac{20}{4} = 5{,}0\\ m/s^2$. Dividir o tempo pela velocidade geraria um valor invertido.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "área sob a curva",
+      "enunciado": "Um ensaio de laboratório de engenharia gera um gráfico de Força versus Deslocamento onde a força permanece constante em $50\\ N$ enquanto o objeto se desloca de $0\\ m$ até $4\\ m$. Qual é o trabalho (área sob a curva) realizado por essa força?",
+      "alternativas": [
+        "$12{,}5\\ J$",
+        "$50\\ J$",
+        "$400\\ J$",
+        "$200\\ J$",
+        "$100\\ J$"
+      ],
+      "correta": "D",
+      "explicacao": "Como a força é constante, o gráfico forma um retângulo com base igual a $4\\ m$ e altura igual a $50\\ N$. A área é base vezes altura: $4 \\cdot 50 = 200\\ J$. O erro de $100\\ J$ viria de dividir por dois como se fosse um triângulo.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "inclinação da reta",
+      "enunciado": "Em um gráfico de Posição x Tempo, a reta passa exatamente pelos pontos $A(1\\ s, 3\\ m)$ e $B(4\\ s, 15\\ m)$. Qual é o valor da velocidade do objeto?",
+      "alternativas": [
+        "$15\\ m/s$",
+        "$4\\ m/s$",
+        "$12\\ m/s$",
+        "$5\\ m/s$",
+        "$3\\ m/s$"
+      ],
+      "correta": "B",
+      "explicacao": "Aplicando a fórmula da inclinação: $v = \\frac{15 - 3}{4 - 1} = \\frac{12}{3} = 4\\ m/s$. Dividir $15$ por $4$ diretamente desconsidera o ponto inicial e leva a erro.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "interpretação de gráficos",
+      "enunciado": "Se um gráfico físico apresenta uma inclinação negativa (uma reta decrescente que vai descendo da esquerda para a direita), o que isso indica sobre a grandeza do eixo vertical?",
+      "alternativas": [
+        "Os eixos foram trocados por engano",
+        "A grandeza está aumentando constantemente",
+        "A grandeza permanece constante e igual a zero",
+        "A grandeza sofre uma aceleração positiva",
+        "A grandeza está diminuindo com o passar do tempo"
+      ],
+      "correta": "E",
+      "explicacao": "Uma inclinação negativa significa que o coeficiente angular é menor que zero, indicando que a variável dependente diminui de valor à medida que a variável independente avança.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "área sob a curva",
+      "enunciado": "Um caminhão em teste de frenagem tem sua velocidade reduzida de maneira linear. O gráfico de velocidade x tempo mostra uma figura em formato de trapézio com base maior igual a $10\\ s$, base menor igual a $4\\ s$ e altura igual a $20\\ m/s$. Qual foi o deslocamento do caminhão?",
+      "alternativas": [
+        "$140\\ m$",
+        "$280\\ m$",
+        "$70\\ m$",
+        "$14\\ m$",
+        "$100\\ m$"
+      ],
+      "correta": "A",
+      "explicacao": "A área do trapézio é dada por $\\frac{(Base\\ maior + Base\\ menor) \\times altura}{2}$. Substituindo: $\\frac{(10 + 4) \\times 20}{2} = \\frac{14 \\times 20}{2} = \\frac{280}{2} = 140\\ m$. Esquecer de dividir por dois levaria ao valor de $280\\ m$.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "plano cartesiano",
+      "enunciado": "Você está plotando dados de um ensaio de materiais. O ponto de encontro dos eixos x e y (onde ambos valem zero) tem um nome específico no plano cartesiano. Qual é ele?",
+      "alternativas": [
+        "Ponto de ruptura",
+        "Abscissa máxima",
+        "Intercepto",
+        "Vértice",
+        "Origem"
+      ],
+      "correta": "E",
+      "explicacao": "O ponto de coordenadas $(0,0)$ onde os eixos se cruzam é chamado de origem do sistema cartesiano.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "inclinação da reta",
+      "enunciado": "Em um gráfico que relaciona a Força aplicada em uma mola (no eixo y) e a Deformação sofrida (no eixo x), a inclinação da reta representa a constante elástica $k$ da mola. Se a reta passa pela origem e pelo ponto $(0{,}05\\ m, 20\\ N)$, qual é o valor da constante $k$?",
+      "alternativas": [
+        "$200\\ N/m$",
+        "$1.000\\ N/m$",
+        "$400\\ N/m$",
+        "$100\\ N/m$",
+        "$1\\ N/m$"
+      ],
+      "correta": "C",
+      "explicacao": "A constante elástica é a inclinação $m = \\frac{\\Delta y}{\\Delta x} = \\frac{20}{0{,}05} = 400\\ N/m$. O erro de cálculo comum é inverter a divisão, dividindo $0{,}05$ por $20$.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "interpretação de gráficos",
+      "enunciado": "Dois carros, A e B, têm seus movimentos representados em um mesmo gráfico de Posição x Tempo por duas retas. A reta do carro A é mais inclinada que a reta do carro B. O que podemos afirmar sobre eles?",
+      "alternativas": [
+        "Os dois carros possuem a mesma velocidade",
+        "O carro B possui maior velocidade que o carro A",
+        "O carro B possui maior aceleração que o carro A",
+        "O carro A possui maior velocidade que o carro B",
+        "O carro A está parado e o carro B está em movimento"
+      ],
+      "correta": "D",
+      "explicacao": "Como a inclinação no gráfico de posição x tempo representa a velocidade, quanto maior a inclinação (mais 'em pé' for a reta), maior é a velocidade do objeto.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "área sob a curva",
+      "enunciado": "Durante um teste de impacto em uma estrutura de contenção, o gráfico de Força ($N$) versus Tempo ($s$) revela um pulso de força que pode ser dividido em duas partes: um retângulo de base $2\\ s$ e altura $100\\ N$, seguido de um triângulo de base $4\\ s$ e altura $100\\ N$. Qual é o impulso total (área sob a curva) aplicado à estrutura?",
+      "alternativas": [
+        "$500\\ N\\cdot s$",
+        "$400\\ N\\cdot s$",
+        "$300\\ N\\cdot s$",
+        "$600\\ N\\cdot s$",
+        "$200\\ N\\cdot s$"
+      ],
+      "correta": "B",
+      "explicacao": "A área do retângulo é $2 \\cdot 100 = 200$. A área do triângulo é $\\frac{4 \\cdot 100}{2} = 200$. Somando as duas áreas, temos $200 + 200 = 400\\ N\\cdot s$. Esquecer de dividir o triângulo por dois levaria a um erro de cálculo.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "interpretação de gráficos",
+      "enunciado": "Um gráfico de Posição em função do Tempo de um canteiro de obras mostra uma curva que vai se tornando cada vez mais inclinada (abertura para cima) à medida que o tempo passa. O que isso indica sobre o movimento do objeto?",
+      "alternativas": [
+        "O objeto está freando de maneira uniforme até parar",
+        "O objeto está retornando para a origem em velocidade decrescente",
+        "O objeto está em repouso absoluto",
+        "O objeto está acelerando, pois a taxa de variação (velocidade) está aumentando",
+        "O objeto está em movimento retilíneo uniforme com velocidade constante"
+      ],
+      "correta": "D",
+      "explicacao": "Em um gráfico de posição x tempo, uma curva que aumenta sua inclinação indica que a velocidade (que é a inclinação da reta tangente) está crescendo com o tempo, o que caracteriza um movimento acelerado.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "inclinação da reta",
+      "enunciado": "Em um ensaio de tração de uma barra de aço para construção civil, o trecho elástico do gráfico Tensão $\\times$ Deformação é uma reta que passa pela origem e atinge a tensão de $200\\ MPa$ para uma deformação de $0{,}001$. Se a norma técnica exige que o módulo de elasticidade (inclinação) seja exatamente de $200\\ GPa$ ($200 \\times 10^3\\ MPa$), qual conclusão o engenheiro retira?",
+      "alternativas": [
+        "O material é frágil e vai quebrar sem aviso",
+        "Houve um erro nos eixos, pois a deformação deveria estar no eixo vertical",
+        "O material atende exatamente ao requisito da norma",
+        "O material sofreu deformação plástica permanente",
+        "O material está abaixo da especificação exigida"
+      ],
+      "correta": "C",
+      "explicacao": "Calculando a inclinação: $E = \\frac{200\\ MPa}{0{,}001} = 200\\ 000\\ MPa = 200\\ GPa$. Como o valor calculado coincide com o exigido pela norma, o material atende perfeitamente ao requisito.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "área sob a curva",
+      "enunciado": "Um vagão de metrô se desloca de modo que sua velocidade varia conforme o tempo. Nos primeiros $4\\ s$, ele acelera linearmente de $0$ a $10\\ m/s$. Nos próximos $6\\ s$, ele mantém velocidade constante de $10\\ m/s$. Nos últimos $2\\ s$, ele freia linearmente até parar. Qual é o deslocamento total do vagão em todo o percurso?",
+      "alternativas": [
+        "$80\\ m$",
+        "$70\\ m$",
+        "$120\\ m$",
+        "$100\\ m$",
+        "$90\\ m$"
+      ],
+      "correta": "E",
+      "explicacao": "O gráfico é composto por três figuras: 1) Triângulo inicial (base $4$, altura $10$) $\\to \\frac{4 \\cdot 10}{2} = 20\\ m$; 2) Retângulo intermediário (base $6$, altura $10$) $\\to 6 \\cdot 10 = 60\\ m$; 3) Triângulo final (base $2$, altura $10$) $\\to \\frac{2 \\cdot 10}{2} = 10\\ m$. Somando tudo: $20 + 60 + 10 = 90\\ m$.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "interpretação de gráficos",
+      "enunciado": "Em um laboratório de estruturas, o gráfico de Carga versus Deslocamento de uma viga deixa de ser uma linha reta e passa a curvar-se acentuadamente para a direita. Na Engenharia Civil, o que essa mudança geométrica representa?",
+      "alternativas": [
+        "O material entrou em regime plástico, indicando que a estrutura sofrerá deformação permanente se a carga for retirada",
+        "A viga tornou-se mais resistente com o tempo",
+        "O dinamômetro que mede a carga quebrou",
+        "A viga atingiu o ponto de resfriamento absoluto",
+        "A área sob a curva deixou de representar trabalho e passou a representar velocidade"
+      ],
+      "correta": "A",
+      "explicacao": "O fim da linearidade em um gráfico de ensaio de materiais sinaliza o limite elástico. A partir dali, o comportamento passa a ser plástico, ocorrendo deformações permanentes, um conceito crucial para evitar colapsos em edificações.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "inclinação da reta",
+      "enunciado": "Dois pontos de um gráfico experimental de Posição x Tempo são dados por $P_1(2\\ s, 8\\ m)$ e $P_2(5\\ s, \\text{y}_2)$. Sabendo que o objeto possui uma velocidade constante de $6\\ m/s$, qual deve ser o valor da posição $\\text{y}_2$?",
+      "alternativas": [
+        "$30\\ m$",
+        "$26\\ m$",
+        "$23\\ m$",
+        "$20\\ m$",
+        "$18\\ m$"
+      ],
+      "correta": "B",
+      "explicacao": "Usando a fórmula da inclinação: $v = \\frac{y_2 - 8}{5 - 2} \\Rightarrow 6 = \\frac{y_2 - 8}{3}$. Logo, $y_2 - 8 = 18$, o que resulta em $y_2 = 26\\ m$. Erros comuns envolvem esquecer de multiplicar a velocidade pelo intervalo de tempo $(5 - 2)$.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "área sob a curva",
+      "enunciado": "Um engenheiro precisa estimar a vazão de água acumulada em um reservatório. O gráfico de Vazão volumétrica ($m^3/s$) versus Tempo ($minutos$) apresenta um problema de conversão de unidades. Se a base do retângulo gráfico é de $2\\ minutos$ e a altura é $3\\ m^3/s$, qual é o volume total de água acumulada em metros cúbicos ($m^3$)?",
+      "alternativas": [
+        "$6\\ m^3$",
+        "$60\\ m^3$",
+        "$180\\ m^3$",
+        "$360\\ m^3$",
+        "$120\\ m^3$"
+      ],
+      "correta": "D",
+      "explicacao": "Como a vazão está em segundos ($m^3/s$) e o tempo foi dado em minutos, precisamos converter os minutos para segundos: $2\\ minutos = 120\\ segundos$. A área (volume) é $120\\ s \\times 3\\ m^3/s = 360\\ m^3$. O erro de $6\\ m^3$ ocorre se o aluno esquecer de converter minutos para segundos.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "interpretação de gráficos",
+      "enunciado": "Analise a seguinte situação: um gráfico de Posição x Tempo possui uma reta decrescente que cruza o eixo do tempo (onde a posição é zero) em $t = 4\\ s$. Antes desse instante, a posição era positiva; depois dele, a posição passou a ser negativa. O que isso significa na prática física?",
+      "alternativas": [
+        "O objeto parou completamente e mudou de direção",
+        "O objeto sofreu um aumento brusco de massa",
+        "O gráfico está incorreto, pois o tempo não pode ser cruzado",
+        "A velocidade do objeto tornou-se infinita",
+        "O objeto passou pela origem do referencial e continuou avançando no sentido oposto"
+      ],
+      "correta": "E",
+      "explicacao": "Uma posição positiva que diminui até chegar a zero e depois fica negativa indica que o objeto cruzou o marco zero (origem) do sistema de referência espacial e prosseguiu sua trajetória no sentido retrógrado ou oposto.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "inclinação da reta",
+      "enunciado": "Em um estudo cinemático avançado, um gráfico de Velocidade x Tempo exibe uma reta cujos pontos extremos são $(1\\ s, 4\\ m/s)$ e $(5\\ s, 16\\ m/s)$. Quer-se descobrir a velocidade exata do objeto no instante exato de $t = 3\\ s$. Qual é esse valor?",
+      "alternativas": [
+        "$10\\ m/s$",
+        "$12\\ m/s$",
+        "$15\\ m/s$",
+        "$14\\ m/s$",
+        "$8\\ m/s$"
+      ],
+      "correta": "A",
+      "explicacao": "Primeiro achamos a aceleração (inclinação): $a = \\frac{16 - 4}{5 - 1} = \\frac{12}{4} = 3\\ m/s^2$. Usando a função horária $v = v_0 + at$, descobrimos que para $t = 1$, $v = 4$, logo $v_0 = 1$. Para $t = 3$, $v = 1 + 3(3) = 10\\ m/s$. Errar a função linear leva a valores incorretos.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "plano cartesiano",
+      "enunciado": "Em um gráfico físico que relaciona a posição de um veículo e o tempo de viagem, qual eixo do plano cartesiano é convencionalmente utilizado para representar a variável tempo?",
+      "alternativas": [
+        "Eixo diagonal principal",
+        "Eixo de área",
+        "Eixo horizontal (eixo x)",
+        "Eixo de inclinação",
+        "Eixo vertical (eixo y)"
+      ],
+      "correta": "C",
+      "explicacao": "O eixo horizontal (ou eixo x, das abscissas) é o local onde colocamos a variável independente, que na grande maioria dos estudos cinemáticos é o tempo. O eixo vertical costuma abrigar a variável dependente, como a posição.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "inclinação da reta",
+      "enunciado": "Durante o monitoramento do deslocamento de uma viga metálica submetida a uma carga térmica, um sensor registra que a posição da extremidade passa de $2\\ m$ para $14\\ m$ quando o tempo avança de $1\\ s$ a $5\\ s$, de maneira perfeitamente linear. Qual é a velocidade escalar desse movimento?",
+      "alternativas": [
+        "$12\\ m/s$",
+        "$3{,}0\\ m/s$",
+        "$6\\ m/s$",
+        "$4\\ m/s$",
+        "$2{,}4\\ m/s$"
+      ],
+      "correta": "B",
+      "explicacao": "A velocidade é dada pela inclinação da reta no gráfico de posição versus tempo, calculada como a variação da posição dividida pela variação do tempo. Temos $(14 - 2) / (5 - 1) = 12 / 4 = 3\\ m/s$. Erros comuns incluem inverter a divisão ou subtrair os valores de forma incorreta.",
+      "fonte": "gemini"
+    }
+  ]
+}

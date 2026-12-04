@@ -1,0 +1,455 @@
+{
+  "aula": "quimica-m01-a07",
+  "questoes": [
+    {
+      "dificuldade": "facil",
+      "assunto": "potência de dez",
+      "enunciado": "Ao converter o número $4.000$ para a notação científica, qual é a base decimal utilizada obrigatoriamente?",
+      "alternativas": [
+        "Base 1",
+        "Base 100",
+        "Base 10",
+        "Base 2",
+        "Base e"
+      ],
+      "correta": "C",
+      "explicacao": "A notação científica utiliza sempre a base 10 para expressar a escala dos números por meio de potências.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "expoente",
+      "enunciado": "Quando transformamos um número menor que 1, como $0{,}05$, deslocando a vírgula para a direita até formar a mantissa, o expoente da base 10 assume qual sinal?",
+      "alternativas": [
+        "Fracionário",
+        "Variável sem regra",
+        "Nulo",
+        "Sempre positivo",
+        "Sempre negativo"
+      ],
+      "correta": "E",
+      "explicacao": "Para números menores que 1, o deslocamento da vírgula para a direita resulta em um expoente negativo, indicando uma escala decimal inferior à unidade.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "ordem de grandeza",
+      "enunciado": "Se a pressão suportada por uma estrutura é de $1 \\times 10^{6}$ Pascal, alterar o expoente de $6$ para $7$ significa que o valor da pressão foi multiplicado por quanto?",
+      "alternativas": [
+        "2 vezes",
+        "1.000 vezes",
+        "5 vezes",
+        "10 vezes",
+        "100 vezes"
+      ],
+      "correta": "D",
+      "explicacao": "Cada unidade adicionada ao expoente da base 10 multiplica o valor total exatamente por 10.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "potência de dez",
+      "enunciado": "Qual é a representação correta do número $300$ em notação científica?",
+      "alternativas": [
+        "$3 \\times 10^{2}$",
+        "$3 \\times 10^{-2}$",
+        "$0{,}3 \\times 10^{3}$",
+        "$300 \\times 10^{0}$",
+        "$30 \\times 10^{1}$"
+      ],
+      "correta": "A",
+      "explicacao": "Movendo a vírgula duas casas para a esquerda, obtemos a mantissa 3 e o expoente 2 positivo, resultando em $3 \\times 10^{2}$. As outras opções possuem mantissas fora do intervalo permitido ou expoentes incorretos.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "expoente",
+      "enunciado": "Na multiplicação de dois números em notação científica, o que devemos fazer com os expoentes das bases 10?",
+      "alternativas": [
+        "Multiplicá-los",
+        "Somá-los",
+        "Mantê-los inalterados",
+        "Subtraí-los",
+        "Dividi-los"
+      ],
+      "correta": "B",
+      "explicacao": "Pela propriedade das potências, ao multiplicar termos de mesma base, mantemos a base e somamos os expoentes.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "expoente",
+      "enunciado": "Na divisão entre dois números escritos em notação científica, qual é a operação correta aplicada aos expoentes?",
+      "alternativas": [
+        "Soma",
+        "Subtração",
+        "Multiplicação",
+        "Divisão direta",
+        "Potenciação"
+      ],
+      "correta": "B",
+      "explicacao": "A divisão de potências de mesma base exige que subtraiam os expoentes do numerador pelo denominador.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "ordem de grandeza",
+      "enunciado": "O raio de um átomo é da ordem de $10^{-10}$ metros. Esse expoente negativo indica que o número original é:",
+      "alternativas": [
+        "Um número inteiro muito grande",
+        "Um número negativo",
+        "Exatamente igual a zero",
+        "Um número decimal entre 0 e 1",
+        "Um número maior que 10"
+      ],
+      "correta": "D",
+      "explicacao": "Expoentes negativos na base 10 representam valores fracionários ou decimais menores que 1 e maiores que zero.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "potência de dez",
+      "enunciado": "Qual é a conversão correta do número decimal $0{,}007$ para a notação científica?",
+      "alternativas": [
+        "$7 \\times 10^{-2}$",
+        "$7 \\times 10^{3}$",
+        "$70 \\times 10^{-4}$",
+        "$0{,}7 \\times 10^{-2}$",
+        "$7 \\times 10^{-3}$"
+      ],
+      "correta": "E",
+      "explicacao": "Deslocando a vírgula 3 casas para a direita, obtemos a mantissa 7 e o expoente $-3$, formando $7 \\times 10^{-3}$.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "mantissa",
+      "enunciado": "Por que a convenção da notação científica proíbe que a mantissa seja igual a 10?",
+      "alternativas": [
+        "Porque o intervalo exige que a mantissa seja estritamente menor que 10",
+        "Porque a mantissa só aceita números primos",
+        "Porque gera divisão por zero",
+        "Porque altera a base de 10 para 100",
+        "Porque impede o uso de expoentes negativos"
+      ],
+      "correta": "A",
+      "explicacao": "A regra define o intervalo da mantissa como $1 \\times m < 10$, o que significa que o número 10 não pode ser incluído como mantissa.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "ordem de grandeza",
+      "enunciado": "Se um cálculo de engenharia apresenta o resultado de $5 \\times 10^{4}$ kg, qual é o valor numérico desse peso sem a notação científica?",
+      "alternativas": [
+        "5.000 kg",
+        "500 kg",
+        "50.000 kg",
+        "500.000 kg",
+        "50 kg"
+      ],
+      "correta": "C",
+      "explicacao": "Multiplicar 5 por $10^{4}$ (que vale 10.000) resulta em 50.000 kg.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "potência de dez",
+      "enunciado": "Realize a seguinte multiplicação em notação científica e marque a resposta correta: $(2 \\times 10^{3}) \\times (4 \\times 10^{5})$.",
+      "alternativas": [
+        "$6 \\times 10^{8}$",
+        "$8 \\times 10^{15}$",
+        "$8 \\times 10^{-2}$",
+        "$6 \\times 10^{15}$",
+        "$8 \\times 10^{8}$"
+      ],
+      "correta": "E",
+      "explicacao": "Multiplicamos as mantissas ($2 \\times 4 = 8$) e somamos os expoentes ($3 + 5 = 8$), obtendo $8 \\times 10^{8}$. O erro de somar as mantissas levaria a 6, e o erro de multiplicar os expoentes levaria a 15.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "expoente",
+      "enunciado": "Divida os seguintes valores expressos em notação científica: $(6{,}4 \\times 10^{7}) \\div (2 \\times 10^{3})$.",
+      "alternativas": [
+        "$3{,}2 \\times 10^{4}$",
+        "$3{,}2 \\times 10^{10}$",
+        "$4{,}4 \\times 10^{4}$",
+        "$12{,}8 \\times 10^{4}$",
+        "$3{,}2 \\times 10^{21}$"
+      ],
+      "correta": "A",
+      "explicacao": "Dividimos as mantissas ($6{,}4 \\div 2 = 3{,}2$) e subtraímos os expoentes ($7 - 3 = 4$), resultando em $3{,}2 \\times 10^{4}$. Subtrair errado ou multiplicar as mantissas geraria alternativas incorretas.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "mantissa",
+      "enunciado": "Ao resolver uma multiplicação, um estudante obteve o resultado intermediário de $25 \\times 10^{4}$. Para apresentar a resposta final em conformidade com a notação científica, como o número deve ser escrito?",
+      "alternativas": [
+        "$25 \\times 10^{4}$",
+        "$2{,}5 \\times 10^{5}$",
+        "$2{,}5 \\times 10^{3}$",
+        "$0{,}25 \\times 10^{6}$",
+        "$250 \\times 10^{3}$"
+      ],
+      "correta": "B",
+      "explicacao": "A mantissa 25 é maior que 10. Deslocamos a vírgula uma casa para a esquerda para obter $2{,}5$, o que exige somar 1 unidade ao expoente, transformando o 4 em 5.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "ordem de grandeza",
+      "enunciado": "Em uma análise de laboratório, a massa de um reagente é $0{,}00025$ kg. Convertendo este valor para a notação científica padrão, obtemos:",
+      "alternativas": [
+        "$2{,}5 \\times 10^{4}$ kg",
+        "$0{,}25 \\times 10^{-3}$ kg",
+        "$2{,}5 \\times 10^{-4}$ kg",
+        "$2{,}5 \\times 10^{-5}$ kg",
+        "$25 \\times 10^{-5}$ kg"
+      ],
+      "correta": "C",
+      "explicacao": "Movendo a vírgula 4 casas para a direita, criamos a mantissa $2{,}5$ e o expoente $-4$. Escrever $25 \\times 10^{-5}$ viola a regra da mantissa.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "potência de dez",
+      "enunciado": "Um engenheiro civil precisa somar duas medidas estruturais dadas em notação científica: $1{,}5 \\times 10^{4}$ m e $2{,}5 \\times 10^{3}$ m. Para somar diretamente, ele iguala os expoentes. Qual é o resultado dessa soma?",
+      "alternativas": [
+        "$4{,}0 \\times 10^{7}$ m",
+        "$4{,}0 \\times 10^{4}$ m",
+        "$1{,}75 \\times 10^{7}$ m",
+        "$1{,}75 \\times 10^{4}$ m",
+        "$4{,}0 \\times 10^{3}$ m"
+      ],
+      "correta": "D",
+      "explicacao": "Transformando $2{,}5 \\times 10^{3}$ para $0{,}25 \\times 10^{4}$, somamos com $1{,}5 \\times 10^{4}$ para obter $(1{,}5 + 0{,}25) \\times 10^{4} = 1{,}75 \\times 10^{4}$.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "expoente",
+      "enunciado": "Se você multiplicar $(3 \\times 10^{-2})$ por $(2 \\times 10^{-4})$, qual será o resultado correto?",
+      "alternativas": [
+        "$6 \\times 10^{-8}$",
+        "$5 \\times 10^{-6}$",
+        "$6 \\times 10^{-6}$",
+        "$6 \\times 10^{2}$",
+        "$1{,}5 \\times 10^{2}$"
+      ],
+      "correta": "C",
+      "explicacao": "Multiplicamos as mantissas ($3 \\times 2 = 6$) e somamos os expoentes algebricamente ($-2 + (-4) = -6$), resultando em $6 \\times 10^{-6}$.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "ordem de grandeza",
+      "enunciado": "A constante de Avogadro é aproximadamente $6 \\times 10^{23}$. Se triplicarmos essa quantidade de partículas, qual será o valor expresso em notação científica?",
+      "alternativas": [
+        "$18 \\times 10^{23}$",
+        "$1{,}8 \\times 10^{23}$",
+        "$3 \\times 10^{23}$",
+        "$6 \\times 10^{69}$",
+        "$1{,}8 \\times 10^{24}$"
+      ],
+      "correta": "E",
+      "explicacao": "Multiplicando $6 \\times 10^{23}$ por 3, obtemos $18 \\times 10^{23}$. Ajustando a mantissa para o formato correto, dividimos por 10 e somamos um ao expoente, resultando em $1{,}8 \\times 10^{24}$.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "potência de dez",
+      "enunciado": "Qual é o resultado da divisão $(8 \\times 10^{5}) \\div (4 \\times 10^{-2})$?",
+      "alternativas": [
+        "$2 \\times 10^{-3}$",
+        "$2 \\times 10^{7}$",
+        "$32 \\times 10^{3}$",
+        "$2 \\times 10^{3}$",
+        "$2 \\times 10^{-7}$"
+      ],
+      "correta": "B",
+      "explicacao": "Dividimos as mantissas ($8 \\div 4 = 2$) e subtraímos os expoentes ($5 - (-2) = 5 + 2 = 7$), obtendo $2 \\times 10^{7}$.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "expoente",
+      "enunciado": "Ao calcular a área de uma seção transversal de um pilar, multiplicou-se $2 \\times 10^{-2}$ m por $3 \\times 10^{-3}$ m. Qual é a área resultante em notação científica?",
+      "alternativas": [
+        "$6 \\times 10^{-6} \\text{ m}^{2}$",
+        "$5 \\times 10^{-5} \\text{ m}^{2}$",
+        "$1{,}5 \\times 10^{1} \\text{ m}^{2}$",
+        "$6 \\times 10^{-5} \\text{ m}^{2}$",
+        "$6 \\times 10^{6} \\text{ m}^{2}$"
+      ],
+      "correta": "D",
+      "explicacao": "Multiplicando as mantissas ($2 \\times 3 = 6$) e somando os expoentes ($-2 + (-3) = -5$), obtemos $6 \\times 10^{-5} \\text{ m}^{2}$.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "ordem de grandeza",
+      "enunciado": "A massa de um elétron é de aproximadamente $9{,}1 \\times 10^{-31}$ kg. Se tivermos um milhão ($10^{6}$) de elétrons juntos, qual será a massa total?",
+      "alternativas": [
+        "$9{,}1 \\times 10^{-25}$ kg",
+        "$9{,}1 \\times 10^{-37}$ kg",
+        "$9{,}1 \\times 10^{6}$ kg",
+        "$9{,}1 \\times 10^{-31}$ kg",
+        "$9{,}1 \\times 10^{-18}$ kg"
+      ],
+      "correta": "A",
+      "explicacao": "Multiplicamos $(9{,}1 \\times 10^{-31})$ por $(1 \\times 10^{6})$. Mantemos a mantissa $9{,}1$ e somamos os expoentes ($-31 + 6 = -25$), resultando em $9{,}1 \\times 10^{-25}$ kg.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "potência de dez",
+      "enunciado": "Um engenheiro civil calcula a tensão em uma viga utilizando a fórmula $\\sigma = \\frac{F}{A}$. Se a força $F$ é $4 \\times 10^{6}$ N e a área $A$ é $2 \\times 10^{-2} \\text{ m}^{2}$, qual é o valor da tensão $\\sigma$ em Pascal?",
+      "alternativas": [
+        "$2 \\times 10^{8}$ Pa",
+        "$2 \\times 10^{-4}$ Pa",
+        "$8 \\times 10^{4}$ Pa",
+        "$8 \\times 10^{8}$ Pa",
+        "$2 \\times 10^{4}$ Pa"
+      ],
+      "correta": "A",
+      "explicacao": "Dividimos as mantissas ($4 \\div 2 = 2$) e subtraímos os expoentes ($6 - (-2) = 6 + 2 = 8$), resultando em $2 \\times 10^{8}$ Pa. Errar o sinal da subtração dos expoentes levaria a valores incorretos.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "mantissa",
+      "enunciado": "Dada a expressão matemática $(5 \\times 10^{3}) \\times (6 \\times 10^{4})$, o produto inicial das mantissas gera um valor que requer ajuste para a notação científica. Qual é a resposta final correta?",
+      "alternativas": [
+        "$3 \\times 10^{7}$",
+        "$30 \\times 10^{7}$",
+        "$30 \\times 10^{12}$",
+        "$3 \\times 10^{8}$",
+        "$1{,}1 \\times 10^{8}$"
+      ],
+      "correta": "D",
+      "explicacao": "O produto das mantissas é $5 \\times 6 = 30$, e a soma dos expoentes dá $3 + 4 = 7$, resultando em $30 \\times 10^{7}$. Como 30 não está entre 1 e 10, ajustamos para $3 \\times 10^{8}$ somando 1 ao expoente.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "ordem de grandeza",
+      "enunciado": "Um bloco de concreto possui volume de $2 \\times 10^{-3} \\text{ m}^{3}$ e densidade de $2{,}5 \\times 10^{3} \\text{ kg/m}^{3}$. Qual é a massa total desse bloco em quilogramas?",
+      "alternativas": [
+        "$5 \\times 10^{6}$ kg",
+        "$5 \\times 10^{-6}$ kg",
+        "$5 \\times 10^{0}$ kg",
+        "$5 \\times 10^{-1}$ kg",
+        "$1{,}25 \\times 10^{0}$ kg"
+      ],
+      "correta": "C",
+      "explicacao": "A massa é o produto do volume pela densidade: $(2 \\times 10^{-3}) \\times (2{,}5 \\times 10^{3})$. Multiplicamos as mantissas ($2 \\times 2{,}5 = 5$) e somamos os expoentes ($-3 + 3 = 0$), resultando em $5 \\times 10^{0}$ kg, o que equivale a 5 kg.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "potência de dez",
+      "enunciado": "Qual é o resultado simplificado da expressão $(2 \\times 10^{4})^{3}$?",
+      "alternativas": [
+        "$2 \\times 10^{12}$",
+        "$8 \\times 10^{12}$",
+        "$6 \\times 10^{12}$",
+        "$8 \\times 10^{64}$",
+        "$8 \\times 10^{7}$"
+      ],
+      "correta": "B",
+      "explicacao": "Elevamos a mantissa ao cubo ($2^{3} = 8$) e multiplicamos o expoente por 3 (potência de potência: $4 \\times 3 = 12$), resultando em $8 \\times 10^{12}$. Errar a potência da mantissa multiplicando por 3 em vez de cubá-la levaria ao erro.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "mantissa",
+      "enunciado": "Um laboratório químico mediu a concentração de uma solução como sendo $0{,}000015$ mols por litro. O pesquisador precisa expressar esse valor somando-o a outro termo que vale $8{,}5 \\times 10^{-6}$. Qual é a soma correta em notação científica?",
+      "alternativas": [
+        "$10 \\times 10^{-6}$",
+        "$1{,}0 \\times 10^{-5}$",
+        "$2{,}35 \\times 10^{-6}$",
+        "$1{,}0 \\times 10^{-4}$",
+        "$2{,}35 \\times 10^{-5}$"
+      ],
+      "correta": "E",
+      "explicacao": "Convertendo $0{,}000015$ para notação científica, obtemos $1{,}5 \\times 10^{-5}$. Para somar com $8{,}5 \\times 10^{-6}$ (que é $0{,}85 \\times 10^{-5}$), somamos as mantissas mantendo o expoente: $(1{,}5 + 0{,}85) \\times 10^{-5} = 2{,}35 \\times 10^{-5}$.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "expoente",
+      "enunciado": "Se a força gravitacional entre duas partículas químicas é dada por $F = \\frac{6 \\times 10^{-8}}{3 \\times 10^{-4}}$, qual é o expoente resultante da base 10 após o cálculo?",
+      "alternativas": [
+        "2",
+        "-2",
+        "4",
+        "-12",
+        "-4"
+      ],
+      "correta": "E",
+      "explicacao": "Dividimos as mantissas ($6 \\div 3 = 2$) e subtraímos os expoentes: $-8 - (-4) = -8 + 4 = -4$. O expoente resultante é $-4$.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "ordem de grandeza",
+      "enunciado": "Em um canteiro de obras, estimou-se que o volume de terra a ser escavado é de $1.500.000 \\text{ m}^{3}$. Se cada caminhão remove $1{,}5 \\times 10^{2} \\text{ m}^{3}$ por viagem, quantas viagens serão necessárias para remover toda a terra?",
+      "alternativas": [
+        "$1 \\times 10^{5}$ viagens",
+        "$1 \\times 10^{3}$ viagens",
+        "$1 \\times 10^{4}$ viagens",
+        "$1 \\times 10^{2}$ viagens",
+        "$1{,}5 \\times 10^{4}$ viagens"
+      ],
+      "correta": "C",
+      "explicacao": "O volume total em notação científica é $1{,}5 \\times 10^{6} \\text{ m}^{3}$. Dividindo pelo volume de cada caminhão ($1{,}5 \\times 10^{2}$), temos: $(1{,}5 \\times 10^{6}) \\div (1{,}5 \\times 10^{2}) = 1 \\times 10^{4}$ viagens.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "potência de dez",
+      "enunciado": "Qual é o valor da raiz quadrada do número $9 \\times 10^{6}$ expresso em notação científica?",
+      "alternativas": [
+        "$3 \\times 10^{30}$",
+        "$4{,}5 \\times 10^{3}$",
+        "$3 \\times 10^{6}$",
+        "$3 \\times 10^{3}$",
+        "$9 \\times 10^{3}$"
+      ],
+      "correta": "D",
+      "explicacao": "Extraímos a raiz quadrada da mantissa ($\\sqrt{9} = 3$) e dividimos o expoente da base 10 por 2 ($6 \\div 2 = 3$), resultando em $3 \\times 10^{3}$.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "mantissa",
+      "enunciado": "Um erro comum de arredondamento em softwares de engenharia gerou a seguinte expressão desajustada: $0{,}0075 \\times 10^{8}$. Qual é a forma correta e padronizada em notação científica?",
+      "alternativas": [
+        "$7{,}5 \\times 10^{5}$",
+        "$7{,}5 \\times 10^{11}$",
+        "$75 \\times 10^{4}$",
+        "$0{,}75 \\times 10^{6}$",
+        "$7{,}5 \\times 10^{6}$"
+      ],
+      "correta": "A",
+      "explicacao": "Movendo a vírgula do número $0{,}0075$ três casas para a direita para formar a mantissa $7{,}5$, subtraímos 3 do expoente original: $8 - 3 = 5$. O resultado correto é $7{,}5 \\times 10^{5}$.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "expoente",
+      "enunciado": "Dada a equação dimensional de um projeto, simplifique a expressão $\\frac{(2 \\times 10^{4})^{2}}{(4 \\times 10^{2})}$. O resultado final em notação científica é:",
+      "alternativas": [
+        "$2 \\times 10^{6}$",
+        "$1 \\times 10^{6}$",
+        "$1 \\times 10^{4}$",
+        "$4 \\times 10^{6}$",
+        "$1 \\times 10^{8}$"
+      ],
+      "correta": "B",
+      "explicacao": "Primeiro resolvemos o quadrado no numerador: $(2 \\times 10^{4})^{2} = 4 \\times 10^{8}$. Em seguida, dividimos pelo denominador: $(4 \\times 10^{8}) \\div (4 \\times 10^{2}) = 1 \\times 10^{6}$.",
+      "fonte": "gemini"
+    }
+  ]
+}

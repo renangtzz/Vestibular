@@ -1,0 +1,163 @@
+export const meta = {
+  objetivos: [
+    "Interpretar gráficos de funções do primeiro grau em contextos físicos",
+    "Calcular a inclinação de uma reta e compreender seu significado como taxa de variação",
+    "Identificar e calcular a área sob a curva em gráficos de grandezas físicas",
+    "Relacionar o comportamento gráfico com fenômenos reais da Engenharia Civil",
+  ],
+  duracaoMin: 30,
+  assuntos: ["plano cartesiano", "inclinação da reta", "área sob a curva", "interpretação de gráficos"],
+  preRequisitos: [],
+};
+
+## Para que serve
+
+Na Engenharia Civil, os gráficos são a linguagem fundamental para entender como as estruturas se comportam. Imagine que você está testando a resistência de um novo tipo de concreto. Você aplica uma força (tensão) e mede o quanto ele "encolhe" (deformação). 
+
+Ao colocar esses dados em um gráfico, você não vê apenas números, mas o "caráter" do material: se ele é dúctil (avisa antes de quebrar) ou frágil (quebra de repente).
+
+<Destaque tipo="engenharia">
+O **Diagrama Tensão-Deformação** é o gráfico mais importante para um engenheiro civil. Ele mostra o limite elástico do aço e do concreto, permitindo calcular com segurança o quanto uma viga pode suportar sem desabar.
+</Destaque>
+
+## O que é um gráfico físico?
+
+Um gráfico físico é uma representação visual da relação entre duas grandezas. Em vez de olharmos para uma tabela cheia de números confusos, o gráfico nos mostra a "tendência" do fenômeno.
+
+Quase sempre, trabalhamos no **Plano Cartesiano**, que possui dois eixos perpendiculares:
+
+1.  **Eixo das Abscissas (Horizontal ou Eixo x):** Geralmente representa a variável independente. Na física, é muito comum que este eixo seja o **tempo** ($t$), pois o tempo "manda" no desenrolar dos eventos.
+2.  **Eixo das Ordenadas (Vertical ou Eixo y):** Representa a variável dependente. É o que queremos observar (posição, velocidade, força, temperatura).
+
+Quando dizemos "gráfico da posição em função do tempo", estamos dizendo que a posição vai no eixo vertical e o tempo no eixo horizontal.
+
+## Eixos e Escalas: Cuidado com a leitura
+
+Antes de analisar a linha do gráfico, você deve sempre olhar para os nomes dos eixos e suas unidades. Um erro comum é confundir um gráfico de **Posição × Tempo** com um de **Velocidade × Tempo**. Eles podem ter o mesmo desenho (uma reta subindo, por exemplo), mas significam coisas completamente diferentes.
+
+Além disso, a **escala** é fundamental. Se os quadradinhos do papel milimetrado não forem proporcionais, a inclinação da reta pode enganar o seu olho. Na Engenharia, trabalhamos com precisão: cada milímetro no papel ou pixel na tela representa uma quantidade exata de Newton, metros ou segundos.
+
+## A Inclinação da Reta (Coeficiente Angular)
+
+Esta é a ferramenta mais poderosa da análise gráfica. A inclinação de uma reta em um gráfico físico nos diz a **taxa de variação** de uma grandeza em relação à outra.
+
+Se temos dois pontos no gráfico, $P_1(x_1, y_1)$ e $P_2(x_2, y_2)$, a inclinação ($m$) é calculada pela variação da vertical dividida pela variação da horizontal:
+
+$$
+m = \frac{\Delta y}{\Delta x} = \frac{y_2 - y_1}{x_2 - x_1}
+$$
+
+Na física, essa inclinação sempre tem um significado:
+- No gráfico **Posição × Tempo**, a inclinação é a **Velocidade**.
+- No gráfico **Velocidade × Tempo**, a inclinação é a **Aceleração**.
+- No gráfico **Força × Deformação** de uma mola, a inclinação é a **Constante Elástica** ($k$).
+
+<Grafico
+  titulo="Análise da Inclinação (y = ax + b)"
+  funcoes={[{ expr: "a*x + b", rotulo: "Reta física" }]}
+  parametros={[
+    { nome: "a", rotulo: "Inclinação (m)", min: -2, max: 5, passo: 0.5, valor: 1 },
+    { nome: "b", rotulo: "Intercepto (y0)", min: -5, max: 5, passo: 1, valor: 0 }
+  ]}
+  x={[0, 10]}
+  y={[-5, 15]}
+  rotuloX="Tempo (s)"
+  rotuloY="Grandeza (un)"
+/>
+
+Experimente mudar o valor de **a** no gráfico acima. Perceba que, quando a inclinação é zero, a reta é horizontal (a grandeza não muda com o tempo). Quando a inclinação é negativa, a reta "desce" (a grandeza está diminuindo).
+
+## A Área sob o Gráfico
+
+Às vezes, o que nos interessa não é a inclinação, mas o "espaço" acumulado entre a linha do gráfico e o eixo horizontal. Chamamos isso de **Área sob a Curva**.
+
+O segredo aqui é olhar para as unidades. Se multiplicarmos a unidade do eixo vertical pela unidade do eixo horizontal e o resultado for uma grandeza física conhecida, a área terá um significado real.
+
+**Exemplo clássico:** No gráfico de **Velocidade ($m/s$) × Tempo ($s$)**:
+Se multiplicarmos $m/s \cdot s$, o resultado é **metros** ($m$). Portanto, a área sob o gráfico de velocidade representa o **deslocamento** ($\Delta s$) do objeto.
+
+<MiniQuiz
+  pergunta="Em um gráfico de Força (N) por Deslocamento (m), qual grandeza física é representada pela área sob a curva?"
+  alternativas={[
+    "Aceleração",
+    "Velocidade",
+    "Trabalho (Energia)",
+    "Massa"
+  ]}
+  correta={2}
+  explicacao="A unidade de Força vezes Deslocamento (N · m) resulta em Joule (J), que é a unidade de Trabalho ou Energia."
+/>
+
+## Geometria básica para áreas
+
+Para calcular essas áreas na mão, você usará três fórmulas básicas da geometria:
+
+1.  **Retângulo:** $Área = base \times altura$
+2.  **Triângulo:** $Área = \frac{base \times altura}{2}$
+3.  **Trapézio:** $Área = \frac{(Base\ maior + Base\ menor) \times altura}{2}$ (Muito comum quando a velocidade aumenta de forma constante).
+
+<Exemplo titulo="Calculando o deslocamento pelo gráfico">
+Um carro parte do repouso e atinge a velocidade de $20\ m/s$ em $10\ segundos$, mantendo uma aceleração constante. Qual foi a distância percorrida?
+
+**Resolução:**
+1. O gráfico de Velocidade × Tempo será um triângulo, começando em $(0,0)$ e indo até o ponto $(10, 20)$.
+2. A base do triângulo é o tempo: $10\ s$.
+3. A altura do triângulo é a velocidade final: $20\ m/s$.
+4. A área (deslocamento) é:
+$$
+\text{Área} = \frac{10 \cdot 20}{2} = \frac{200}{2} = 100
+$$
+O carro percorreu **$100\ metros$**.
+</Exemplo>
+
+## Gráficos não lineares
+
+Nem tudo na natureza é uma linha reta. Às vezes, o gráfico é uma curva (uma parábola, por exemplo).
+- Se a curva "abre para cima", a taxa de variação está aumentando.
+- Se a curva vai ficando "flat" (horizontal), a taxa de variação está diminuindo.
+
+Na Engenharia Civil, quando uma viga começa a entortar demais sob um peso, o gráfico deixa de ser uma reta e vira uma curva. Isso indica que o material saiu do regime elástico e entrou no regime plástico (ele não voltará ao normal se tirarmos o peso).
+
+<Exemplo titulo="Identificando a velocidade em um gráfico de Posição">
+Considere um gráfico de Posição ($s$) por Tempo ($t$) onde a linha é uma reta que passa pelos pontos $(2\ s, 10\ m)$ e $(5\ s, 25\ m)$. Qual a velocidade do objeto?
+
+**Resolução:**
+A velocidade é a inclinação da reta no gráfico $s \times t$.
+$$
+v = \frac{\Delta s}{\Delta t} = \frac{s_{final} - s_{inicial}}{t_{final} - t_{inicial}}
+$$
+$$
+v = \frac{25 - 10}{5 - 2} = \frac{15}{3} = 5\ m/s
+$$
+A velocidade é constante e vale **$5\ m/s$**.
+</Exemplo>
+
+<MiniQuiz
+  pergunta="Se um gráfico de Posição x Tempo é uma linha horizontal (paralela ao eixo do tempo), o que podemos afirmar sobre o objeto?"
+  alternativas={[
+    "O objeto está se movendo com velocidade constante e alta.",
+    "O objeto está acelerando uniformemente.",
+    "O objeto está em repouso (parado).",
+    "O objeto está voltando para a origem."
+  ]}
+  correta={2}
+  explicacao="Se a posição não muda conforme o tempo passa (reta horizontal), a variação de posição é zero, logo a velocidade é zero e o objeto está parado."
+/>
+
+<Resumo>
+- **Eixo x (Horizontal):** Geralmente é o tempo (variável independente).
+- **Eixo y (Vertical):** É a grandeza que estamos medindo (variável dependente).
+- **Inclinação ($\Delta y / \Delta x$):** Representa a taxa de variação (ex: velocidade no gráfico de posição).
+- **Área sob a curva:** Representa o acúmulo de uma grandeza (ex: deslocamento no gráfico de velocidade).
+- **Reta horizontal:** Significa que a grandeza do eixo vertical é constante (não muda).
+- **Reta inclinada:** Significa uma variação constante (proporcional).
+</Resumo>
+
+<Cartoes itens={[
+  { frente: "O que a inclinação do gráfico Posição x Tempo representa?", verso: "A velocidade do objeto." },
+  { frente: "O que a inclinação do gráfico Velocidade x Tempo representa?", verso: "A aceleração do objeto." },
+  { frente: "Como calcular o deslocamento em um gráfico de Velocidade x Tempo?", verso: "Calculando a área sob a curva (entre a linha e o eixo do tempo)." },
+  { frente: "O que significa uma reta vertical em um gráfico físico?", verso: "Na prática é impossível, pois significaria que o tempo parou enquanto a grandeza mudou." },
+  { frente: "Qual a fórmula da inclinação entre dois pontos?", verso: "m = (y2 - y1) / (x2 - x1)" },
+  { frente: "Em qual eixo geralmente colocamos o tempo?", verso: "No eixo horizontal (eixo das abscissas ou eixo x)." },
+]} />

@@ -1,0 +1,130 @@
+export const meta = {
+  objetivos: [
+    "Diferenciar substâncias puras de misturas com base em suas propriedades",
+    "Classificar substâncias puras em simples ou compostas",
+    "Identificar sistemas homogêneos e heterogêneos e contar suas fases",
+    "Relacionar o conceito de misturas com materiais da construção civil"
+  ],
+  duracaoMin: 25,
+  assuntos: ["substâncias simples e compostas", "misturas homogêneas e heterogêneas"],
+  preRequisitos: ["quimica-m01-a02"]
+};
+
+## Para que serve
+
+Na Engenharia Civil, você raramente trabalhará com substâncias puras. O concreto, o aço e a madeira são misturas complexas. Entender como os componentes dessas misturas interagem é o que permite criar prédios que não caem e pontes que resistem ao tempo.
+
+<Destaque tipo="engenharia">
+O concreto é uma mistura heterogênea de cimento, água, areia e brita. A proporção exata (o "traço") e a homogeneidade da mistura garantem que a estrutura suporte a carga calculada.
+</Destaque>
+
+## Substâncias Puras
+
+Uma **substância pura** é formada por apenas um tipo de unidade básica (átomos ou moléculas). Ela possui propriedades físicas constantes, como ponto de fusão, ponto de ebulição e densidade, que não mudam enquanto a pressão for a mesma.
+
+As substâncias puras se dividem em dois grupos:
+
+1.  **Substâncias Simples:** Formadas por átomos de um único elemento químico.
+    *   Exemplos: Gás oxigênio ($O_2$), Ferro sólido ($Fe$), Gás ozônio ($O_3$).
+2.  **Substâncias Compostas:** Formadas por átomos de dois ou mais elementos químicos diferentes em uma proporção fixa.
+    *   Exemplos: Água ($H_2O$), Sal de cozinha ($NaCl$), Dióxido de carbono ($CO_2$).
+
+Veja abaixo como a organização dos átomos define se a substância é simples ou composta. No gás oxigênio, temos apenas átomos de oxigênio. Na água, temos oxigênio e hidrogênio.
+
+<Molecula3D 
+  nome="o2" 
+  trocar={["o2", "agua", "co2", "metano"]} 
+  legenda="Alterne entre substâncias simples (O₂) e compostas (H₂O, CO₂, CH₄)."
+/>
+
+## Misturas
+
+Uma **mistura** ocorre quando colocamos duas ou mais substâncias puras juntas em um mesmo recipiente, sem que ocorra uma reação química entre elas. Diferente das substâncias puras, as misturas não possuem pontos de fusão e ebulição constantes; eles variam em faixas de temperatura.
+
+As misturas são classificadas pela quantidade de **fases** (partes visualmente distintas) que apresentam:
+
+### Misturas Homogêneas
+Apresentam uma única fase. Você não consegue distinguir os componentes nem com um microscópio comum. Também são chamadas de **soluções**.
+*   **Exemplo:** Água com um pouco de sal dissolvido, ar atmosférico filtrado, ligas metálicas como o latão.
+
+### Misturas Heterogêneas
+Apresentam duas ou mais fases. É possível distinguir os componentes a olho nu ou com auxílio de aparelhos.
+*   **Exemplo:** Água e óleo, granito (composto por quartzo, feldspato e mica), concreto.
+
+<MiniQuiz
+  pergunta="O aço comum, usado em vigas e colunas, é composto principalmente por ferro e uma pequena quantidade de carbono, formando uma fase sólida única. Como ele é classificado?"
+  alternativas={[
+    "Substância simples",
+    "Substância composta",
+    "Mistura homogênea",
+    "Mistura heterogênea"
+  ]}
+  correta={2}
+  explicacao="Como o aço é formado por dois elementos diferentes (ferro e carbono) que não estão em uma proporção molecular fixa e apresentam uma única fase visual, ele é uma mistura homogênea (liga metálica)."
+/>
+
+## Fases vs. Componentes
+
+É muito importante não confundir o número de substâncias (componentes) com o número de fases.
+
+*   **Componentes:** São as diferentes substâncias puras presentes no sistema.
+*   **Fases:** São as porções do sistema que apresentam aspecto uniforme.
+
+<Exemplo titulo="Contagem de fases em sistemas complexos">
+Imagine um copo contendo água líquida, três cubos de gelo e um pouco de areia no fundo.
+- **Componentes:** 2 (Água e Areia). Note que gelo e água líquida são a mesma substância química ($H_2O$).
+- **Fases:** 3 (Gelo é a fase sólida 1, Água líquida é a fase líquida 2, Areia é a fase sólida 3).
+Este é um **sistema heterogêneo trifásico**.
+</Exemplo>
+
+<Destaque tipo="atencao">
+Toda mistura de gases é sempre **homogênea**. Não importa quantos gases diferentes você misture (como no ar atmosférico), eles sempre se espalharão uniformemente e formarão uma única fase.
+</Destaque>
+
+## Propriedades Físicas como Critério de Pureza
+
+Na prática, para saber se um material é puro ou uma mistura, os químicos observam como ele se comporta durante a mudança de estado físico.
+
+*   **Substância Pura:** Durante a fusão (sólido para líquido) e a ebulição (líquido para gasoso), a temperatura permanece **constante**.
+*   **Mistura:** A temperatura **varia** durante as mudanças de estado.
+
+<Exemplo titulo="Identificando uma amostra de água">
+Se você aquecer uma amostra de água e ela começar a ferver a $100$ °C, e a temperatura continuar subindo enquanto ela evapora, essa água **não é pura**. Ela contém sais dissolvidos (é uma mistura). Se a temperatura travasse exatamente em $100$ °C até a última gota evaporar, seria água pura.
+</Exemplo>
+
+<MiniQuiz
+  pergunta="Um sistema formado por água, álcool (totalmente dissolvido na água) e óleo de soja apresenta quantas fases?"
+  alternativas={[
+    "1 fase",
+    "2 fases",
+    "3 fases",
+    "4 fases"
+  ]}
+  correta={1}
+  explicacao="A água e o álcool são miscíveis e formam uma única fase. O óleo não se mistura com eles e forma uma segunda fase. Portanto, o sistema tem 2 fases."
+/>
+
+## Resumo
+
+*   **Substância Simples:** Apenas um elemento químico ($O_2$, $H_2$, $Fe$).
+*   **Substância Composta:** Dois ou mais elementos químicos ($H_2O$, $CO_2$, $NaCl$).
+*   **Mistura Homogênea:** Possui apenas 1 fase (aspecto uniforme). Ex: Soro fisiológico.
+*   **Mistura Heterogênea:** Possui 2 ou mais fases. Ex: Água e areia.
+*   **Fase:** Cada porção uniforme de um sistema.
+*   **Componente:** Cada substância pura que forma o sistema.
+
+<Resumo>
+- Substâncias puras têm propriedades fixas; misturas têm propriedades variáveis.
+- O número de fases define se a mistura é homogênea (1 fase) ou heterogênea (2+ fases).
+- Sistemas com a mesma substância em estados diferentes (água e gelo) são heterogêneos, mas não são misturas.
+- Na engenharia, o controle das fases de uma mistura (como o asfalto ou o concreto) determina a qualidade do material.
+</Resumo>
+
+<Cartoes itens={[
+  { frente: "O que caracteriza uma substância simples?", verso: "Ser formada por átomos de um único elemento químico." },
+  { frente: "Qual a diferença entre fase e componente?", verso: "Componente é a substância química; fase é a parte visualmente distinta do sistema." },
+  { frente: "O ar atmosférico filtrado é que tipo de sistema?", verso: "Mistura homogênea (toda mistura de gases é homogênea)." },
+  { frente: "Água e gelo formam uma mistura?", verso: "Não. É um sistema heterogêneo de uma substância pura em dois estados físicos." },
+  { frente: "O que é uma solução na química?", verso: "É um sinônimo para mistura homogênea." },
+  { frente: "Como se comporta a temperatura de uma mistura na ebulição?", verso: "Ela varia (aumenta) durante o processo de mudança de estado." }
+]} />

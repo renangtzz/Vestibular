@@ -1,0 +1,167 @@
+export const meta = {
+  objetivos: [
+    "Realizar a soma e a subtração de vetores utilizando métodos gráficos",
+    "Compreender a multiplicação de um vetor por um número escalar",
+    "Decompor vetores em componentes ortogonais usando trigonometria",
+    "Calcular o vetor resultante de um sistema de forças de forma analítica",
+  ],
+  duracaoMin: 35,
+  assuntos: [
+    "soma de vetores",
+    "decomposição de vetores",
+    "vetor resultante",
+    "método analítico",
+  ],
+  preRequisitos: ["fisica-m01-a07"],
+};
+
+## Para que serve
+
+Na Engenharia Civil, as estruturas raramente lidam com forças que apontam todas para o mesmo lado. Pense em uma ponte estaiada: os cabos puxam o tabuleiro em ângulos diferentes. Para saber se a ponte aguenta o peso, você não pode simplesmente somar os números das forças. É preciso somar os **vetores**.
+
+<Destaque tipo="engenharia">
+O cálculo de treliças de telhados e a análise de estabilidade de taludes (encostas) dependem inteiramente das operações com vetores. Se você errar a decomposição de uma força, o cálculo da resistência do material estará errado.
+</Destaque>
+
+## A diferença fundamental na soma
+
+Se você tem R$ 3,00 e ganha R$ 4,00, você terá R$ 7,00. Isso é uma soma escalar. Na Física, se você aplica uma força de 3 N e outra de 4 N em um objeto, o resultado pode ser 7 N, pode ser 1 N, ou pode ser 5 N.
+
+Tudo depende da **direção** e do **sentido**. Operar com vetores exige que olhemos para a geometria do problema, não apenas para os números (módulos).
+
+## Soma Gráfica: Método do Polígono
+
+Este método é visual e muito útil para entender o caminho que os vetores fazem. Imagine que cada vetor é um passo.
+
+1.  Desenhe o primeiro vetor $\vec{A}$.
+2.  Desenhe o segundo vetor $\vec{B}$, colocando o "início" (cauda) dele exatamente onde termina a "seta" (ponta) do primeiro.
+3.  O **vetor resultante** ($\vec{R}$) é aquele que liga o início do primeiro ao fim do último.
+
+Se você fechar um ciclo e voltar ao ponto de partida, a resultante é zero. Isso é o que chamamos de equilíbrio na engenharia.
+
+## Regra do Paralelogramo
+
+Este método é excelente quando temos dois vetores partindo do mesmo ponto, como duas cordas puxando um bloco.
+
+1.  Coloque as origens dos dois vetores ($\vec{A}$ e $\vec{B}$) no mesmo ponto.
+2.  Desenhe uma linha tracejada paralela ao vetor $\vec{A}$, partindo da ponta de $\vec{B}$.
+3.  Desenhe uma linha tracejada paralela ao vetor $\vec{B}$, partindo da ponta de $\vec{A}$.
+4.  O vetor resultante $\vec{R}$ sai da origem comum e vai até o encontro das linhas tracejadas.
+
+<MiniQuiz
+  pergunta="Se dois vetores de mesma intensidade (módulo) apontam para sentidos opostos na mesma direção, qual o valor da resultante?"
+  alternativas={[
+    "O dobro do valor de um deles",
+    "Zero",
+    "O valor de um deles elevado ao quadrado",
+    "Não é possível calcular sem o ângulo",
+  ]}
+  correta={1}
+  explicacao="Vetores opostos se anulam. Graficamente, você 'vai' e 'volta' para o mesmo ponto."
+/>
+
+## Multiplicação por Escalar
+
+O que acontece se multiplicarmos um vetor $\vec{v}$ por um número comum (escalar) $k$?
+
+*   **Se $k$ for positivo:** O vetor mantém a direção e o sentido, mas seu tamanho (módulo) é multiplicado por $k$. Exemplo: $2 \cdot \vec{v}$ tem o dobro do tamanho de $\vec{v}$.
+*   **Se $k$ for negativo:** O vetor mantém a direção, mas o **sentido inverte**. Exemplo: $-1 \cdot \vec{v}$ é o vetor oposto.
+*   **Se $k = 0$:** O resultado é o vetor nulo.
+
+Isso explica a **subtração de vetores**. Subtrair $\vec{B}$ de $\vec{A}$ ($\vec{A} - \vec{B}$) é o mesmo que somar $\vec{A}$ com o oposto de $\vec{B}$ ($\vec{A} + (-\vec{B})$).
+
+## Decomposição de Vetores: O "Pulo do Gato"
+
+Este é o tópico mais importante para suas futuras aulas de Mecânica Técnica na UFRGS. Decompor um vetor significa descobrir quanto dele "atua" no eixo horizontal ($x$) e quanto "atua" no eixo vertical ($y$).
+
+Imagine um vetor $\vec{V}$ que faz um ângulo $\theta$ com o eixo horizontal. Podemos substituí-lo por dois vetores perpendiculares, $V_x$ e $V_y$:
+
+$$
+V_x = V \cdot \cos(\theta)
+$$
+$$
+V_y = V \cdot \operatorname{sen}(\theta)
+$$
+
+Um macete para você não esquecer:
+*   A componente que está **CO**m o ângulo é o **CO**sseno ($V_x$).
+*   A componente que está **SE**m o ângulo é o **SE**no ($V_y$).
+
+Veja como isso funciona na prática de um plano inclinado, onde o peso de um objeto é decomposto em uma força que o empurra para baixo e outra que o pressiona contra a superfície:
+
+<PlanoInclinado angulo={30} massa={10} atrito={0.2} g={9.8} />
+
+No gráfico acima, note como a força peso (vertical) pode ser entendida como a soma de duas outras forças (uma paralela ao plano e outra perpendicular). Isso é decomposição!
+
+## Método Analítico (Cálculo da Resultante)
+
+Para somar vários vetores com precisão matemática, seguimos estes passos:
+
+1.  Decompomos todos os vetores nos eixos $x$ e $y$.
+2.  Somamos todas as componentes $x$ para achar $R_x$.
+3.  Somamos todas as componentes $y$ para achar $R_y$.
+4.  Usamos o Teorema de Pitágoras para achar o módulo da resultante final $R$:
+
+$$
+R = \sqrt{R_x^2 + R_y^2}
+$$
+
+<Exemplo titulo="Cálculo de força resultante perpendicular">
+Um operário puxa um bloco com uma força de 30 N para o Norte, enquanto outro puxa com 40 N para o Leste. Qual a força resultante no bloco?
+
+**Passo 1:** Identificar as direções. Norte e Leste formam um ângulo de 90°.
+**Passo 2:** Como são perpendiculares, podemos usar Pitágoras diretamente.
+$$
+R = \sqrt{30^2 + 40^2}
+$$
+$$
+R = \sqrt{900 + 1600} = \sqrt{2500}
+$$
+**Resultado:** $R = 50$ N.
+</Exemplo>
+
+<Exemplo titulo="Decomposição de uma força inclinada">
+Um cabo de aço sustenta uma viga exercendo uma força de 200 N em um ângulo de 60° com a horizontal. Quais as componentes horizontal e vertical dessa força? (Considere $\cos 60^\circ = 0{,}5$ e $\operatorname{sen} 60^\circ \approx 0{,}87$).
+
+**Componente Horizontal ($F_x$):**
+$$
+F_x = F \cdot \cos(60^\circ) = 200 \cdot 0{,}5 = 100 \text{ N}
+$$
+
+**Componente Vertical ($F_y$):**
+$$
+F_y = F \cdot \operatorname{sen}(60^\circ) = 200 \cdot 0{,}87 = 174 \text{ N}
+$$
+
+Isso significa que essa força "puxa" a viga 100 N para o lado e 174 N para cima ao mesmo tempo.
+</Exemplo>
+
+<MiniQuiz
+  pergunta="Se um vetor tem módulo 10 e está exatamente sobre o eixo x, qual o valor da sua componente y?"
+  alternativas={[
+    "10",
+    "5",
+    "Zero",
+    "Depende do sentido",
+  ]}
+  correta={2}
+  explicacao="Se o vetor é totalmente horizontal, ele não tem 'inclinação' para cima ou para baixo, logo sua projeção no eixo vertical (y) é nula."
+/>
+
+<Resumo>
+- A soma de vetores depende da geometria (direção e sentido), não apenas dos valores.
+- O **Método do Polígono** liga a ponta de um vetor na cauda do outro.
+- O **Método do Paralelogramo** é ideal para dois vetores saindo da mesma origem.
+- Multiplicar por um escalar negativo inverte o sentido do vetor.
+- **Decomposição** transforma um vetor inclinado em dois vetores (x e y) usando seno e cosseno.
+- A resultante analítica é calculada somando as componentes e aplicando o Teorema de Pitágoras.
+</Resumo>
+
+<Cartoes itens={[
+  { frente: "Como somar vetores graficamente?", verso: "Colocando a cauda do segundo na ponta do primeiro; a resultante liga o início ao fim." },
+  { frente: "Qual a fórmula da componente horizontal (Vx)?", verso: "Vx = V · cos(θ), onde θ é o ângulo com a horizontal." },
+  { frente: "Qual a fórmula da componente vertical (Vy)?", verso: "Vy = V · sen(θ), onde θ é o ângulo com a horizontal." },
+  { frente: "O que acontece ao multiplicar um vetor por -2?", verso: "Seu módulo dobra e seu sentido é invertido." },
+  { frente: "Como achar o módulo da resultante se conheço Rx e Ry?", verso: "R = √(Rx² + Ry²), usando o Teorema de Pitágoras." },
+  { frente: "O que é um vetor unitário?", verso: "Um vetor com módulo igual a 1, usado para indicar direção." },
+]} />

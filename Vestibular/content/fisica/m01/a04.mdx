@@ -1,0 +1,143 @@
+export const meta = {
+  objetivos: [
+    "Compreender a necessidade de converter unidades para manter a consistência em cálculos físicos",
+    "Dominar o uso de prefixos do Sistema Internacional (SI) como potências de dez",
+    "Aplicar o método do fator de conversão para transformar unidades simples e compostas",
+    "Realizar conversões de área e volume sem cometer erros de escala dimensional"
+  ],
+  duracaoMin: 35,
+  assuntos: ["prefixos decimais", "fator de conversão", "unidades de área e volume", "conversão de velocidade"],
+  preRequisitos: ["fisica-m01-a02", "fisica-m01-a03"]
+};
+
+## Para que serve
+
+Imagine que você está projetando uma viga para um prédio em Porto Alegre. O fabricante do aço fornece a resistência em Newtons por milímetro quadrado ($N/mm²$), mas o software de cálculo que você usa na UFRGS pede os dados em Quilonewtons por metro quadrado ($kN/m²$). Se você errar uma vírgula nessa conversão, a estrutura pode colapsar ou custar o triplo do necessário.
+
+<Destaque tipo="engenharia">
+Na Engenharia Civil, a conversão de unidades é diária: transformamos litros em metros cúbicos para caixas d'água, centímetros em metros para plantas baixas e toneladas em quilos para transporte de entulho.
+</Destaque>
+
+## O conceito de Fator de Conversão
+
+Converter uma unidade não é mudar o tamanho da coisa, mas sim mudar a "régua" que usamos para medir. O método mais seguro para fazer isso é o **Fator de Conversão**.
+
+A ideia é simples: multiplicamos o valor original por uma fração que vale exatamente 1. Como qualquer número multiplicado por 1 continua sendo ele mesmo, o valor físico não muda, apenas a unidade.
+
+Por exemplo, sabemos que $1\text{ metro} = 100\text{ centímetros}$. Isso nos dá duas frações que valem 1:
+$$\frac{1\text{ m}}{100\text{ cm}} = 1 \quad \text{ou} \quad \frac{100\text{ cm}}{1\text{ m}} = 1$$
+
+Para converter $5\text{ metros}$ para centímetros, escolhemos a fração que "cancela" o metro (que está em cima) colocando o metro embaixo:
+$$5\text{ m} \times \frac{100\text{ cm}}{1\text{ m}} = 5 \times 100\text{ cm} = 500\text{ cm}$$
+
+## Prefixos do SI: As Potências de Dez
+
+Como vimos na aula anterior, o Sistema Internacional usa prefixos para evitar excesso de zeros. Decorar os principais é o primeiro passo para uma conversão rápida.
+
+| Prefixo | Símbolo | Valor (Multiplicador) | Exemplo |
+| :--- | :--- | :--- | :--- |
+| **quilo** | k | $10^{3} = 1.000$ | $1\text{ km} = 1.000\text{ m}$ |
+| **centi** | c | $10^{-2} = 0,01$ | $1\text{ cm} = 0,01\text{ m}$ |
+| **mili** | m | $10^{-3} = 0,001$ | $1\text{ mm} = 0,001\text{ m}$ |
+
+Na Engenharia Civil, usamos muito o **mega** ($M = 10^{6}$) para pressões de concreto e o **micro** ($\mu = 10^{-6}$) para deformações de materiais.
+
+<Grafico
+  titulo="Conversão de Metros para Milímetros"
+  funcoes={[{ expr: "1000*x", rotulo: "mm = 1000 · m", cor: "var(--marca)" }]}
+  x={[0, 5]}
+  y={[0, 5000]}
+  rotuloX="Metros (m)"
+  rotuloY="Milímetros (mm)"
+/>
+
+## O perigo das Áreas e Volumes
+
+Este é o ponto onde a maioria dos estudantes iniciantes comete erros. Se $1\text{ metro}$ tem $100\text{ centímetros}$, quanto tem $1\text{ metro quadrado}$ ($m²$)?
+
+Muitos respondem "100", mas o correto é elevar o fator de conversão ao quadrado:
+$$1\text{ m} = 100\text{ cm}$$
+$$(1\text{ m})^2 = (100\text{ cm})^2$$
+$$1\text{ m}^2 = 10.000\text{ cm}^2$$
+
+O mesmo vale para o volume (ao cubo):
+$$1\text{ m}^3 = (100\text{ cm})^3 = 1.000.000\text{ cm}^3$$
+
+<Destaque tipo="atencao">
+Lembre-se sempre: se a unidade está elevada ao quadrado ou ao cubo, o número da conversão também deve ser!
+</Destaque>
+
+<Exemplo titulo="Conversão de Volume de Caixa d'Água">
+Um reservatório em um prédio possui um volume de $2{,}5\text{ m}^3$. Quantos litros de água ele comporta, sabendo que $1\text{ dm}^3$ (decímetro cúbico) equivale a $1\text{ litro}$?
+
+**Passo 1:** Sabemos que $1\text{ m} = 10\text{ dm}$.
+**Passo 2:** Elevamos ao cubo para achar a relação de volume:
+$$(1\text{ m})^3 = (10\text{ dm})^3 \Rightarrow 1\text{ m}^3 = 1.000\text{ dm}^3$$
+**Passo 3:** Como $1\text{ dm}^3 = 1\text{ litro}$, então $1\text{ m}^3 = 1.000\text{ litros}$.
+**Passo 4:** Multiplicamos o valor original:
+$$2{,}5\text{ m}^3 \times 1.000 = 2.500\text{ litros}$$
+</Exemplo>
+
+<MiniQuiz
+  pergunta="Uma placa de gesso tem 0,5 m². Qual é a sua área em centímetros quadrados (cm²)?"
+  alternativas={["50 cm²", "500 cm²", "5.000 cm²", "50.000 cm²"]}
+  correta={2}
+  explicacao="Como 1 m² = 10.000 cm², então 0,5 m² = 0,5 × 10.000 = 5.000 cm²."
+/>
+
+## Unidades Compostas: Velocidade
+
+Na física, é muito comum precisarmos converter unidades que misturam duas grandezas, como a velocidade (espaço dividido pelo tempo). A conversão mais famosa é de **km/h** para **m/s**.
+
+Para converter $1\text{ km/h}$ para $\text{m/s}$:
+1.  $1\text{ km} = 1.000\text{ m}$
+2.  $1\text{ hora} = 3.600\text{ segundos}$ ($60\text{ min} \times 60\text{ s}$)
+
+Logo:
+$$1\text{ km/h} = \frac{1.000\text{ m}}{3.600\text{ s}} = \frac{1}{3{,}6}\text{ m/s}$$
+
+<Destaque tipo="conceito">
+**Regra prática da velocidade:**
+- De **km/h** para **m/s**: divida por $3{,}6$.
+- De **m/s** para **km/h**: multiplique por $3{,}6$.
+</Destaque>
+
+<Exemplo titulo="Velocidade de um veículo em obra">
+Um caminhão betoneira está se deslocando a $54\text{ km/h}$. Qual a sua velocidade em metros por segundo?
+
+Aplicando a regra prática:
+$$v = \frac{54}{3{,}6} = 15\text{ m/s}$$
+Isso significa que a cada segundo o caminhão percorre 15 metros.
+</Exemplo>
+
+## Unidades de Massa e Densidade
+
+Na engenharia, a densidade (massa sobre volume) é fundamental para calcular o peso das estruturas. A densidade da água, por exemplo, é aproximadamente $1.000\text{ kg/m}^3$ ou $1\text{ g/cm}^3$.
+
+Para converter unidades de densidade, convertemos o numerador e o denominador separadamente:
+
+$$1\text{ g/cm}^3 = \frac{10^{-3}\text{ kg}}{(10^{-2}\text{ m})^3} = \frac{10^{-3}\text{ kg}}{10^{-6}\text{ m}^3} = 10^3\text{ kg/m}^3 = 1.000\text{ kg/m}^3$$
+
+<MiniQuiz
+  pergunta="Se um material tem densidade de 2.500 kg/m³, qual seu valor em g/cm³?"
+  alternativas={["25 g/cm³", "2,5 g/cm³", "0,25 g/cm³", "250 g/cm³"]}
+  correta={1}
+  explicacao="Para passar de kg/m³ para g/cm³, dividimos por 1.000. Logo, 2.500 / 1.000 = 2,5 g/cm³."
+/>
+
+<Resumo>
+- O **Fator de Conversão** é uma fração que vale 1, usada para cancelar a unidade indesejada.
+- **Prefixos decimais** (k, c, m) são atalhos para potências de dez.
+- Em **áreas**, o fator de conversão é elevado ao quadrado ($100^2$).
+- Em **volumes**, o fator de conversão é elevado ao cubo ($100^3$).
+- Para velocidade, o número mágico é **3,6**.
+</Resumo>
+
+<Cartoes itens={[
+  { frente: "Qual o fator para converter km/h em m/s?", verso: "Dividir por 3,6." },
+  { frente: "Quantos litros existem em 1 metro cúbico (m³)?", verso: "1.000 litros." },
+  { frente: "Como converter m² para cm²?", verso: "Multiplicar por 10.000 (ou 10⁴)." },
+  { frente: "O que significa o prefixo 'mili'?", verso: "Significa a milésima parte (10⁻³)." },
+  { frente: "O que significa o prefixo 'quilo'?", verso: "Significa mil vezes (10³)." },
+  { frente: "Como converter g/cm³ para kg/m³?", verso: "Multiplicar por 1.000." }
+]} />

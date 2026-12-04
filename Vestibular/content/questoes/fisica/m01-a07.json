@@ -1,0 +1,455 @@
+{
+  "aula": "fisica-m01-a07",
+  "questoes": [
+    {
+      "dificuldade": "facil",
+      "assunto": "grandezas escalares",
+      "enunciado": "No laboratório de química, você anota o volume de água em um béquer e o tempo de duração de um experimento. Assinale a alternativa que apresenta apenas grandezas escalares.",
+      "alternativas": [
+        "Força e deslocamento",
+        "Deslocamento e tempo",
+        "Velocidade e massa",
+        "Volume e tempo",
+        "Aceleração e temperatura"
+      ],
+      "correta": "D",
+      "explicacao": "Volume e tempo são grandezas escalares, pois ficam perfeitamente definidas por um número acompanhado de uma unidade, sem necessidade de direção ou sentido. Velocidade, força, aceleração e deslocamento são grandezas vetoriais.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "grandezas vetoriais",
+      "enunciado": "Para que uma força aplicada por um guindaste em uma viga de aço no canteiro de obras produza o efeito desejado, o operador precisa conhecer sua intensidade, sua reta de ação e para onde ela aponta. Essa grandeza física é classificada como:",
+      "alternativas": [
+        "Escalar",
+        "Derivada",
+        "Vetorial",
+        "Adimensional",
+        "Fundamental"
+      ],
+      "correta": "C",
+      "explicacao": "A força é uma grandeza vetorial porque depende de módulo, direção e sentido para ser completamente caracterizada. Grandezas escalares dependem apenas de valor numérico e unidade.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "elementos de um vetor",
+      "enunciado": "Em um vetor representativo de uma velocidade, o elemento que indica o tamanho ou a intensidade dessa velocidade é denominado:",
+      "alternativas": [
+        "Direção",
+        "Sentido",
+        "Origem",
+        "Extremidade",
+        "Módulo"
+      ],
+      "correta": "E",
+      "explicacao": "O módulo corresponde ao tamanho ou à intensidade da grandeza vetorial. Direção é a reta suporte e sentido indica para qual lado da reta o vetor aponta.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "representação de vetores",
+      "enunciado": "Na notação matemática padrão para a Física, como representamos o módulo de um vetor de força $\\vec{F}$?",
+      "alternativas": [
+        "Apenas pela letra sem a seta $F$ ou entre barras $|\\vec{F}|$",
+        "Apenas com uma seta dupla $\\vec{\\vec{F}}$",
+        "Com o símbolo $\\Delta F$",
+        "Invertendo a letra $F^{-1}$",
+        "Com um ponto final $F^0$"
+      ],
+      "correta": "A",
+      "explicacao": "O vetor completo leva uma seta superior ($\\vec{F}$). Para indicar apenas o seu valor numérico (módulo), usamos a letra pura $F$ ou o vetor entre barras em módulo $|\\vec{F}|$.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "grandezas escalares",
+      "enunciado": "Um estudante mede a temperatura ambiente em uma sala de aula na UFRGS e obtém 22 °C. Essa medida é um exemplo clássico de:",
+      "alternativas": [
+        "Deslocamento térmico",
+        "Grandeza escalar",
+        "Módulo de força",
+        "Grandeza derivada do tempo",
+        "Grandeza vetorial com direção norte"
+      ],
+      "correta": "B",
+      "explicacao": "A temperatura é uma grandeza escalar, pois o valor de 22 °C esgota a informação necessária para compreendê-la, sem qualquer orientação espacial.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "grandezas vetoriais",
+      "enunciado": "Dentre as opções abaixo, assinale aquela que contém exclusivamente grandezas vetoriais.",
+      "alternativas": [
+        "Volume, força e temperatura",
+        "Velocidade, força e deslocamento",
+        "Massa, tempo e volume",
+        "Temperatura, energia e massa",
+        "Tempo, velocidade e massa"
+      ],
+      "correta": "B",
+      "explicacao": "Velocidade, força e deslocamento exigem direção e sentido para estarem completas, sendo todas vetoriais. As demais opções contêm grandezas escalares como massa, tempo, volume e temperatura.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "elementos de um vetor",
+      "enunciado": "Dizer que um automóvel se desloca na direção horizontal não define completamente o seu movimento, pois ele pode ir para a direita ou para a esquerda. Esses dois lados possíveis em uma mesma reta definem o:",
+      "alternativas": [
+        "Tempo",
+        "Volume",
+        "Sentido",
+        "Escalar",
+        "Módulo"
+      ],
+      "correta": "C",
+      "explicacao": "O sentido indica para qual lado da reta (direção) o vetor está apontado. A direção é a reta horizontal em si, enquanto o sentido especifica a orientação nela.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "representação de vetores",
+      "enunciado": "Geometricamente, um vetor é representado no plano por um ente gráfico bem característico. Qual é essa figura geométrica?",
+      "alternativas": [
+        "Uma seta orientada",
+        "Um círculo concêntrico",
+        "Um triângulo retângulo",
+        "Uma reta infinita",
+        "Um ponto adimensional"
+      ],
+      "correta": "A",
+      "explicacao": "O vetor é representado graficamente por uma seta orientada, onde o comprimento indica o módulo, a inclinação indica a direção e a ponta indica o sentido.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "grandezas escalares",
+      "enunciado": "Se você comprar 2 kg de cimento e juntar com mais 3 kg de cimento, obterá um total de 5 kg de cimento. Essa soma direta é válida porque a massa é uma grandeza:",
+      "alternativas": [
+        "Vetorial",
+        "Complexa",
+        "Tensorial",
+        "Escalar",
+        "Variável"
+      ],
+      "correta": "D",
+      "explicacao": "A massa é uma grandeza escalar, permitindo a soma puramente aritmética sem preocupações com orientações espaciais.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "grandezas vetoriais",
+      "enunciado": "Um engenheiro civil precisa orientar a equipe sobre a direção e o sentido do vento predominante em uma região para o cálculo estrutural de um galpão. O vento é uma manifestação associada a uma grandeza:",
+      "alternativas": [
+        "Adimensional",
+        "Escalar pura",
+        "Inercial",
+        "Constante no tempo",
+        "Vetorial"
+      ],
+      "correta": "E",
+      "explicacao": "O vento possui velocidade associada, o que o torna uma grandeza vetorial, pois a direção e o sentido do fluxo de ar alteram diretamente as forças exercidas nas paredes.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "grandezas escalares",
+      "enunciado": "Um atleta corre ao redor de uma pista circular de 400 metros de comprimento, completando exatamente duas voltas e parando no mesmo ponto de partida. Qual foi a distância percorrida e qual foi o módulo do seu deslocamento vetorial, respectivamente?",
+      "alternativas": [
+        "800 m e 800 m",
+        "400 m e 0 m",
+        "0 m e 800 m",
+        "800 m e 0 m",
+        "400 m e 400 m"
+      ],
+      "correta": "D",
+      "explicacao": "A distância percorrida é uma grandeza escalar que acumula todo o trajeto: 2 voltas de 400 m resultam em 800 m. O deslocamento é uma grandeza vetorial que liga o ponto inicial ao final; como ele retornou ao mesmo lugar, o deslocamento é nulo (0 m).",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "grandezas vetoriais",
+      "enunciado": "Um operário desloca um carrinho de mão caminhando 3 metros em linha reta para o norte e, em seguida, 4 metros em linha reta para o leste. O módulo do vetor deslocamento total sofrido pelo carrinho é de:",
+      "alternativas": [
+        "25 metros",
+        "1 metro",
+        "5 metros",
+        "7 metros",
+        "12 metros"
+      ],
+      "correta": "C",
+      "explicacao": "O deslocamento vetorial forma um triângulo retângulo entre norte e leste (ângulo de 90°). Aplicando o Teorema de Pitágoras: $d^2 = 3^2 + 4^2 = 9 + 16 = 25$, logo $d = 5$ metros. A alternativa 7 metros surge do erro comum de somar os valores escalarmente.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "elementos de um vetor",
+      "enunciado": "Analise as afirmativas sobre os elementos de um vetor: I. Dois vetores são considerados idênticos se possuem o mesmo módulo, mesma direção e mesmo sentido, mesmo que estejam em pontos diferentes do espaço. II. A direção e o sentido representam exatamente o mesmo conceito físico. III. O módulo de um vetor nunca pode ser um número negativo. Assinale a alternativa correta.",
+      "alternativas": [
+        "Apenas II e III são verdadeiras",
+        "Apenas I e III são verdadeiras",
+        "I, II e III são verdadeiras",
+        "Apenas II é verdadeira",
+        "Apenas I é verdadeira"
+      ],
+      "correta": "B",
+      "explicacao": "A afirmativa I está correta (vetores livres podem ser transladados se mantiverem os três elementos). A II está falsa, pois direção é a reta suporte e sentido é a orientação nela. A III está correta, pois o módulo representa intensidade ou comprimento, sendo sempre um valor maior ou igual a zero.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "representação de vetores",
+      "enunciado": "Um vento sopra obliquamente em relação a uma estrutura na Engenharia. Para registrar o vetor velocidade desse vento em um memorial de cálculo, um projetista escreve $\\vec{v}$. Caso ele queira se referir apenas à intensidade dessa velocidade, sem especificar para onde o vento sopra, ele deve escrever:",
+      "alternativas": [
+        "$\\vec{v}$ com seta dupla",
+        "$\\Delta v$",
+        "$v^{-1}$",
+        "$\\vec{0}$",
+        "$v$ ou $|\\vec{v}|$"
+      ],
+      "correta": "E",
+      "explicacao": "Para indicar apenas a intensidade (módulo) do vetor, utiliza-se a letra sem a seta ($v$) ou o vetor entre barras de módulo ($|\\vec{v}|$). As outras opções alteram o significado matemático.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "grandezas escalares",
+      "enunciado": "Em um projeto de fundação, um engenheiro soma a massa de concreto lançada em duas etapas: 1.500 kg na primeira e 2.500 kg na segunda. O resultado dessa operação resulta em 4.000 kg. Essa operação simples é garantida porque a massa é uma grandeza:",
+      "alternativas": [
+        "Escalar regida por regras aritméticas ordinárias",
+        "Adimensional temporal",
+        "Dependente da direção do vento",
+        "Tensorial de segunda ordem",
+        "Vetorial tridimensional"
+      ],
+      "correta": "A",
+      "explicacao": "A massa é uma grandeza escalar e segue as regras da aritmética comum, permitindo a soma direta de valores sem a necessidade de decomposição vetorial.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "grandezas vetoriais",
+      "enunciado": "Um bloco de concreto desliza por um plano inclinado. A força peso atua sobre ele verticalmente para baixo, enquanto a força de atrito atua paralelamente ao plano para cima. Sobre a natureza dessas grandezas físicas, podemos afirmar que:",
+      "alternativas": [
+        "Ambas são escalares, pois possuem apenas unidade de medida em Newtons",
+        "O peso é vetorial e o atrito é escalar",
+        "Ambas são vetoriais, pois dependem de módulo, direção e sentido",
+        "O peso é escalar e o atrito é vetorial",
+        "Ambas são adimensionais"
+      ],
+      "correta": "C",
+      "explicacao": "Tanto a força peso quanto a força de atrito são forças e, portanto, grandezas vetoriais, exigindo módulo, direção e descrição de sentido para sua completa análise na mecânica.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "elementos de um vetor",
+      "enunciado": "Um navio navega na direção norte-sul. No momento inicial, ele vai para o norte com módulo de 30 nós. Posteriormente, o comandante inverte o sentido do movimento mantendo o mesmo módulo de 30 nós. O que mudou e o que permaneceu igual na representação vetorial dessa velocidade?",
+      "alternativas": [
+        "Mudou a direção para leste-oeste",
+        "Mudaram o módulo e a direção",
+        "Mudou o módulo e permaneceu o sentido",
+        "Nada mudou, pois a velocidade é escalar",
+        "Mudou o sentido, mas o módulo e a direção principal permaneceram os mesmos"
+      ],
+      "correta": "E",
+      "explicacao": "Como o navio continuou na mesma reta (norte-sul), a direção permaneceu a mesma. Como a intensidade continuou 30 nós, o módulo permaneceu o mesmo. Apenas o sentido mudou de norte para sul.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "representação de vetores",
+      "enunciado": "Observe a seguinte situação: um vetor força $\\vec{F}$ tem seu comprimento duplicado em um desenho esquemático, mas sua orientação no espaço é mantida inalterada. Matematicamente, o que acontece com o seu módulo e com a sua representação vetorial?",
+      "alternativas": [
+        "A direção torna-se perpendicular",
+        "O módulo é reduzido à metade e a direção muda",
+        "O módulo não se altera e o sentido inverte",
+        "O módulo dobra de valor e o vetor passa a ser representado por $2\\vec{F}$",
+        "O vetor passa a ser uma grandeza escalar"
+      ],
+      "correta": "D",
+      "explicacao": "O comprimento da seta representa o módulo. Se o comprimento duplica, o módulo dobra, e na notação vetorial isso é expresso multiplicando o vetor por 2 ($2\\vec{F}$). As outras alternativas contradizem a regra geométrica.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "grandezas escalares",
+      "enunciado": "Um reservatório de água em uma obra tem capacidade de 5 m³. Se adicionarmos 2.000 litros de água a esse reservatório vazio, qual volume de água ainda faltará para enchê-lo completamente?",
+      "alternativas": [
+        "3 m³",
+        "7 m³",
+        "5 m³",
+        "2 m³",
+        "3.000 m³"
+      ],
+      "correta": "A",
+      "explicacao": "Sabendo que 1 m³ equivale a 1.000 litros, o reservatório comporta 5.000 litros. Se foram adicionados 2.000 litros, faltam 3.000 litros, que equivalem a 3 m³. O volume é tratado como grandeza escalar.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "grandezas vetoriais",
+      "enunciado": "Um bloco de fundação sofre a ação de duas forças aplicadas no mesmo ponto: uma força de 6 N apontando para o norte e uma força de 8 N apontando para o leste. O módulo da força resultante que atua no bloco é:",
+      "alternativas": [
+        "100 N",
+        "10 N",
+        "2 N",
+        "14 N",
+        "48 N"
+      ],
+      "correta": "B",
+      "explicacao": "Como norte e leste são direções perpendiculares (90°), o módulo da resultante vetorial é obtido pelo Teorema de Pitágoras: $\\sqrt{6^2 + 8^2} = \\sqrt{36 + 64} = \\sqrt{100} = 10$ N. O valor 14 N é um erro comum de soma escalar.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "grandezas escalares",
+      "enunciado": "Um engenheiro civil calcula que o transporte de 12 toneladas de brita de uma pedreira até uma obra consome exatamente 2 horas de viagem a uma velocidade escalar média de 60 km/h. Se o caminhão retornar vazio pela mesma rota a 80 km/h, qual foi a distância total percorrida pelo caminhão na viagem de ida e volta e a sua variação de deslocamento vetorial total?",
+      "alternativas": [
+        "240 km e 0 km",
+        "120 km e 120 km",
+        "240 km e 240 km",
+        "480 km e 240 km",
+        "120 km e 0 km"
+      ],
+      "correta": "A",
+      "explicacao": "A distância da ida é calculada por $d = v \\cdot t = 60 \\text{ km/h} \\cdot 2 \\text{ h} = 120$ km. Como a volta percorre a mesma distância de 120 km, a distância total percorrida (escalar) é de $120 + 120 = 240$ km. Como o caminhão sai da pedreira, vai à obra e retorna à pedreira (ou vice-versa, partindo e chegando ao mesmo ponto de referência inicial do ciclo), o deslocamento vetorial total é 0 km.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "grandezas vetoriais",
+      "enunciado": "Em uma viga biapoiada de um projeto de Isostática, atuam três forças verticais paralelas: uma força de 100 N para baixo aplicada no ponto A, uma força de 150 N para baixo aplicada no ponto B, e uma força de sustentação (reação do apoio) aplicada pelo pilar. Para que o sistema esteja em equilíbrio estático vertical, o módulo, a direção e o sentido da força de reação do pilar devem ser, respectivamente:",
+      "alternativas": [
+        "250 N, horizontal, para a direita",
+        "50 N, vertical, para baixo",
+        "250 N, inclinada a 45°, para cima",
+        "250 N, vertical, para cima",
+        "150 N, vertical, para cima"
+      ],
+      "correta": "D",
+      "explicacao": "Para haver equilíbrio vertical, a soma das forças para baixo deve ser igualada pela soma das forças para cima. As forças para baixo somam $100 + 150 = 250$ N. Logo, a reação do pilar deve ter módulo de 250 N, direção vertical e sentido oposto (para cima) para anular a força resultante descendente.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "representação de vetores",
+      "enunciado": "Um engenheiro analisa duas forças atuantes em um nó de treliça metálica: $\\vec{F}_1$ e $\\vec{F}_2$. Sabe-se que $\\vec{F}_1$ tem módulo de 30 N com direção horizontal para a direita, e $\\vec{F}_2$ tem módulo de 40 N com direção vertical para cima. O módulo da força resultante vetorial combinada e a direção aproximada em relação à horizontal são, respectivamente:",
+      "alternativas": [
+        "70 N e 0°",
+        "50 N e arco cuja tangente é 4/3 (aproximadamente 53°)",
+        "50 N e 45° exatos",
+        "25 N e 30°",
+        "10 N e 90°"
+      ],
+      "correta": "B",
+      "explicacao": "Como as forças são perpendiculares (horizontal e vertical), o módulo resultante é $R = \\sqrt{30^2 + 40^2} = \\sqrt{900 + 1600} = \\sqrt{2500} = 50$ N. A direção em relação à horizontal é dada pela trigonometria do triângulo retângulo: $\\operatorname{tg}(\\theta) = \\frac{\\text{cateto oposto (vertical)}}{\\text{cateto adjacente (horizontal)}} = \\frac{40}{30} = \\frac{4}{3}$. O erro de 70 N vem da soma escalar direta, e 45° assume erroneamente que as forças são iguais.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "grandezas escalares",
+      "enunciado": "Durante a concretagem de uma laje na UFRGS, um misturador consome uma energia de $3{,}6 \\times 10^6$ Joules operando por um intervalo de tempo de 1 hora. Considerando que a energia e o tempo são grandezas escalares, qual é a potência média escalar consumida por esse equipamento em Watts (Joules por segundo)?",
+      "alternativas": [
+        "3.600 W",
+        "100 W",
+        "1.000 W",
+        "60 W",
+        "3.600.000 W"
+      ],
+      "correta": "C",
+      "explicacao": "A potência média é a razão entre a energia escalar e o tempo escalar: $P = \\frac{E}{t}$. O tempo de 1 hora convertido em segundos é $1 \\cdot 3600 = 3600$ s. Logo, $P = \\frac{3{,}6 \\times 10^6 \\text{ J}}{3600 \\text{ s}} = \\frac{3.600.000}{3600} = 1000$ Watts. O erro de 3.600.000 W ocorre por esquecer de dividir pelo tempo em segundos.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "elementos de um vetor",
+      "enunciado": "Um engenheiro estuda a estabilidade de um talude. Três vetores representam forças geotécnicas: $\\vec{A}$ com módulo 12 N direcionado para o leste, $\\vec{B}$ com módulo 5 N direcionado para o norte, e $\\vec{C}$ com módulo 12 N direcionado para o oeste. O vetor resultante exato da combinação $\\vec{R} = \\vec{A} + \\vec{B} + \\vec{C}$ possui módulo de:",
+      "alternativas": [
+        "17 N",
+        "7 N",
+        "13 N",
+        "29 N",
+        "5 N"
+      ],
+      "correta": "E",
+      "explicacao": "Os vetores $\\vec{A}$ (12 N leste) e $\\vec{C}$ (12 N oeste) possuem a mesma direção e sentidos opostos, anulando-se mutuamente ($\\vec{A} + \\vec{C} = 0$). Resta apenas o vetor $\\vec{B}$ (5 N para o norte). Portanto, o vetor resultante final é igual a $\\vec{B}$, cujo módulo é 5 N. O erro de 29 N surge da soma escalar irresponsável de todos os módulos.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "grandezas escalares",
+      "enunciado": "Em uma obra de pavimentação, um caminhão betoneira desloca-se por uma trajetória curva complexa. No painel, o odômetro registra uma variação de distância escalar de 15 km, enquanto o deslocamento vetorial em linha reta entre o ponto inicial e o ponto final mede 9 km. Sabendo que o tempo total da operação foi de 0,5 hora, qual foi a velocidade escalar média e o módulo da velocidade vetorial média do caminhão, respectivamente?",
+      "alternativas": [
+        "30 km/h e 18 km/h",
+        "$7{,}5 km/h e 4{,}5 km/h$",
+        "15 km/h e 9 km/h",
+        "60 km/h e 36 km/h",
+        "18 km/h e 30 km/h"
+      ],
+      "correta": "A",
+      "explicacao": "A velocidade escalar média usa a distância escalar percorrida dividida pelo tempo: $v_{esc} = \\frac{15 \\text{ km}}{0{,}5 \\text{ h}} = 30$ km/h. A velocidade vetorial média usa o módulo do deslocamento vetorial dividido pelo tempo: $v_{vet} = \\frac{9 \\text{ km}}{0{,}5 \\text{ h}} = 18$ km/h. O aluno que confunde conceitos pode inverter os valores ou errar a divisão por 0,5 (que equivale a multiplicar por 2).",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "grandezas vetoriais",
+      "enunciado": "Três cabos puxam uma argola de fixação em uma laje de concreto. O primeiro cabo aplica uma força $\\vec{F}_1$ de 20 N para o norte. O segundo aplica $\\vec{F}_2$ de 20 N para o sul. O terceiro aplica $\\vec{F}_3$ de 15 N para o leste. Qual é o módulo da força resultante total aplicada sobre a argola?",
+      "alternativas": [
+        "55 N",
+        "0 N",
+        "35 N",
+        "20 N",
+        "15 N"
+      ],
+      "correta": "E",
+      "explicacao": "As forças $\\vec{F}_1$ (20 N norte) e $\\vec{F}_2$ (20 N sul) têm a mesma direção e sentidos opostos, anulando-se perfeitamente ($20 - 20 = 0$). A única força que sobra sem anulação é $\\vec{F}_3$ de 15 N para o leste. Portanto, o módulo da força resultante é exatamente 15 N. O erro de 55 N ocorre somando todos os valores sem respeitar a orientação vetorial.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "representação de vetores",
+      "enunciado": "Seja um vetor $\\vec{v}$ no plano cartesiano. Se multiplicarmos esse vetor por um escalar negativo $k = -3$, o que ocorre geometricamente com o seu módulo, com a sua direção e com o seu sentido em relação ao vetor original?",
+      "alternativas": [
+        "O módulo é reduzido a um terço, a direção é invertida e o sentido permanece o mesmo",
+        "O vetor passa a ser uma grandeza escalar sem direção",
+        "O módulo torna-se negativo e a direção desaparece",
+        "O módulo é triplicado, a direção principal permanece a mesma e o sentido é invertido",
+        "O módulo é multiplicado por 3, a direção muda para perpendicular e o sentido permanece o mesmo"
+      ],
+      "correta": "D",
+      "explicacao": "Multiplicar um vetor por um escalar $-3$ afeta os elementos da seguinte forma: o módulo é multiplicado pelo valor absoluto do escalar ($|-3| = 3$, triplicando o tamanho); a direção permanece paralela à original (mesma reta suporte); e o sinal negativo inverte o sentido da seta.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "elementos de um vetor",
+      "enunciado": "Um técnico em segurança do trabalho analisa duas forças aplicadas no mesmo gancho de içamento de uma carga. A força $\\vec{F}_1$ tem módulo de 10 N, direção horizontal e sentido para a direita. A força $\\vec{F}_2$ tem módulo de 10 N, direção vertical e sentido para cima. Com base estritamente nos conceitos de vetores, assinale a afirmação correta sobre $\\vec{F}_1$ e $\\vec{F}_2$.",
+      "alternativas": [
+        "Os vetores possuem direções iguais, mas sentidos opostos devido aos eixos cartesianos.",
+        "Os vetores são idênticos porque possuem exatamente o mesmo módulo numérico.",
+        "Os vetores são diferentes porque possuem direções distintas, apesar de terem o mesmo módulo.",
+        "O vetor resultante entre eles possui módulo igual a 20 N por soma aritmética direta.",
+        "O vetor $\\vec{F}_1$ é escalar e o vetor $\\vec{F}_2$ é vetorial."
+      ],
+      "correta": "C",
+      "explicacao": "Para que dois vetores sejam considerados iguais, eles precisam ter o mesmo módulo, a mesma direção e o mesmo sentido. Embora $\\vec{F}_1$ e $\\vec{F}_2$ tenham o mesmo módulo (10 N), eles atuam em direções diferentes (horizontal e vertical), o que os torna vetores distintos. O erro de somar diretamente como 20 N ocorre porque o aluno aplicou a regra de grandezas escalares em vez da soma vetorial geométrica.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "grandezas vetoriais",
+      "enunciado": "Um topógrafo na UFRGS caminha pelo campus medindo trajetos. Ele anda 6 metros em linha reta para o Norte e, em seguida, caminha 8 metros em linha reta para o Leste. Ao final do percurso, ele calcula a distância total percorrida e o módulo do vetor deslocamento resultante. Quais são, respectivamente, os valores da distância escalar e do módulo do deslocamento vetorial?",
+      "alternativas": [
+        "48 metros e 2 metros",
+        "14 metros e 10 metros",
+        "10 metros e 10 metros",
+        "14 metros e 14 metros",
+        "10 metros e 14 metros"
+      ],
+      "correta": "B",
+      "explicacao": "A distância percorrida é uma grandeza escalar obtida pela soma direta dos trechos: $6\\text{ m} + 8\\text{ m} = 14\\text{ metros}$. Já o deslocamento é uma grandeza vetorial que exige o cálculo da hipotenusa usando o Teorema de Pitágoras entre os movimentos perpendiculares (Norte e Leste): $\\sqrt{6^2 + 8^2} = \\sqrt{36 + 64} = \\sqrt{100} = 10\\text{ metros}$. Inverter esses valores é o erro mais comum de quem confunde o caminho percorrido com a linha reta vetorial.",
+      "fonte": "gemini"
+    }
+  ]
+}

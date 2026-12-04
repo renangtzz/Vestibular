@@ -1,0 +1,135 @@
+export const meta = {
+  objetivos: [
+    "Diferenciar fenômenos físicos de fenômenos químicos com base na alteração da identidade da matéria",
+    "Identificar as principais evidências macroscópicas que indicam a ocorrência de uma reação química",
+    "Relacionar transformações da matéria com processos práticos da Engenharia Civil, como a cura do concreto e a corrosão",
+    "Classificar transformações do cotidiano como físicas ou químicas"
+  ],
+  duracaoMin: 30,
+  assuntos: ["fenômenos químicos", "evidências de reação", "fenômenos físicos", "transformações da matéria"],
+  preRequisitos: ["quimica-m01-a02", "quimica-m01-a03"],
+};
+
+## Para que serve
+
+Tudo ao nosso redor está em constante transformação. Na Engenharia Civil, entender se uma mudança é física ou química é vital para garantir a segurança e a durabilidade de uma estrutura ao longo das décadas. Se você não souber distinguir uma simples secagem de uma reação de endurecimento, pode comprometer a resistência de uma ponte inteira.
+
+<Destaque tipo="engenharia">
+Quando o aço dentro de uma viga de concreto entra em contato com o oxigênio e a umidade, ele sofre uma reação química chamada oxidação (ferrugem). Isso altera a composição do metal, fazendo-o perder volume e resistência, o que pode levar ao colapso da estrutura. Por outro lado, quando a água de uma poça sobre uma laje evapora no sol, ocorre apenas um fenômeno físico: a substância continua sendo água, apenas mudou de estado.
+</Destaque>
+
+## Fenômenos Físicos
+
+Um **fenômeno físico** é aquele que altera a forma, o tamanho, a aparência ou o estado de agregação da matéria, mas **não altera a sua composição química**. A substância continua sendo a mesma "por dentro", mantendo suas moléculas ou átomos originais intactos.
+
+Imagine um vergalhão de aço em uma obra. Se um operário dobrar esse vergalhão para moldar uma coluna, o formato mudou, mas o material continua sendo aço. Se o calor do sol fizer esse metal se expandir (dilatação térmica), ele também não deixou de ser aço; os átomos apenas ficaram um pouco mais afastados.
+
+Principais características dos fenômenos físicos:
+- **Identidade preservada:** As moléculas não se quebram nem se transformam em outras.
+- **Reversibilidade:** Em muitos casos, é fácil voltar ao estado original (como derreter gelo e depois congelar a água novamente).
+- **Mudanças de estado:** Fusão, ebulição, solidificação e sublimação são sempre fenômenos físicos.
+
+| Exemplo Físico | O que acontece? |
+| --- | --- |
+| Quebrar um tijolo | O tijolo vira pedaços menores, mas ainda é cerâmica. |
+| Dissolver açúcar na água | As moléculas de açúcar se espalham, mas não mudam. |
+| Triturar brita | A pedra apenas diminui de tamanho para o concreto. |
+
+<MiniQuiz
+  pergunta="Qual das alternativas abaixo descreve um fenômeno puramente físico no canteiro de obras?"
+  alternativas={[
+    "A queima de madeira para aquecer o asfalto.",
+    "O corte de barras de ferro com uma serra policorte.",
+    "O endurecimento do cimento ao entrar em contato com a água.",
+    "A oxidação de pregos deixados na chuva."
+  ]}
+  correta={1}
+  explicacao="Ao cortar o ferro, você apenas altera o tamanho e a forma da barra. O material continua sendo ferro elementar, sem alteração em suas ligações químicas."
+/>
+
+## Fenômenos Químicos
+
+Um **fenômeno químico**, também chamado de **reação química**, ocorre quando a composição da matéria é alterada de forma profunda. Os átomos que formavam as substâncias iniciais (que chamamos de **reagentes**) se rearranjam para formar **novas substâncias** (chamadas de **produtos**) com propriedades completamente diferentes.
+
+No fenômeno químico, as ligações entre os átomos são quebradas e novas ligações são estabelecidas. Se você queimar um saco de papel, ele reage com o oxigênio do ar e se transforma em cinzas, fumaça e gases (como $CO_2$). Você não consegue mais transformar as cinzas de volta no papel original, pois a identidade química mudou completamente.
+
+Veja a diferença no nível microscópico usando o exemplo da água:
+1. **Físico (Ebulição):** As moléculas de $H_2O$ ganham energia e se afastam, virando vapor. Mas cada molécula ainda tem dois hidrogênios ligados a um oxigênio.
+2. **Químico (Eletrólise):** Usamos eletricidade para quebrar a molécula de $H_2O$. Os átomos se separam e formam duas novas substâncias: o gás hidrogênio ($H_2$) e o gás oxigênio ($O_2$).
+
+<Molecula3D 
+  nome="agua" 
+  trocar={["agua", "h2", "o2"]} 
+  legenda="Compare a molécula de água (H2O) com os gases Hidrogênio (H2) e Oxigênio (O2). A transformação de um no outro exige a quebra e formação de novas ligações químicas."
+/>
+
+## Evidências de reação
+
+Como não podemos enxergar os átomos se rearranjando a olho nu, precisamos observar sinais macroscópicos (que vemos a olho nu) que sugerem que uma reação química aconteceu. Nem sempre eles garantem a reação, mas são fortes indícios.
+
+As principais **evidências de reação** química são:
+
+1.  **Mudança de cor:** É um dos sinais mais comuns. Pense em um portão de ferro cinza que fica alaranjado por causa da ferrugem, ou uma fruta verde que fica amarela ao amadurecer.
+2.  **Liberação de gás:** Observada pela efervescência (bolhas). Um exemplo clássico é o comprimido efervescente na água ou a reação de um ácido com o mármore.
+3.  **Formação de um sólido (Precipitado):** Quando misturamos dois líquidos transparentes e, de repente, surge um "pó" ou uma "nuvem" sólida que turva a solução e depois afunda.
+4.  **Mudança de temperatura:** Algumas reações liberam calor (ficam quentes, chamadas **exotérmicas**) e outras absorvem calor (ficam frias, chamadas **endotérmicas**).
+5.  **Emissão de luz:** Como a chama de um maçarico de solda ou a explosão de fogos de artifício.
+6.  **Mudança de odor:** O cheiro de comida estragando é resultado da formação de novas substâncias químicas gasosas.
+
+<Destaque tipo="atencao">
+Cuidado para não se confundir: a água fervendo solta bolhas, mas é apenas vapor de água (físico). Misturar tinta azul com amarela resulta em verde, mas é apenas uma mistura de pigmentos (físico), não uma nova molécula. A evidência deve ser analisada junto com o contexto.
+</Destaque>
+
+## Exemplos Resolvidos
+
+<Exemplo titulo="A cura do concreto">
+Muitos pensam que o concreto endurece porque a água simplesmente "seca" ou evapora. Na verdade, ocorre um fenômeno químico complexo chamado **hidratação do cimento**. 
+
+O cimento reage quimicamente com a água para formar novos cristais sólidos que se entrelaçam, dando resistência à massa. Esse processo é uma reação química porque:
+1. Cria novas substâncias sólidas (silicatos hidratados).
+2. Libera calor (o concreto fica quente durante as primeiras horas).
+3. É irreversível (você não transforma o concreto duro de volta em pó de cimento apenas adicionando ou retirando água).
+</Exemplo>
+
+<Exemplo titulo="Classificação de transformações">
+Classifique os processos abaixo como Físicos (F) ou Químicos (Q):
+1. Dilatação dos trilhos de uma ferrovia no calor.
+2. Combustão da gasolina no motor de um caminhão.
+3. Formação de geada sobre o telhado em uma manhã fria.
+4. Escurecimento de uma colher de prata.
+
+**Resolução:**
+1. **(F)**: O metal apenas expande o espaço entre seus átomos por causa da agitação térmica; a substância ferro/aço não muda.
+2. **(Q)**: A gasolina reage com o oxigênio, transformando-se em gases e liberando energia.
+3. **(F)**: É apenas vapor de água passando para o estado sólido (sublimação inversa). Continua sendo $H_2O$.
+4. **(Q)**: A prata reage com compostos de enxofre no ar, formando uma camada de sulfeto de prata (substância preta).
+</Exemplo>
+
+<MiniQuiz
+  pergunta="Ao misturar dois reagentes líquidos em um frasco, um estudante nota que o recipiente esfriou subitamente e um cheiro forte de vinagre surgiu. O que aconteceu?"
+  alternativas={[
+    "Um fenômeno físico de resfriamento por evaporação.",
+    "Uma mudança de estado físico provocada pela mistura.",
+    "Um fenômeno químico, evidenciado pela mudança de temperatura e odor.",
+    "Uma simples dissolução física que absorveu energia."
+  ]}
+  correta={2}
+  explicacao="A absorção de calor (resfriamento) e o surgimento de um novo odor são sinais claros de que as substâncias originais reagiram para formar novos produtos."
+/>
+
+<Resumo>
+- **Fenômenos Físicos:** Alteram apenas a forma ou o estado da matéria. A identidade química é preservada. Exemplos: quebrar, dobrar, derreter, evaporar, dilatar.
+- **Fenômenos Químicos:** Alteram a natureza da matéria, criando novas substâncias com propriedades diferentes. Exemplos: queimar, enferrujar, cozinhar, curar o concreto.
+- **Evidências Químicas:** Sinais macroscópicos como mudança de cor, liberação de gás, formação de precipitado (sólido), variação de temperatura ou emissão de luz.
+- **Na Engenharia:** Diferenciar esses fenômenos ajuda a controlar a resistência de materiais (como o concreto) e prevenir a degradação de estruturas (como a corrosão).
+</Resumo>
+
+<Cartoes itens={[
+  { frente: "Qual a principal diferença entre fenômeno físico e químico?", verso: "O físico não altera a composição da matéria; o químico cria novas substâncias." },
+  { frente: "A evaporação da água é um fenômeno de que tipo?", verso: "Físico, pois é apenas uma mudança de estado de agregação das moléculas." },
+  { frente: "O que é um precipitado em uma reação química?", verso: "É um sólido insolúvel que se forma a partir da reação entre substâncias líquidas." },
+  { frente: "A queima (combustão) é físico ou químico?", verso: "Químico, pois transforma os reagentes em novas substâncias como gás carbônico e água." },
+  { frente: "A dilatação térmica de uma ponte é físico ou químico?", verso: "Físico, pois apenas o volume do material muda com a temperatura, sem alterar sua química." },
+  { frente: "Citar 3 evidências de reação química.", verso: "Mudança de cor, liberação de bolhas (gás) e alteração de temperatura (calor ou frio)." },
+  { frente: "O endurecimento do concreto é apenas secagem?", verso: "Não, é um fenômeno químico chamado hidratação, que forma novos cristais resistentes." }
+]} />

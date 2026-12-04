@@ -1,0 +1,162 @@
+export const meta = {
+  objetivos: [
+    "Identificar as grandezas físicas fundamentais e suas unidades no Sistema Internacional (SI)",
+    "Realizar conversões entre diferentes unidades de massa, volume e temperatura",
+    "Calcular a densidade de materiais e compreender sua importância prática",
+    "Aplicar o método de análise dimensional para resolver problemas de unidades",
+  ],
+  duracaoMin: 35,
+  assuntos: ["sistema internacional de unidades", "conversão de unidades", "densidade", "escalas de temperatura"],
+  preRequisitos: ["quimica-m01-a02"],
+};
+
+## Para que serve
+
+Na Química e na Engenharia Civil, "medir" é a base de tudo. Não basta saber que uma reação ocorre; precisamos saber quanto de reagente usar. Não basta saber que o concreto é forte; precisamos medir exatamente a proporção de cimento, brita e água para que a estrutura não colapse.
+
+<Destaque tipo="engenharia">
+Um erro de unidade pode ser catastrófico. Em 1999, a NASA perdeu uma sonda espacial de 125 milhões de dólares porque uma equipe usou unidades inglesas (libras-força) e outra usou unidades métricas (newtons). Na Engenharia Civil, você lidará com toneladas de carga, metros cúbicos de concreto e pressões em megapascais (MPa). Dominar essas conversões é sua primeira obrigação como engenheiro.
+</Destaque>
+
+## O que é uma Grandeza Física?
+
+Uma **grandeza física** é tudo aquilo que pode ser medido e que possui um valor numérico acompanhado de uma unidade. Se eu disser que a distância entre Porto Alegre e Canoas é "15", você não sabe se são 15 metros, 15 quilômetros ou 15 minutos. A unidade é o que dá sentido ao número.
+
+Para padronizar essas medidas no mundo inteiro, foi criado o **Sistema Internacional de Unidades (SI)**. Na Química, as grandezas que mais utilizaremos são:
+
+| Grandeza | Unidade no SI | Símbolo |
+| --- | --- | --- |
+| Comprimento | metro | m |
+| Massa | quilograma | kg |
+| Tempo | segundo | s |
+| Temperatura | kelvin | K |
+| Quantidade de substância | mol | mol |
+
+## Massa e Peso: Não confunda!
+
+No dia a dia, dizemos que vamos "nos pesar" em uma balança. Na ciência, porém, massa e peso são coisas diferentes:
+
+1.  **Massa:** É a quantidade de matéria de um corpo. Ela é constante, não importa onde você esteja. Sua unidade padrão é o quilograma (kg).
+2.  **Peso:** É uma força. É a atração gravitacional que a Terra (ou outro astro) exerce sobre a massa. Como é uma força, sua unidade é o Newton (N).
+
+Para um engenheiro, essa distinção é crucial ao calcular a carga que um solo suporta ou a tração em um cabo de aço. Na Química, focamos quase sempre na massa, medida em balanças de precisão em gramas (g) ou miligramas (mg).
+
+## Volume: O espaço ocupado
+
+O volume é uma grandeza derivada do comprimento (comprimento × largura × altura). No SI, a unidade oficial é o **metro cúbico (m³)**.
+
+Entretanto, no laboratório de química, o metro cúbico é grande demais. Usamos muito o **litro (L)** e o **mililitro (mL)**. Guarde estas relações fundamentais, pois você as usará pelo resto da faculdade:
+
+- $1\text{ m}^3 = 1.000\text{ litros}$
+- $1\text{ dm}^3 = 1\text{ litro}$
+- $1\text{ cm}^3 = 1\text{ mililitro (mL)}$
+
+<MiniQuiz
+  pergunta="Se um reservatório de água em um canteiro de obras possui um volume de 2,5 m³, quantos litros de água ele comporta?"
+  alternativas={["25 L", "250 L", "2.500 L", "25.000 L"]}
+  correta={2}
+  explicacao="Como 1 m³ equivale a 1.000 L, basta multiplicar 2,5 por 1.000, resultando em 2.500 L."
+/>
+
+## Densidade: A "leveza" ou "peso" dos materiais
+
+A densidade ($\rho$ ou $d$) é uma propriedade específica da matéria que relaciona a massa de um corpo com o volume que ele ocupa. Ela nos diz quão "compactada" está a matéria.
+
+A fórmula é simples:
+$$d = \frac{m}{V}$$
+
+Onde:
+- $d$ é a densidade;
+- $m$ é a massa;
+- $V$ é o volume.
+
+No gráfico abaixo, veja como a massa aumenta proporcionalmente ao volume para um material com densidade constante. Mova o controle da densidade para ver como materiais diferentes (como isopor vs. aço) se comportam.
+
+<Grafico
+  titulo="Relação Massa × Volume (Densidade)"
+  funcoes={[{ expr: "d*x", rotulo: "massa = d · volume", cor: "var(--marca)" }]}
+  parametros={[{ nome: "d", rotulo: "Densidade (g/cm³)", min: 0.5, max: 10, passo: 0.1, valor: 1 }]}
+  x={[0, 10]}
+  y={[0, 50]}
+  rotuloX="Volume (cm³)"
+  rotuloY="Massa (g)"
+/>
+
+<Destaque tipo="atencao">
+A densidade da água pura a 4 °C é aproximadamente $1{,}0\text{ g/cm}^3$ (ou $1\text{ kg/L}$). Se um objeto tem densidade menor que a da água, ele flutua; se for maior, ele afunda.
+</Destaque>
+
+## Temperatura: Celsius e Kelvin
+
+Na Química, usamos muito a escala **Kelvin (K)**, também chamada de escala absoluta. Diferente da escala Celsius (°C), a escala Kelvin não possui valores negativos. O "zero absoluto" (0 K) é a temperatura teórica onde o movimento das partículas cessa.
+
+A conversão é direta:
+$$T_{K} = T_{C} + 273{,}15$$
+
+(Muitas vezes, em exercícios simples, arredondamos para $273$).
+
+<Exemplo titulo="Convertendo a temperatura ambiente">
+Se um laboratório na UFRGS está a 25 °C, qual é essa temperatura em Kelvin?
+
+**Resolução:**
+$$T_{K} = 25 + 273{,}15 = 298{,}15\text{ K}$$
+</Exemplo>
+
+## Conversão de Unidades (Análise Dimensional)
+
+Para não errar conversões, usamos o método dos **fatores de conversão**. A ideia é multiplicar o valor original por uma fração que vale "1" (onde o numerador e o denominador representam a mesma quantidade, mas em unidades diferentes), de forma que a unidade indesejada seja "cancelada".
+
+<Exemplo titulo="Cálculo de massa de uma viga">
+Uma viga de aço tem um volume de $0{,}05\text{ m}^3$. Sabendo que a densidade do aço é $7.800\text{ kg/m}^3$, qual é a massa dessa viga em quilogramas?
+
+**Resolução:**
+Sabemos que $d = \frac{m}{V}$, logo $m = d \times V$.
+$$m = 7.800\text{ kg/m}^3 \times 0{,}05\text{ m}^3$$
+Cancelamos a unidade $\text{m}^3$:
+$$m = 7.800 \times 0{,}05 = 390\text{ kg}$$
+A viga possui uma massa de 390 kg.
+</Exemplo>
+
+<MiniQuiz
+  pergunta="A densidade do mercúrio é 13,6 g/cm³. O que isso significa?"
+  alternativas={[
+    "Que 1 cm³ de mercúrio tem massa de 13,6 g.",
+    "Que 13,6 cm³ de mercúrio pesam 1 g.",
+    "Que o mercúrio é 13,6 vezes mais leve que a água.",
+    "Que o mercúrio flutua na água."
+  ]}
+  correta={0}
+  explicacao="Densidade é massa por unidade de volume. Se d = 13,6 g/cm³, cada 1 cm³ contém 13,6 g de matéria."
+/>
+
+## Prefixos do SI
+
+Para facilitar a escrita de números muito grandes ou muito pequenos, usamos prefixos. Os mais comuns na Engenharia e Química são:
+
+- **Quilo (k):** $10^3$ (ex: $1\text{ km} = 1.000\text{ m}$)
+- **Centi (c):** $10^{-2}$ (ex: $1\text{ cm} = 0{,}01\text{ m}$)
+- **Mili (m):** $10^{-3}$ (ex: $1\text{ mg} = 0{,}001\text{ g}$)
+- **Micro ($\mu$):** $10^{-6}$ (ex: $1\text{ }\mu\text{m} = 0{,}000001\text{ m}$)
+
+<Destaque tipo="conceito">
+Ao converter unidades ao quadrado (área) ou ao cubo (volume), lembre-se de elevar o fator de conversão também. 
+Exemplo: Se $1\text{ m} = 100\text{ cm}$, então $1\text{ m}^2 = (100\text{ cm})^2 = 10.000\text{ cm}^2$.
+</Destaque>
+
+<Resumo>
+- **Grandeza física** é o que se mede; **unidade** é o padrão de medida.
+- O **SI** padroniza unidades como metro (m), quilograma (kg) e kelvin (K).
+- **Massa** é quantidade de matéria; **Peso** é força gravitacional.
+- **Volume:** $1\text{ mL} = 1\text{ cm}^3$ e $1.000\text{ L} = 1\text{ m}^3$.
+- **Densidade ($d = m/V$):** relaciona massa e volume de um material.
+- **Temperatura:** $T(K) = T(^\circ C) + 273{,}15$.
+</Resumo>
+
+<Cartoes itens={[
+  { frente: "Qual a unidade de massa no Sistema Internacional (SI)?", verso: "O quilograma (kg)." },
+  { frente: "Como converter Celsius para Kelvin?", verso: "Somando 273,15 ao valor em Celsius." },
+  { frente: "Qual a relação entre mililitro (mL) e centímetro cúbico (cm³)?", verso: "Eles são equivalentes: 1 mL = 1 cm³." },
+  { frente: "O que acontece com a densidade de um objeto se ele for cortado ao meio?", verso: "A densidade permanece a mesma, pois é uma propriedade específica do material." },
+  { frente: "Quantos litros existem em 1 metro cúbico?", verso: "1.000 litros." },
+  { frente: "Qual a fórmula da densidade?", verso: "Densidade = Massa / Volume (d = m/V)." }
+]} />

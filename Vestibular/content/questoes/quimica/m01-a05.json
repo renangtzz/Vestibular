@@ -1,8 +1,452 @@
 {
   "aula": "quimica-m01-a05",
   "questoes": [
-    { "dificuldade": "facil", "assunto": "fenômenos químicos", "enunciado": "Qual destes é um fenômeno **químico**?", "alternativas": ["Gelo derretendo", "Ferro enferrujando", "Vidro quebrando", "Água evaporando", "Açúcar se dissolvendo na água"], "correta": "B", "explicacao": "Na ferrugem o ferro reage com oxigênio e água e forma uma **nova substância** (óxido de ferro). Os outros só mudam forma ou estado." },
-    { "dificuldade": "medio", "assunto": "evidências de reação", "enunciado": "Qual observação é evidência de uma transformação química?", "alternativas": ["Mudança de forma", "Mudança de estado físico", "Liberação de gás com formação de nova substância", "Dissolução de sal em água", "Moagem de uma rocha"], "correta": "C", "explicacao": "Formação de gás, mudança de cor, liberação de luz ou calor e formação de precipitado indicam que **novas substâncias** surgiram." },
-    { "dificuldade": "dificil", "assunto": "fenômenos químicos", "enunciado": "A pega (endurecimento) do cimento depois de misturado com água é um fenômeno:", "alternativas": ["Físico, porque só muda de estado", "Químico, porque reações de hidratação formam novas substâncias", "Físico, porque a água apenas evapora", "Químico, porque o cimento derrete", "Nem físico nem químico"], "correta": "B", "explicacao": "Os componentes do cimento **reagem** com a água (hidratação) e formam cristais novos, que dão a resistência. Não é secagem: por isso o concreto precisa ficar úmido (cura) nos primeiros dias." }
+    {
+      "dificuldade": "facil",
+      "assunto": "fenômenos químicos",
+      "enunciado": "Qual destes é um fenômeno **químico**?",
+      "alternativas": [
+        "Gelo derretendo",
+        "Ferro enferrujando",
+        "Vidro quebrando",
+        "Água evaporando",
+        "Açúcar se dissolvendo na água"
+      ],
+      "correta": "B",
+      "explicacao": "Na ferrugem o ferro reage com oxigênio e água e forma uma **nova substância** (óxido de ferro). Os outros só mudam forma ou estado."
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "evidências de reação",
+      "enunciado": "Qual observação é evidência de uma transformação química?",
+      "alternativas": [
+        "Mudança de forma",
+        "Mudança de estado físico",
+        "Liberação de gás com formação de nova substância",
+        "Dissolução de sal em água",
+        "Moagem de uma rocha"
+      ],
+      "correta": "C",
+      "explicacao": "Formação de gás, mudança de cor, liberação de luz ou calor e formação de precipitado indicam que **novas substâncias** surgiram."
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "fenômenos químicos",
+      "enunciado": "A pega (endurecimento) do cimento depois de misturado com água é um fenômeno:",
+      "alternativas": [
+        "Físico, porque só muda de estado",
+        "Químico, porque reações de hidratação formam novas substâncias",
+        "Físico, porque a água apenas evapora",
+        "Químico, porque o cimento derrete",
+        "Nem físico nem químico"
+      ],
+      "correta": "B",
+      "explicacao": "Os componentes do cimento **reagem** com a água (hidratação) e formam cristais novos, que dão a resistência. Não é secagem: por isso o concreto precisa ficar úmido (cura) nos primeiros dias."
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "fenômenos físicos",
+      "enunciado": "Durante a preparação de uma laje em um canteiro de obras, um operador corta barras de aço em comprimentos menores usando uma serra mecânica. Esse processo de corte do metal é classificado como um fenômeno:",
+      "alternativas": [
+        "Químico, pois o metal sofre oxidação durante o corte pelo atrito.",
+        "Químico, pois libera uma nova substância colorida nas bordas cortadas.",
+        "Físico, pois converte o aço sólido em um estado gasoso.",
+        "Químico, pois altera a composição molecular do ferro elementar.",
+        "Físico, pois altera apenas o tamanho e a forma do aço, preservando sua identidade química."
+      ],
+      "correta": "E",
+      "explicacao": "O corte do aço altera apenas as dimensões físicas da barra, mantendo a estrutura química do metal inalterada. Pensar que há alteração química confunde a mudança de formato com reações, e o corte mecânico não gera novas substâncias.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "fenômenos químicos",
+      "enunciado": "Um vergalhão de ferro deixado ao relento por vários meses apresenta uma camada avermelhada em sua superfície, conhecida popularmente como ferrugem. A formação da ferrugem caracteriza um fenômeno:",
+      "alternativas": [
+        "Físico, porque a água da chuva apenas dissolveu a camada superficial.",
+        "Químico, pois o metal sofreu apenas uma dilatação térmica prolongada.",
+        "Físico, pois o ferro pode ser lixado e retornar ao estado original facilmente.",
+        "Químico, pois o ferro reagiu com o oxigênio e a umidade, formando uma nova substância com propriedades diferentes.",
+        "Físico, porque apenas a cor externa da barra mudou."
+      ],
+      "correta": "D",
+      "explicacao": "A ferrugem é o resultado da reação do ferro com o oxigênio e a água, criando um novo composto químico (óxido de ferro). Acreditar que seja um fenômeno físico por causa da alteração visual é um erro comum; a cor e a resistência mudam porque a substância é outra.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "transformações da matéria",
+      "enunciado": "Em um laboratório de química, um estudante aquece um recipiente contendo cubos de gelo até que toda a água evapore completamente. Considerando as transformações sofridas pela água, assinale a alternativa correta:",
+      "alternativas": [
+        "O derretimento do gelo e a evaporação da água são fenômenos físicos, pois a fórmula química $H_2O$ permanece a mesma.",
+        "Todas as mudanças de estado físico da água são consideradas fenômenos químicos.",
+        "A evaporação é um fenômeno químico que decompõe a água em hidrogênio e oxigênio.",
+        "A fusão e a ebulição são fenômenos químicos porque absorvem calor.",
+        "A condensação do vapor de água gera uma nova substância líquida diferente da água inicial."
+      ],
+      "correta": "A",
+      "explicacao": "As mudanças de estado físico (como fusão e ebulição) alteram apenas a distância e a energia de agitação entre as moléculas, sem quebrar suas ligações internas. Achar que mudança de estado é química confunde a troca de fase com decomposição.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "evidências de reação",
+      "enunciado": "Ao misturar duas soluções líquidas incolores em um tubo de ensaio, um pesquisador percebe imediatamente a formação de um sólido turvo que se deposita no fundo do frasco. Esse sólido formado é chamado de precipitado e representa uma evidência de:",
+      "alternativas": [
+        "Ocorrência de uma reação química com formação de uma nova substância insolúvel.",
+        "Ocorrência de um fenômeno físico de cristalização por resfriamento.",
+        "Apenas uma mistura física homogênea de solventes.",
+        "Sublimação instantânea do solvente.",
+        "Dilatação térmica linear dos líquidos."
+      ],
+      "correta": "A",
+      "explicacao": "A formação de um precipitado sólido a partir de líquidos transparentes é um forte indicativo de que houve uma reação química gerando um produto insolúvel. Confundir com dissolução física ignora o fato de que um novo material insolúvel surgiu na mistura.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "fenômenos físicos",
+      "enunciado": "Durante um dia muito quente de verão, os trilhos de ferro de uma ferrovia sofrem um aumento imperceptível em seu comprimento devido à alta temperatura. Esse processo de dilatação térmica caracteriza um fenômeno:",
+      "alternativas": [
+        "Químico, porque o calor altera a estrutura atômica do metal.",
+        "Químico, porque o ferro funde parcialmente com o calor do sol.",
+        "Físico, pois gera novas ligas metálicas ao longo da linha férrea.",
+        "Físico, pois os átomos apenas se afastam levemente devido à agitação térmica, sem alterar a identidade do metal.",
+        "Químico, pois consome a oxidação acumulada nos trilhos."
+      ],
+      "correta": "D",
+      "explicacao": "A dilatação térmica é um fenômeno estritamente físico, pois o volume do material varia com a temperatura sem modificar sua composição química. Achar que o calor provoca reação química no metal em dias quentes é um equívoco comum.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "transformações da matéria",
+      "enunciado": "Para preparar o concreto em uma obra, os operários misturam brita, areia, cimento e água. O engenheiro responsável sabe que a água desempenha papéis diferentes dependendo do momento. Quando a água adicionada à mistura evapora da superfície de uma laje exposta ao sol, trata-se de um fenômeno:",
+      "alternativas": [
+        "Físico, pois gera a polimerização dos minerais da areia.",
+        "Químico, pois altera permanentemente a umidade relativa do ar.",
+        "Químico, pois o calor do sol quebra as moléculas de água.",
+        "Químico, porque a água deixa resíduos sólidos na laje.",
+        "Físico, pois a água apenas muda do estado líquido para o gasoso, mantendo sua composição."
+      ],
+      "correta": "E",
+      "explicacao": "A evaporação da água é uma mudança de estado físico, logo é um fenômeno físico. Achar que há transformação química na evaporação confunde a mudança de fase com a reação de cura do cimento.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "evidências de reação",
+      "enunciado": "Qual dos eventos abaixo NÃO representa uma evidência comum de que uma transformação química está ocorrendo?",
+      "alternativas": [
+        "A emissão de luz colorida durante a queima de fogos de artifício.",
+        "A mudança de cor observada quando uma fruta amadurece.",
+        "O derretimento de um bloco de gelo sobre uma bancada em temperatura ambiente.",
+        "A liberação de bolhas de gás após adicionar um comprimido efervescente na água.",
+        "A variação brusca de temperatura (liberação de calor) durante uma combustão."
+      ],
+      "correta": "C",
+      "explicacao": "O derretimento do gelo é uma mudança de estado físico, não envolvendo reação química ou suas evidências típicas. As demais alternativas descrevem gás, cor, calor ou luz, que são fortes indícios de reações.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "fenômenos químicos",
+      "enunciado": "A queima de combustível nos motores dos caminhões que transportam materiais para uma obra é um processo fundamental. Essa queima (combustão) é classificada como um fenômeno:",
+      "alternativas": [
+        "Químico, pois condensa os gases do ar em líquido no escapamento.",
+        "Físico, pois o atrito do motor gera calor sem alterar a matéria.",
+        "Químico, pois os componentes do combustível reagem com o oxigênio para formar gás carbônico e água, liberando energia.",
+        "Físico, porque vaporiza a gasolina sem alterar suas moléculas.",
+        "Físico, porque apenas movimenta o veículo de um lugar para outro."
+      ],
+      "correta": "C",
+      "explicacao": "A combustão é o exemplo clássico de fenômeno químico, onde reagentes se transformam em produtos totalmente novos. Pensar que é físico confunde o trabalho mecânico gerado com a natureza da transformação do combustível.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "fenômenos físicos",
+      "enunciado": "Ao preparar uma argamassa, um pedreiro mistura areia fina e cal em um recipiente seco, garantindo que não haja reação entre os pós. Essa simples mistura mecânica de pós secos é um processo:",
+      "alternativas": [
+        "Químico, pois consome energia térmica do ambiente.",
+        "Físico, pois transforma a areia em cal virgem.",
+        "Químico, porque altera a cor do material resultante.",
+        "Físico, pois os grãos de cada componente mantêm suas identidades e podem ser separados por meios físicos.",
+        "Químico, porque funde os materiais por atrito."
+      ],
+      "correta": "D",
+      "explicacao": "Misturar substâncias inertes secas sem que ocorra reação é um processo físico de formação de mistura. Achar que qualquer mistura é química desconsidera que os componentes conservam suas propriedades individuais.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "transformações da matéria",
+      "enunciado": "Durante a execução de fundações, utiliza-se a cura do concreto. Diferente do que muitos leigos pensam, o endurecimento do concreto não ocorre por secagem ao sol, mas por uma reação química exotérmica entre o cimento e a água chamada hidratação. Assinale a alternativa que justifica corretamente por que a cura do concreto é um fenômeno químico:",
+      "alternativas": [
+        "Porque há formação de novos compostos cristalinos interligados, liberação de calor e irreversibilidade do processo.",
+        "Porque ocorre apenas a mudança de estado físico da água de líquida para gasosa.",
+        "Porque o cimento sofre apenas uma dilatação térmica contínua ao absorver energia solar.",
+        "Porque os agregados graúdos (brita e areia) fundem-se em altas temperaturas.",
+        "Porque a água simplesmente evapora para a atmosfera, deixando a massa sólida."
+      ],
+      "correta": "A",
+      "explicacao": "A cura envolve reações químicas complexas (hidratação do cimento) que criam novas estruturas cristalinas sólidas, liberam calor e são irreversíveis. Achar que o concreto endurece por secagem simples confunde um processo químico com a evaporação física.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "fenômenos físicos",
+      "enunciado": "Um estudante realiza um experimento em que dissolve 50 gramas de sal de cozinha em um béquer com água até que todo o sólido desapareça. Em seguida, ele aquece a solução até a evaporação total da água, recuperando o sal no fundo do recipiente. Com base nisso, analise as etapas:",
+      "alternativas": [
+        "A recuperação do sal comprova que ocorreu uma reação química reversível na dissolução.",
+        "Tanto a dissolução do sal quanto a evaporação da água são fenômenos físicos, pois nenhuma das etapas altera a identidade das substâncias envolvidas.",
+        "Ambos os processos são reações químicas porque há variação de temperatura no sistema.",
+        "A dissolução cria uma nova substância líquida e a evaporação é um fenômeno químico.",
+        "A dissolução é um fenômeno químico e a evaporação da água é um fenômeno físico."
+      ],
+      "correta": "B",
+      "explicacao": "Dissolver sal na água e evaporar o solvente são processos físicos, pois o sal pode ser recuperado com suas propriedades originais inalteradas. Achar que dissolver é químico é um erro comum devido ao desaparecimento visual do sólido.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "evidências de reação",
+      "enunciado": "Um técnico de laboratório mistura duas soluções aquosas transparentes e nota que a temperatura da mistura sobe rapidamente de 20 °C para 35 °C, acompanhada por uma alteração visível na coloração do líquido. Esses dois sinais combinados indicam fortemente:",
+      "alternativas": [
+        "A sublimação reversa dos componentes líquidos da solução.",
+        "Uma simples diluição física sem alteração das moléculas originais.",
+        "Apenas um fenômeno físico de atrito entre moléculas de solventes diferentes.",
+        "A mudança de estado físico de ebulição provocada pelo resfriamento do frasco.",
+        "A ocorrência de uma transformação química, evidenciada pela variação térmica e mudança de cor."
+      ],
+      "correta": "E",
+      "explicacao": "A variação acentuada de temperatura (liberação de calor) e a mudança de cor são evidências clássicas de uma reação química. Desconsiderar esses sinais e tratá-los como processos físicos ignora os indícios macroscópicos de formação de novas substâncias.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "fenômenos químicos",
+      "enunciado": "Um engenheiro civil avalia o uso de estruturas metálicas galvanizadas para evitar a degradação precoce em pontes. A corrosão indesejada do aço exposto à umidade e ao oxigênio é um processo químico prejudicial porque:",
+      "alternativas": [
+        "Gera uma camada protetora idêntica ao material original do vergalhão.",
+        "Transforma o ferro metálico em compostos oxidados frágeis, alterando profundamente a composição e diminuindo a resistência estrutural.",
+        "Reduz a massa do metal por meio de um processo puramente mecânico de desgaste por atrito.",
+        "Apenas altera o formato externo da viga metálica sem modificar sua composição interna.",
+        "Provoca a fusão espontânea do aço em temperaturas ambientes normais."
+      ],
+      "correta": "B",
+      "explicacao": "A corrosão é uma reação química que consome o metal e gera óxidos sem resistência mecânica. Achar que a corrosão é um desgaste físico superficial negligencia a profunda mudança na composição química do material.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "transformações da matéria",
+      "enunciado": "Dada a listagem de processos cotidianos em uma obra: I. Triturar pedras para obter brita. II. Queimar cavacos de madeira para aquecer betume. III. O amassar da argamassa fresca com enxada. IV. A queima de gás acetileno em um maçarico de solda. Quais representam fenômenos químicos?",
+      "alternativas": [
+        "Apenas II e IV.",
+        "I, II, III e IV.",
+        "Apenas I e III.",
+        "Apenas I, II e IV.",
+        "Apenas III e IV."
+      ],
+      "correta": "A",
+      "explicacao": "Triturar pedras (I) e amassar argamassa (III) são fenômenos físicos. Queimar madeira (II) e queimar acetileno (IV) são combustões, logo fenômenos químicos. O erro comum é classificar misturas mecânicas como reações.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "fenômenos físicos",
+      "enunciado": "Durante a fundição de peças metálicas para utilização estrutural, o metal sólido é aquecido em um forno até se tornar completamente líquido (fusão), sendo em seguida despejado em moldes para solidificar no formato desejado. Sobre as transformações desse processo, é correto afirmar que:",
+      "alternativas": [
+        "A fusão e a solidificação são fenômenos químicos que alteram a fórmula do metal.",
+        "A fusão é um fenômeno químico e a solidificação é um fenômeno físico.",
+        "A solidificação cria novas ligações covalentes que transformam o metal em cerâmica.",
+        "O aquecimento do metal altera permanentemente seus átomos fundamentais.",
+        "Tanto a fusão quanto a solidificação são fenômenos físicos, pois envolvem apenas mudanças de estado de agregação sem alterar a natureza do metal."
+      ],
+      "correta": "E",
+      "explicacao": "Fusão e solidificação são mudanças de estado físico, portanto fenômenos estritamente físicos. Achar que fundir altera a química do metal confunde a quebra de ligações intermoleculares com reações químicas.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "evidências de reação",
+      "enunciado": "Um estudante mistura duas substâncias líquidas em um tubo de ensaio e observa a liberação constante de um gás incolor acompanhada de forte aquecimento das paredes do recipiente. Esses eventos macroscópicos indicam que:",
+      "alternativas": [
+        "Ocorreu apenas uma diluição física endotérmica.",
+        "Ocorreu apenas a evaporação física do solvente principal.",
+        "Houve uma transformação química, evidenciada pela liberação de gás e variação térmica.",
+        "Houve uma condensação instantânea dos vapores do ar.",
+        "Ocorre um fenômeno físico de agitação molecular sem formação de produtos."
+      ],
+      "correta": "C",
+      "explicacao": "A liberação de gás e a variação de temperatura (aquecimento) são evidências clássicas de reações químicas. Pensar que se trata de um processo físico ignora a indicação conjunta desses dois sinais macroscópicos.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "fenômenos químicos",
+      "enunciado": "A cal virgem (óxido de cálcio), muito utilizada na construção civil, é misturada com água para formar a cal hidratada (hidróxido de cálcio), em um processo conhecido como extinção da cal ou apagamento. Essa transformação é classificada como química porque:",
+      "alternativas": [
+        "A água evapora completamente durante a mistura, gerando um fenômeno físico.",
+        "Apenas dilui o pó sólido na água sem alterar sua estrutura.",
+        "O volume do recipiente diminui por causa da compressão física.",
+        "Os reagentes combinam-se para formar uma nova substância com propriedades químicas distintas, liberando grande quantidade de calor.",
+        "Ocorre apenas a fragmentação mecânica dos torrões de cal."
+      ],
+      "correta": "D",
+      "explicacao": "O apagamento da cal é uma reação química exotérmica que gera um novo composto (hidróxido de cálcio). Achar que é uma simples dissolução física desconsidera a intensa liberação de calor e a formação de uma nova substância.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "transformações da matéria",
+      "enunciado": "Em um canteiro de obras, analise as seguintes transformações: 1. A pintura de uma parede com tinta látex. 2. A secagem e endurecimento da tinta na parede. 3. A corrosão dos parafusos de fixação. Assinale a alternativa que classifica corretamente cada uma na ordem apresentada:",
+      "alternativas": [
+        "1: Químico, 2: Químico, 3: Físico",
+        "1: Físico, 2: Químico (ou físico-químico por polimerização/evaporação de solventes), 3: Químico",
+        "1: Químico, 2: Físico, 3: Físico",
+        "1: Físico, 2: Físico, 3: Físico",
+        "1: Físico, 2: Químico, 3: Físico"
+      ],
+      "correta": "B",
+      "explicacao": "Espalhar a tinta é uma aplicação física. A secagem de tintas envolve evaporação de solventes e muitas vezes reações de polimerização (mudança química/físico-química), enquanto a corrosão é indiscutivelmente química. O erro comum é tratar a secagem de tintas e clementes como puramente física quando há reações envolvidas.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "transformações da matéria",
+      "enunciado": "Em um laboratório de engenharia, estuda-se o comportamento de uma viga de ferro puro. Considere as seguintes afirmações sobre manipulações realizadas com esse material: I. Fundir o ferro para moldar uma peça especial é um fenômeno físico. II. Cortar o ferro com uma serra policorte altera a composição química do metal nas bordas devido ao calor gerado pelo atrito. III. A reação do ferro com o oxigênio úmido para formar ferrugem é um fenômeno químico irreversível. IV. A dilatação do ferro por aquecimento solar altera o número de átomos na estrutura metálica. Quais estão corretas?",
+      "alternativas": [
+        "I, II, III e IV.",
+        "Apenas III e IV.",
+        "Apenas II e IV.",
+        "Apenas I e II.",
+        "Apenas I e III."
+      ],
+      "correta": "E",
+      "explicacao": "A afirmação I está correta (fusão é mudança de estado físico). A II está errada porque o calor do corte não altera a composição química do ferro residual. A III está correta (ferrugem é reação química irreversível). A IV está errada porque a dilatação térmica não altera a contagem de átomos do material. O erro comum ocorre ao supor que o calor de corte ou a dilatação alteram a natureza ou a quantidade atômica da matéria.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "fenômenos químicos",
+      "enunciado": "Uma pegadinha clássica em vestibulares envolve o ciclo da água na natureza e processos industriais correlatos. Analise as etapas: 1. Eletrólise da água para produção de hidrogênio e oxigênio gasosos. 2. Condensação do vapor de água nas camadas altas da atmosfera para formar nuvens. 3. Reação do dióxido de carbono ($CO_2$) com a água da chuva formando ácido carbônico. 4. Dissolução de cloreto de sódio em água para testes de laboratório. Pode-se afirmar corretamente que ocorrem fenômenos químicos em:",
+      "alternativas": [
+        "Apenas 1 e 3.",
+        "Apenas 2 e 3.",
+        "Apenas 1, 3 e 4.",
+        "1, 2, 3 e 4.",
+        "Apenas 2 e 4."
+      ],
+      "correta": "A",
+      "explicacao": "A eletrólise (1) decompõe a água (químico) e a formação de ácido carbônico (3) gera um novo composto (químico). Já a condensação (2) e a dissolução de sal (4) são fenômenos físicos. O erro comum é classificar a dissolução de sal ou a condensação como reações químicas.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "evidências de reação",
+      "enunciado": "Um estudante de engenharia realiza um teste prático misturando duas substâncias líquidas incolores e transparentes em um béquer. Imediatamente, ele observa que o recipiente torna-se opaco devido à formação de um sólido em suspensão e, além disso, as paredes do frasco esfriam consideravelmente (queda de temperatura). Com base nessas observações macroscópicas, assinale a alternativa que interpreta corretamente o ocorrido:",
+      "alternativas": [
+        "Ocorreu apenas um processo físico de resfriamento por evaporação e mistura homogênea.",
+        "Ocorreu uma reação química exotérmica, evidenciada pelo resfriamento do frasco.",
+        "Trata-se de uma simples mudança de estado físico da mistura líquida para o estado sólido.",
+        "Houve uma transformação química (reação endotérmica), evidenciada pela formação de um precipitado e variação brusca de temperatura.",
+        "Não houve qualquer alteração na matéria, sendo apenas uma ilusão ótica de turvação."
+      ],
+      "correta": "D",
+      "explicacao": "A formação de um sólido (precipitado) combinado com a absorção de calor (queda de temperatura, caracterizando uma reação endotérmica) são evidências definitivas de uma transformação química. Pensar que o resfriamento indica processo físico desconsidera a concomitância da formação de precipitado insolúvel.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "fenômenos físicos",
+      "enunciado": "Em uma situação de laboratório voltada para a análise de materiais de construção, um técnico aquece um bloco de gelo até fundi-lo, continua aquecendo a água líquida até a ebulição completa e, em seguida, submete o vapor gerado a um processo de condensação e congelamento controlado em outro recipiente. Considerando o conceito de identidade da matéria, quantas transformações químicas ocorreram ao longo desse ciclo completo?",
+      "alternativas": [
+        "Quatro transformações químicas, uma para cada mudança de fase observada.",
+        "Apenas uma transformação química, que ocorre no momento da fusão do gelo.",
+        "Nenhuma transformação química, pois todas as etapas descritas são mudanças de estado físico (fenômenos físicos) da água.",
+        "Duas transformações químicas, relativas à ebulição e à condensação.",
+        "Três transformações químicas, correspondentes às três mudanças de estado físico."
+      ],
+      "correta": "C",
+      "explicacao": "Todas as etapas descritas (fusão, ebulição, condensação e congelamento) são mudanças de estado físico da água ($H_2O$), portanto o número de fenômenos químicos é zero. O erro comum é achar que mudanças drásticas de fase (como ferver ou congelar) alteram a química da substância.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "transformações da matéria",
+      "enunciado": "No contexto da corrosão de estruturas de concreto armado, o aço interno sofre oxidação por causa da infiltração de oxigênio e dióxido de carbono (fenômeno conhecido como carbonatação do concreto combinado com oxidação). Assinale a alternativa que diferencia corretamente os fenômenos envolvidos nessa degradação estrutural:",
+      "alternativas": [
+        "A infiltração da água é um fenômeno químico, enquanto a ferrugem do aço é um fenômeno físico.",
+        "Todos os eventos relacionados à degradação de uma ponte são classificados unicamente como fenômenos físicos superficiais.",
+        "A carbonatação do concreto e a oxidação do aço são fenômenos químicos que alteram a composição dos materiais, enquanto a simples permeação da umidade por porosidade é um transporte físico.",
+        "A formação de ferrugem é um fenômeno físico reversível por simples lavagem com água.",
+        "A expansão volumétrica do aço oxidado é um fenômeno puramente químico sem impactos mecânicos."
+      ],
+      "correta": "C",
+      "explicacao": "A permeação de água por poros é um transporte físico, mas a carbonatação do concreto e a oxidação (ferrugem) do aço são reações químicas profundas que modificam a composição dos materiais estruturais. O erro comum é englobar todo o processo de degradação da ponte como um único tipo de fenômeno.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "fenômenos químicos",
+      "enunciado": "Um analista de materiais realiza um ensaio onde queima uma amostra de carvão mineral em presença de excesso de oxigênio dentro de um frasco fechado, gerando gás carbônico e cinzas. Posteriormente, ele tenta recolher o gás carbônico e as cinzas para refazer o carvão original através de resfriamento e compressão. A tentativa falha porque:",
+      "alternativas": [
+        "O gás carbônico gerado mantém as mesmas ligações químicas do carvão original.",
+        "A formação de cinzas é uma evidência de mudança de estado físico do carbono sólido.",
+        "O carvão sofreu apenas uma sublimação progressiva durante o aquecimento.",
+        "A queima do carvão é um fenômeno físico reversível apenas sob pressões industriais extremas.",
+        "A combustão é um fenômeno químico que altera irrevogavelmente a identidade das substâncias iniciais, tornando impossível reverter o processo por simples alterações físicas de pressão e temperatura."
+      ],
+      "correta": "E",
+      "explicacao": "A combustão é um fenômeno químico irreversível por meios físicos simples, pois os reagentes transformam-se em produtos quimicamente distintos. Achar que processos químicos intensos como a queima podem ser desfeitos por compressão física é um grave erro conceitual.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "evidências de reação",
+      "enunciado": "Em um canteiro de obras, um enccarregado observa três situações distintas: Situação A: Um pedaço de zinco metálico é mergulhado em um ácido forte, gerando intensa liberação de bolhas de gás e aquecimento do tubo. Situação B: Duas tintas líquidas (uma azul e outra amarela) são misturadas em um balde, resultando em uma tinta verde homogênea. Situação C: Açúcar refinado é adicionado à água até formar uma calda límpida. Assinale a alternativa que classifica corretamente a ocorrência ou não de reações químicas nas três situações:",
+      "alternativas": [
+        "Em A e B ocorreram reações químicas devido à mudança de cor e desprendimento de gás; C é físico.",
+        "Apenas na Situação A ocorreu reação química; B e C são fenômenos físicos (misturas).",
+        "Nas três situações ocorreram reações químicas devido à alteração visual perceptível.",
+        "Apenas na Situação C ocorreu reação química pela dissolução do açúcar.",
+        "Todas as situações representam fenômenos físicos de alteração macroscópica."
+      ],
+      "correta": "B",
+      "explicacao": "A Situação A apresenta gás e calor (reação química). A Situação B é mistura de pigmentos (fenômeno físico, pois o verde é a combinação óptica das tintas sem nova molécula). A Situação C é dissolução física. O erro mais comum é confundir a mudança de cor na mistura de tintas (B) com uma reação química.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "transformações da matéria",
+      "enunciado": "Um estudante argumenta que 'toda transformação que envolve liberação de calor é um fenômeno químico'. Para refutar essa afirmação conceitual usando exemplos da física e da química, qual dos seguintes contraexemplos demonstra que a premissa do estudante está incorreta?",
+      "alternativas": [
+        "A corrosão de pregos de ferro na chuva, que libera calor de forma imperceptível.",
+        "A combustão de madeira, que libera luz e calor por meio de oxidação.",
+        "A cura do cimento, que libera calor por ser uma reação química exotérmica.",
+        "A solidificação da água líquida em gelo no congelador, que libera calor para o ambiente externo, mas é um fenômeno físico.",
+        "A queima de gasolina em um motor, que libera calor e é um fenômeno químico."
+      ],
+      "correta": "D",
+      "explicacao": "A solidificação da água é uma mudança de estado físico (fenômeno físico) e, ainda assim, libera calor para o ambiente (processo exotérmico). Isso prova que nem todo processo que libera calor é químico. O erro comum é associar a liberação térmica exclusivamente a reações químicas.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "fenômenos físicos",
+      "enunciado": "Uma barra metálica de alumínio sofre uma diminuição drástica de temperatura ao ser colocada em contato com nitrogênio líquido, contraindo-se visivelmente. Em seguida, essa mesma barra é retornada à temperatura ambiente, recuperando seu comprimento original sem sofrer danos estruturais. Com base nessa sequência, analise as proposições sobre a natureza das transformações:",
+      "alternativas": [
+        "A contração por resfriamento e a expansão por aquecimento são fenômenos físicos reversíveis que não alteram a estrutura atômica fundamental do alumínio.",
+        "A contração térmica é um fenômeno químico porque altera permanentemente a massa do metal.",
+        "O retorno à temperatura ambiente gerou novas substâncias metálicas por cristalização química.",
+        "O resfriamento extremo com nitrogênio líquido provocou uma reação química de oxidação no alumínio.",
+        "O alumínio sofreu decomposição molecular irreversível devido ao choque térmico."
+      ],
+      "correta": "A",
+      "explicacao": "A contração e a expansão térmicas são fenômenos físicos reversíveis decorrentes da variação da agitação e distância entre os átomos metálicos. Achar que o nitrogênio líquido causa reações químicas no alumínio puro é uma confusão com criogenia reativa que não ocorre neste contexto.",
+      "fonte": "gemini"
+    }
   ]
 }

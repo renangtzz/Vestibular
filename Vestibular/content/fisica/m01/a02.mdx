@@ -1,0 +1,219 @@
+export const meta = {
+  objetivos: [
+    "Definir o que é uma grandeza física e diferenciá-la de qualidades subjetivas",
+    "Compreender o ato de medir como a comparação com uma unidade padrão",
+    "Distinguir grandezas fundamentais de grandezas derivadas com exemplos práticos",
+    "Reconhecer a importância de acompanhar todo valor numérico com sua unidade correta",
+  ],
+  duracaoMin: 25,
+  assuntos: [
+    "grandeza física",
+    "medição e unidade padrão",
+    "grandezas fundamentais e derivadas",
+    "escolha da unidade adequada",
+  ],
+  preRequisitos: [],
+};
+
+## Para que serve
+
+Imagine que você está no canteiro de obras e precisa ligar para um fornecedor pedindo "dez de areia" ou "cinco de cabo de aço". A pergunta imediata do outro lado da linha será: dez o quê? Quilogramas, sacos, metros cúbicos ou caminhões? Cinco metros, cinco centímetros ou cinco rolos? Sem uma **unidade de medida**, um número sozinho não comunica informação alguma.
+
+Na Física e na engenharia, descrever o mundo exige precisão. Sempre que analisamos um fenômeno — como a queda de um objeto, o aquecimento de uma barra de ferro ou a força sobre uma viga — precisamos transformar o que observamos em números confiáveis. É para isso que servem as grandezas físicas e suas unidades.
+
+<Destaque tipo="engenharia">
+Na Engenharia Civil, confundir unidades pode custar caro ou comprometer a segurança de uma estrutura. Um pilar projetado com largura de $30\text{ cm}$ é totalmente diferente de um pilar com $30\text{ m}$ ou $30\text{ mm}$. Do orçamento do concreto (em metros cúbicos) até o controle do tempo de cura (em dias) e da carga suportada por uma laje (em quilogramas ou newtons), toda decisão técnica depende de saber exatamente o que se está medindo e em qual unidade.
+</Destaque>
+
+## O que é uma grandeza física
+
+No dia a dia, observamos muitas características ao nosso redor: o tamanho de uma sala, o peso de um saco de cimento, o tempo de uma viagem, mas também a beleza de uma fachada ou o cansaço no fim do expediente. A Física, porém, só consegue trabalhar com aquilo que pode ser **medido objetivamente**.
+
+Chamamos de **grandeza física** tudo aquilo que pode ser medido, ou seja, comparado com um padrão e expresso por um número acompanhado de uma unidade.
+
+Veja a diferença na tabela abaixo:
+
+| Característica observada | É grandeza física? | Por quê? |
+| --- | --- | --- |
+| Comprimento de uma parede | Sim | Pode ser medido com trena (ex.: $4{,}2\text{ m}$). |
+| Massa de uma caixa | Sim | Pode ser medida em balança (ex.: $12\text{ kg}$). |
+| Duração de um trajeto | Sim | Pode ser medida com cronômetro (ex.: $15\text{ min}$). |
+| Temperatura da água | Sim | Pode ser medida com termômetro (ex.: $25\text{ °C}$). |
+| Beleza de um edifício | Não | É subjetiva; não existe aparelho nem unidade padrão para medir beleza. |
+| Alegria ou cansaço | Não | São sensações pessoais, não propriedades físicas mensuráveis. |
+
+<Destaque tipo="conceito">
+Uma grandeza física tem sempre duas partes inseparáveis quando é registrada: o **valor numérico** (quantas vezes cabe o padrão) e a **unidade de medida** (qual padrão foi usado). Por exemplo, na medida $d = 8{,}5\text{ m}$, a grandeza é a distância ($d$), o valor numérico é $8{,}5$ e a unidade é o metro ($\text{m}$).
+</Destaque>
+
+## O que significa medir e por que a unidade importa
+
+Medir é **comparar**. Quando você mede o comprimento de uma mesa usando uma régua ou uma trena, está verificando quantas vezes um tamanho padrão — o centímetro ou o metro — cabe ao longo daquela mesa.
+
+Antigamente, as pessoas usavam partes do próprio corpo como padrão de medida: o palmo, o pé, a polegada ou o passo. O problema é fácil de imaginar: o palmo de um adulto é maior do que o de uma criança. Se duas pessoas medissem o mesmo terreno usando os próprios passos, encontrariam números diferentes para o mesmo comprimento.
+
+Para que engenheiros, cientistas e trabalhadores de qualquer lugar do planeta entendam exatamente a mesma medida, foi necessário adotar **unidades padrão** universais e invariáveis. Na próxima aula, você conhecerá o **Sistema Internacional de Unidades (SI)**, que organiza esses padrões oficiais no mundo todo.
+
+Enquanto isso, lembre-se de uma regra de ouro que vai acompanhar você em toda a faculdade: nunca deixe um número "solto" ao responder um problema de Física.
+
+<Destaque tipo="atencao">
+Escrever apenas "a distância é 12" está incompleto e, na engenharia, pode ser tratado como erro grave. $12\text{ mm}$ é a espessura de uma placa fina; $12\text{ m}$ é a altura aproximada de um prédio de quatro andares; $12\text{ km}$ é a distância entre dois bairros. A unidade dá significado físico ao número.
+</Destaque>
+
+<MiniQuiz
+  pergunta="Qual das alternativas apresenta apenas grandezas físicas?"
+  alternativas={[
+    "Massa, tempo e criatividade",
+    "Comprimento, temperatura e massa",
+    "Beleza, velocidade e volume",
+    "Alegria, força e duração",
+  ]}
+  correta={1}
+  explicacao="Comprimento, temperatura e massa podem ser medidos objetivamente com instrumentos e expressos por um número e uma unidade. Criatividade, beleza e alegria são subjetivas e não são grandezas físicas."
+/>
+
+## Grandezas fundamentais e grandezas derivadas
+
+Existem dezenas de grandezas na Física, mas não precisamos inventar um padrão independente para cada uma delas. Algumas grandezas são tão básicas que são medidas diretamente e servem de ponto de partida para todas as outras. Elas são chamadas de **grandezas fundamentais** (ou de base).
+
+As três grandezas fundamentais mais comuns no início do estudo da Física são:
+- **Comprimento**: mede distâncias, larguras, alturas e espessuras.
+- **Massa**: mede a quantidade de matéria de um corpo.
+- **Tempo**: mede a duração de um evento.
+
+Quando combinamos grandezas fundamentais por meio de multiplicações ou divisões, criamos as **grandezas derivadas**. Por exemplo:
+- A **área** de um piso vem da multiplicação de dois comprimentos (largura $\times$ comprimento). Se cada comprimento é medido em metros ($\text{m}$), a área é medida em metros quadrados ($\text{m}^2$).
+- O **volume** de uma caixa ou viga vem da multiplicação de três comprimentos (largura $\times$ comprimento $\times$ altura), resultando em metros cúbicos ($\text{m}^3$).
+- A **velocidade** relaciona um comprimento (distância percorrida) dividido por um tempo, sendo expressa em metros por segundo ($\text{m/s}$) ou quilômetros por hora ($\text{km/h}$).
+- A **densidade** relaciona a massa de um material dividida pelo seu volume, como quilogramas por metro cúbico ($\text{kg/m}^3$).
+
+Veja no interativo abaixo como uma grandeza fundamental (os comprimentos em metros) determina diretamente grandezas derivadas, como a área da superfície e o volume de diferentes blocos e peças usadas na construção. Experimente alterar as dimensões e trocar a forma geométrica.
+
+<Solido3D
+  titulo="Do comprimento à área e ao volume"
+  legenda="Altere os comprimentos (em metros) e veja como as grandezas derivadas área (m²) e volume (m³) mudam automaticamente."
+  forma="paralelepipedo"
+  largura={2}
+  altura={3}
+  aresta={2}
+  raio={1}
+  trocar={["paralelepipedo", "cubo", "cilindro"]}
+  unidade="m"
+/>
+
+Note que a própria unidade da grandeza derivada já revela como ela foi montada: $\text{m}^2$ indica metro multiplicado por metro; $\text{m}^3$ indica metro multiplicado por metro e por metro novamente; $\text{km/h}$ indica quilômetro dividido por hora.
+
+<Exemplo titulo="Calculando uma grandeza derivada na obra: volume de uma viga">
+Uma viga retangular de concreto tem $4{,}0\text{ m}$ de comprimento, $0{,}2\text{ m}$ de largura e $0{,}5\text{ m}$ de altura. Determine o volume de concreto necessário para essa viga.
+
+**Passo 1: Identificar as grandezas fundamentais fornecidas.**
+Temos três medidas de comprimento, todas na mesma unidade (metro):
+- Comprimento: $c = 4{,}0\text{ m}$
+- Largura: $\ell = 0{,}2\text{ m}$
+- Altura: $h = 0{,}5\text{ m}$
+
+**Passo 2: Combinar as grandezas para obter a grandeza derivada (volume).**
+O volume ($V$) de um bloco retangular é o produto das três dimensões:
+
+$$
+V = c \times \ell \times h
+$$
+
+Substituindo os valores numéricos e as unidades:
+
+$$
+V = 4{,}0\text{ m} \times 0{,}2\text{ m} \times 0{,}5\text{ m}
+$$
+
+**Passo 3: Fazer a conta com os números e com as unidades.**
+Primeiro multiplicamos os números: $4{,}0 \times 0{,}2 = 0{,}8$. Em seguida, $0{,}8 \times 0{,}5 = 0{,}4$.
+Depois multiplicamos as unidades: $\text{m} \times \text{m} \times \text{m} = \text{m}^3$.
+
+$$
+V = 0{,}4\text{ m}^3
+$$
+
+**Conclusão:** O volume da viga é $0{,}4\text{ m}^3$. Perceba como a unidade $\text{m}^3$ confirma que você calculou um volume, e não uma área ou um comprimento.
+</Exemplo>
+
+## Escolhendo a unidade adequada na prática
+
+Mesmo para uma única grandeza, como o comprimento, existem várias unidades diferentes: milímetro ($\text{mm}$), centímetro ($\text{cm}$), metro ($\text{m}$) e quilômetro ($\text{km}$). Por que não medimos tudo sempre em metros?
+
+Pense na praticidade. A distância entre Porto Alegre e São Paulo é de cerca de $1.100\text{ km}$. Escrever esse valor em milímetros daria $1.100.000.000\text{ mm}$ — um número enorme, difícil de ler e fácil de errar ao copiar. Da mesma forma, dizer que uma barra de ferro tem $0{,}012\text{ m}$ de diâmetro é menos prático na obra do que dizer $12\text{ mm}$.
+
+Escolhemos a unidade de acordo com o tamanho do que queremos medir, usando múltiplos (unidades maiores) ou submúltiplos (unidades menores):
+
+| Grandeza | Objeto ou situação | Unidade mais prática |
+| --- | --- | --- |
+| Comprimento | Espessura de um vidro ou diâmetro de um vergalhão | Milímetro ($\text{mm}$) |
+| Comprimento | Largura de uma porta ou altura de uma janela | Centímetro ($\text{cm}$) ou metro ($\text{m}$) |
+| Comprimento | Extensão de uma estrada | Quilômetro ($\text{km}$) |
+| Massa | Ingrediente de laboratório ou tempero | Grama ($\text{g}$) |
+| Massa | Saco de cimento ou massa corporal | Quilograma ($\text{kg}$) |
+| Massa | Carga de um caminhão de brita | Tonelada ($\text{t}$) |
+| Tempo | Queda de um objeto pequeno | Segundo ($\text{s}$) |
+| Tempo | Viagem entre cidades | Hora ($\text{h}$) |
+
+Na aula sobre **Conversão de unidades**, você vai aprender exatamente como transformar uma unidade em outra (por exemplo, passar de centímetros para metros ou de horas para segundos) sem errar as contas. Por enquanto, o essencial é saber interpretar cada unidade e conferir se as unidades combinam antes de fazer qualquer cálculo.
+
+<Exemplo titulo="Verificando grandezas e unidades em um deslocamento">
+Um caminhão betoneira sai da usina de concreto e percorre $18\text{ km}$ até a obra em $0{,}5\text{ h}$ (meia hora). Qual foi a velocidade média do caminhão em quilômetros por hora?
+
+**Passo 1: Identificar as grandezas e suas unidades.**
+- Distância percorrida (grandeza fundamental de comprimento): $d = 18\text{ km}$
+- Intervalo de tempo (grandeza fundamental de tempo): $\Delta t = 0{,}5\text{ h}$
+
+**Passo 2: Calcular a grandeza derivada (velocidade média).**
+A velocidade média ($v$) é a razão entre a distância percorrida e o tempo gasto:
+
+$$
+v = \frac{d}{\Delta t}
+$$
+
+Substituindo os valores com as unidades:
+
+$$
+v = \frac{18\text{ km}}{0{,}5\text{ h}}
+$$
+
+**Passo 3: Realizar a divisão.**
+Dividir por $0{,}5$ é o mesmo que multiplicar por $2$, portanto $18 \div 0{,}5 = 36$.
+Já a unidade fica quilômetro dividido por hora, ou seja, $\text{km/h}$:
+
+$$
+v = 36\text{ km/h}
+$$
+
+**Conclusão:** A velocidade média do caminhão foi de $36\text{ km/h}$. Como o numerador estava em $\text{km}$ e o denominador em $\text{h}$, a unidade final apareceu naturalmente como $\text{km/h}$.
+</Exemplo>
+
+<MiniQuiz
+  pergunta="Um engenheiro mediu a área de uma sala e anotou o resultado corretamente. Qual dos registros abaixo pode representar essa medida de área?"
+  alternativas={[
+    "24 m",
+    "24 m²",
+    "24 m³",
+    "24 kg/m²",
+  ]}
+  correta={1}
+  explicacao="A área é uma grandeza derivada obtida pela multiplicação de dois comprimentos. Quando os comprimentos são medidos em metros (m), a unidade da área é o metro quadrado (m²)."
+/>
+
+<Resumo>
+- **Grandeza física** é tudo aquilo que pode ser medido e expresso por um **valor numérico** seguido de uma **unidade de medida**.
+- **Medir** é comparar uma grandeza com uma unidade padrão escolhida como referência.
+- Nunca escreva o resultado de uma medição ou cálculo físico sem a **unidade** correspondente.
+- **Grandezas fundamentais** (como comprimento, massa e tempo) são medidas diretamente; **grandezas derivadas** (como área, volume, velocidade e densidade) resultam da combinação matemática das fundamentais.
+- As unidades devem acompanhar os cálculos: multiplicar metros por metros gera $\text{m}^2$, e dividir quilômetros por horas gera $\text{km/h}$.
+- Escolhemos múltiplos ou submúltiplos (como $\text{mm}$, $\text{m}$ ou $\text{km}$) conforme a escala do que está sendo medido.
+</Resumo>
+
+<Cartoes itens={[
+  { frente: "O que é uma grandeza física?", verso: "É qualquer propriedade que pode ser medida objetivamente e expressa por um número acompanhado de uma unidade de medida." },
+  { frente: "Quais são as duas partes de toda medida física?", verso: "O valor numérico (quantas vezes cabe o padrão) e a unidade de medida (qual padrão foi utilizado)." },
+  { frente: "O que significa medir algo?", verso: "Significa comparar a grandeza observada com um padrão de referência adotado como unidade." },
+  { frente: "Qual é a diferença entre grandeza fundamental e grandeza derivada?", verso: "A fundamental é medida diretamente (ex.: comprimento, massa, tempo). A derivada nasce da combinação matemática de outras grandezas (ex.: área, volume, velocidade)." },
+  { frente: "Por que m² é unidade de área e m³ é unidade de volume?", verso: "Porque a área multiplica dois comprimentos (m × m = m²) e o volume multiplica três comprimentos (m × m × m = m³)." },
+  { frente: "Por que usamos unidades diferentes para a mesma grandeza, como mm, m e km?", verso: "Para trabalhar com números práticos e fáceis de ler conforme o tamanho do objeto ou da distância medida." },
+]} />

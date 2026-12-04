@@ -1,0 +1,455 @@
+{
+  "aula": "fisica-m01-a01",
+  "questoes": [
+    {
+      "dificuldade": "facil",
+      "assunto": "conceito de física",
+      "enunciado": "A Física é uma ciência fundamental que se dedica a estudar os componentes básicos da natureza. De acordo com os fundamentos apresentados na aula, o que a Física estuda essencialmente?",
+      "alternativas": [
+        "Apenas as regras jurídicas que regulam as obras civis",
+        "Somente os seres vivos e a sua evolução ao longo dos séculos",
+        "Exclusivamente o comportamento financeiro dos mercados de construção",
+        "A matéria, a energia, o espaço, o tempo e as suas interações",
+        "Apenas a composição química dos minerais e do solo"
+      ],
+      "correta": "D",
+      "explicacao": "A Física é definida como a ciência natural que estuda a matéria, a energia, o espaço, o tempo e as interações entre eles. As outras alternativas tratam de temas de outras ciências, como química, economia, biologia ou direito.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "ramos da física",
+      "enunciado": "Um engenheiro civil precisa calcular as forças e o equilíbrio de uma ponte suspensa para garantir que ela suporte o tráfego pesado. Qual ramo da Física é o principal responsável por esse estudo?",
+      "alternativas": [
+        "Óptica",
+        "Física Moderna",
+        "Mecânica",
+        "Termodinâmica",
+        "Eletromagnetismo"
+      ],
+      "correta": "C",
+      "explicacao": "A Mecânica é o ramo da Física que estuda o movimento, as forças e o equilíbrio dos corpos, sendo essencial para o cálculo de estruturas e pontes na Engenharia Civil.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "ramos da física",
+      "enunciado": "Durante o projeto de um edifício, um profissional analisa como o calor do sol interage com os materiais e como a temperatura faz o concreto dilatar. Qual ramo da Física lida diretamente com esse fenômeno?",
+      "alternativas": [
+        "Mecânica",
+        "Física Quântica",
+        "Ondulatória",
+        "Eletromagnetismo",
+        "Termodinâmica"
+      ],
+      "correta": "E",
+      "explicacao": "A Termodinâmica estuda o calor, a temperatura e as transformações de energia, incluindo fenômenos como a dilatação térmica dos materiais de construção.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "modelos físicos",
+      "enunciado": "O mundo real possui inúmeras variáveis complexas que tornariam os cálculos impossíveis se todas fossem consideradas de uma só vez. Na Física e na Engenharia, como chamamos a representação simplificada da realidade que preserva apenas os fatores mais importantes?",
+      "alternativas": [
+        "Fantasia matemática",
+        "Modelo físico",
+        "Fórmula mágica",
+        "Teorema absoluto",
+        "Erro experimental"
+      ],
+      "correta": "B",
+      "explicacao": "Um modelo físico é justamente uma representação simplificada que abstrai detalhes irrelevantes para focar nas variáveis essenciais para a resolução de um problema prático.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "método científico",
+      "enunciado": "O primeiro passo fundamental do método científico ocorre quando percebemos algo intrigante ao nosso redor. Como é chamado esse passo inicial?",
+      "alternativas": [
+        "Observação",
+        "Cálculo integral",
+        "Experimento de laboratório",
+        "Construção da teoria",
+        "Isolamento de variável"
+      ],
+      "correta": "A",
+      "explicacao": "A observação é o ponto de partida do método científico, onde notamos um fenômeno na natureza antes de formular perguntas e hipóteses.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "ramos da física",
+      "enunciado": "Ao projetar o sistema de iluminação de um grande escritório em um edifício comercial, o engenheiro precisa estudar o comportamento da luz. Qual grande área da Física engloba esse estudo?",
+      "alternativas": [
+        "Óptica",
+        "Estatística estrutural",
+        "Física Nuclear",
+        "Termologia",
+        "Mecânica dos fluidos"
+      ],
+      "correta": "A",
+      "explicacao": "A Óptica é o ramo da Física responsável por estudar o comportamento da luz e seus fenômenos associados, sendo aplicada na iluminação de edificações.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "conceito de física",
+      "enunciado": "Na definição fundamental da Física, o que caracteriza a matéria?",
+      "alternativas": [
+        "Apenas a energia solar que ilumina o planeta",
+        "Tudo o que tem massa e ocupa lugar no espaço",
+        "Somente as ondas eletromagnéticas invisíveis",
+        "Exclusivamente o tempo decorrido em um experimento",
+        "Qualquer tipo de pensamento ou ideia abstrata"
+      ],
+      "correta": "B",
+      "explicacao": "Matéria é definida exatamente como tudo aquilo que possui massa e ocupa lugar no espaço, como o aço, a água e o ar.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "ramos da física",
+      "enunciado": "O projeto das instalações elétricas prediais de um arranha-céu baseia-se em qual grande ramo da Física?",
+      "alternativas": [
+        "Mecânica",
+        "Termodinâmica",
+        "Eletromagnetismo",
+        "Óptica geométrica",
+        "Acústica"
+      ],
+      "correta": "C",
+      "explicacao": "O Eletromagnetismo estuda as cargas elétricas, as correntes e os campos magnéticos, fundamentais para a eletricidade predial.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "modelos físicos",
+      "enunciado": "Ao calcular o tempo de percurso de um caminhão de entrega até uma obra, um engenheiro pode tratá-lo como um ponto material, ignorando o formato detalhado da cabine. Essa escolha representa o uso de:",
+      "alternativas": [
+        "Uma norma de trânsito urbana",
+        "Um erro de cálculo grosseiro",
+        "Uma simulação quântica avançada",
+        "Um modelo físico simplificado",
+        "Uma lei física inviolável da química"
+      ],
+      "correta": "D",
+      "explicacao": "Tratar um corpo extenso como um ponto material é um clássico exemplo de modelo físico simplificado para viabilizar cálculos.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "método científico",
+      "enunciado": "Após observar um fenômeno e propor uma explicação inicial para ele no método científico, o que o pesquisador faz logo em seguida para testar sua ideia?",
+      "alternativas": [
+        "Desiste da pesquisa",
+        "Modifica o passado",
+        "Aumenta o preço da obra",
+        "Escreve uma lei definitiva sem validar",
+        "Realiza experimentos e testes"
+      ],
+      "correta": "E",
+      "explicacao": "O passo seguinte à hipótese no método científico é a realização de experimentos e testes práticos para verificar se a explicação funciona.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "modelos físicos",
+      "enunciado": "Um estudante de Engenharia Civil propôs incluir a atração gravitacional exercida pela Lua sobre um pilar de concreto de um edifício residencial nos seus cálculos estruturais. Sabendo que essa força é ínfima comparada ao peso do prédio e à gravidade terrestre, qual é a avaliação correta sobre essa proposta?",
+      "alternativas": [
+        "A proposta pertence ao ramo da Termodinâmica aplicada",
+        "A proposta invalida totalmente o edifício, pois a Lua causa colapsos diários",
+        "A proposta é desnecessária, sendo uma simplificação válida ignorar a Lua para focar nas forças principais",
+        "A proposta é obrigatória, pois nenhum cálculo pode ignorar a Lua",
+        "A proposta transforma o modelo físico em uma simulação perfeita da realidade"
+      ],
+      "correta": "C",
+      "explicacao": "Desconsiderar efeitos irrelevantes como a gravidade da Lua sobre um pilar comum é uma simplificação válida e necessária na Engenharia para tornar os cálculos viáveis sem perder a segurança.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "ramos da física",
+      "enunciado": "Durante a construção de um grande complexo arquitetônico, três frentes de trabalho exigem conhecimentos físicos distintos: a sustentação das vigas metálicas, a ventilação mecânica para dissipar calor interno e o projeto da rede de distribuição elétrica. As áreas da Física correspondentes a esses três problemas são, respectivamente:",
+      "alternativas": [
+        "Termodinâmica, Física Moderna e Óptica",
+        "Óptica, Mecânica e Ondulatória",
+        "Eletromagnetismo, Ondulatória e Mecânica",
+        "Física Quântica, Termodinâmica e Acústica",
+        "Mecânica, Termodinâmica e Eletromagnetismo"
+      ],
+      "correta": "E",
+      "explicacao": "A sustentação de vigas envolve forças e equilíbrio (Mecânica), a dissipação de calor envolve temperatura (Termodinâmica) e a rede elétrica envolve cargas e correntes (Eletromagnetismo).",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "método científico",
+      "enunciado": "O método científico não é uma sequência estática de achismos, mas sim um ciclo rigoroso de validação. Se um experimento repetidas vezes contradiz a hipótese inicial proposta por um pesquisador, o que deve ocorrer com essa hipótese?",
+      "alternativas": [
+        "Ela deve ser descartada ou reformulada para se adequar aos fatos observados",
+        "O experimento deve ser ignorado para salvar a hipótese",
+        "A hipótese transforma-se automaticamente em teoria sem testes",
+        "Ela deve ser mantida como lei absoluta para sempre",
+        "A Física deixa de existir como ciência"
+      ],
+      "correta": "A",
+      "explicacao": "Se os testes contradizem a hipótese, o método científico exige que ela seja reformulada ou descartada, pois a realidade empírica tem prioridade.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "conceito de física",
+      "enunciado": "Muitas pessoas pensam erroneamente que a Física é apenas uma coleção de fórmulas prontas para decorar. No entanto, o texto da aula enfatiza que a Física busca primordialmente:",
+      "alternativas": [
+        "Substituir completamente a necessidade de cálculos na engenharia",
+        "Criar leis jurídicas para regular o trânsito de veículos",
+        "Estudar exclusivamente o comportamento financeiro de obras públicas",
+        "Descobrir e descrever as regras precisas que a natureza obedece",
+        "Garantir que os modelos físicos sejam cópias idênticas e infinitamente complexas do mundo"
+      ],
+      "correta": "D",
+      "explicacao": "A Física é a ciência que descobre e descreve as regras da natureza, e não uma simples lista de fórmulas decoradas ou regras burocráticas.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "modelos físicos",
+      "enunciado": "Ao analisar o escoamento de água por uma tubulação hidrossanitária em um edifício, o engenheiro às vezes despreza o atrito interno do líquido com as paredes do tubo em uma primeira estimativa rápida. Essa simplificação indica que o engenheiro está utilizando:",
+      "alternativas": [
+        "Uma lei absoluta de Eletromagnetismo",
+        "Um modelo físico idealizado para uma estimativa inicial",
+        "Uma regra da Óptica geométrica",
+        "Um conceito exclusivo de Física Moderna e Quântica",
+        "Um erro grosseiro que impede qualquer análise profissional"
+      ],
+      "correta": "B",
+      "explicacao": "Modelos idealizados permitem estimativas rápidas iniciais, sendo refinados posteriormente com o atrito quando a precisão detalhada é exigida.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "ramos da física",
+      "enunciado": "Considere duas situações em engenharia: na situação I, estuda-se a vibração mecânica de uma laje devido ao som grave de caixas acústicas; na situação II, estuda-se a dilatação de uma viga de aço sob sol forte. Os ramos da Física envolvidos nas situações I e II são, respectivamente:",
+      "alternativas": [
+        "Termodinâmica e Mecânica",
+        "Física Moderna e Óptica",
+        "Óptica e Eletromagnetismo",
+        "Eletromagnetismo e Ondulatória",
+        "Ondulatória e Termodinâmica"
+      ],
+      "correta": "E",
+      "explicacao": "Vibrações e som tratam de Ondulatória, enquanto dilatação por calor trata de Termodinâmica.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "conceito de física",
+      "enunciado": "No contexto da definição de matéria e energia na Física, analise as afirmações abaixo: I. O ar atmosférico possui massa e ocupa espaço, logo é classificado como matéria. II. A luz solar e o calor são formas de energia capazes de produzir transformações. III. O espaço e o tempo não possuem qualquer relação com o estudo da Física. Quais estão corretas?",
+      "alternativas": [
+        "Apenas II",
+        "I, II e III",
+        "Apenas I",
+        "Apenas I e II",
+        "Apenas II e III"
+      ],
+      "correta": "D",
+      "explicacao": "As afirmações I e II estão corretas conforme os conceitos da aula. A afirmativa III está errada porque o espaço e o tempo são pilares fundamentais estudados pela Física.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "método científico",
+      "enunciado": "Qual é a sequência lógica correta das etapas iniciais do método científico descritas no texto da aula?",
+      "alternativas": [
+        "Observação -> Pergunta -> Hipótese e Modelo -> Experimento e Teste",
+        "Experimento -> Observação -> Pergunta -> Hipótese",
+        "Hipótese -> Teoria -> Observação -> Experimento",
+        "Pergunta -> Experimento -> Observação -> Modelo",
+        "Modelo matemático -> Conclusão -> Observação sem teste"
+      ],
+      "correta": "A",
+      "explicacao": "O método científico começa com a observação do fenômeno, gera uma pergunta, propõe uma hipótese/modelo e depois parte para o experimento e teste.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "ramos da física",
+      "enunciado": "A Física Moderna surgiu no século XX para explicar fenômenos que a Física Clássica não conseguia abranger satisfatoriamente. Na Engenharia Civil atual, aplicações como sensores a laser de alta precisão para topografia e novos materiais nanoestruturados utilizam conceitos de:",
+      "alternativas": [
+        "Mecânica estática tradicional do século XIX",
+        "Física Moderna",
+        "Óptica geométrica clássica de lentes simples",
+        "Termodinâmica de máquinas a vapor",
+        "Hidrostática de Pascal"
+      ],
+      "correta": "B",
+      "explicacao": "Sensores a laser modernos e nanotecnologia de materiais pertencem ao ramo da Física Moderna, conforme a tabela apresentada na aula.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "modelos físicos",
+      "enunciado": "Por que a utilização de modelos físicos simplificados é considerada uma habilidade essencial para o engenheiro civil, em vez de uma fraqueza?",
+      "alternativas": [
+        "Porque substitui a gravidade por forças puramente abstratas",
+        "Porque elimina totalmente a necessidade de estudar matemática e física",
+        "Porque o mundo real é complexo e simplificações bem escolhidas viabilizam cálculos seguros sem perda de precisão prática",
+        "Porque impede que qualquer estrutura sofra intempéries climáticas",
+        "Porque garante que os projetos nunca precisem de testes de laboratório"
+      ],
+      "correta": "C",
+      "explicacao": "Saber quais simplificações podem ser feitas sem comprometer a segurança estrutural é o que torna o projeto viável e seguro na prática profissional.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "modelos físicos",
+      "enunciado": "Um engenheiro civil projeta um edifício alto e precisa decidir quais fatores físicos incluir em seu modelo de análise para a ação dos ventos. Ele sabe que incluir turbulências microscópicas do ar tornaria o sistema de equações insolúvel em tempo hábil. Ao optar por modelar o vento como um fluxo laminar médio constante em grandes superfícies, o engenheiro está exercitando:",
+      "alternativas": [
+        "Um modelo físico inadequado que certamente causará a ruína da estrutura por ignorar a realidade",
+        "A conversão de um problema clássico em um problema de Física Moderna",
+        "Uma violação direta do método científico, já que a turbulência microscópica foi negligenciada",
+        "Uma simplificação válida de engenharia, pois prioriza o fator macroscópico essencial sem comprometer a segurança global",
+        "Um erro conceitual típico de quem confunde Mecânica com Termodinâmica"
+      ],
+      "correta": "D",
+      "explicacao": "Na engenharia, a escolha de um modelo macroscópico simplificado (fluxo médio) em detrimento de microvariáveis intratáveis é uma aproximação útil e necessária, validada pela prática profissional.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "conceito de física",
+      "enunciado": "Um estudante recém-chegado à faculdade argumenta que, como a Física estuda a natureza e tudo na engenharia é artificial (construído pelo homem), a Física não se aplica diretamente às estruturas civis. Com base nos conceitos da aula, como essa afirmação deve ser corrigida?",
+      "alternativas": [
+        "O estudante está errado, pois as estruturas artificiais construídas pelo homem obedecem implacável e rigorosamente às leis da matéria, energia e mecânica estudadas pela Física",
+        "O estudante está correto; obras civis seguem apenas regras de design e não leis naturais",
+        "O estudante só tem razão se a obra for feita de madeira natural",
+        "A Física só se aplica a fenômenos que ocorrem antes da fundação da obra",
+        "A engenharia civil utiliza apenas modelos de Física Moderna, descartando a Física Clássica"
+      ],
+      "correta": "A",
+      "explicacao": "Toda estrutura artificial (concreto, aço) obedece rigidamente às leis naturais da Física (gravidade, resistência, dilatação), sendo a engenharia a aplicação prática dessas leis.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "ramos da física",
+      "enunciado": "Imagine um projeto multidisciplinar na UFRGS envolvendo a construção de um laboratório avançado: 1) fundações contra abalos mecânicos; 2) climatização térmica precisa; 3) blindagem contra interferências eletromagnéticas sensíveis; 4) acústica estanque; 5) sistemas de sensores quânticos de posicionamento. Os ramos da Física acionados são, respectivamente:",
+      "alternativas": [
+        "Termodinâmica, Ondulatória, Mecânica, Óptica e Eletromagnetismo",
+        "Mecânica, Termodinâmica, Eletromagnetismo, Ondulatória e Física Moderna",
+        "Física Moderna, Acústica pura, Mecânica dos fluidos, Óptica e Termologia",
+        "Eletromagnetismo, Mecânica, Óptica, Termodinâmica e Ondulatória",
+        "Óptica, Mecânica, Termodinâmica, Física Quântica e Eletrostática"
+      ],
+      "correta": "B",
+      "explicacao": "Abalos mecânicos = Mecânica; climatização = Termodinâmica; interferências eletromagnéticas = Eletromagnetismo; acústica = Ondulatória; sensores quânticos = Física Moderna.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "modelos físicos",
+      "enunciado": "Ao projetar uma viga de concreto, um calculista adota o modelo de viga ideal de eixo retilíneo, desconsiderando microfissuras inerentes à cura do material. Essa simplificação é aceitável na prática de engenharia sob qual condição conceitual?",
+      "alternativas": [
+        "Nunca, pois qualquer simplificação torna o cálculo automaticamente inválido",
+        "Se a gravidade da Lua for incluída para anular o efeito das fissuras",
+        "Se e somente se o edifício for construído no vácuo absoluto",
+        "Apenas se o material utilizado for exclusivamente fluido",
+        "Desde que as microfissuras permaneçam abaixo de limites toleráveis normatizados, de modo que o modelo simplificado continue prevendo com segurança o comportamento global da estrutura"
+      ],
+      "correta": "E",
+      "explicacao": "Um modelo físico é aceito quando as simplificações adotadas não comprometem a segurança e a precisão prática exigidas pelas normas técnicas para o comportamento global da estrutura.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "método científico",
+      "enunciado": "Diferencie com precisão o papel de uma hipótese dentro do método científico e o de um modelo físico simplificado:",
+      "alternativas": [
+        "São sinônimos exatos sem nenhuma nuance de diferença conceitual",
+        "A hipótese descarta a matemática, e o modelo físico elimina a necessidade de experimentos",
+        "A hipótese é uma suposição explicativa inicial para um fenômeno observado, enquanto o modelo físico é uma representação simplificada e matemática da realidade para tornar o problema solucionável",
+        "A hipótese é uma pergunta sem resposta, enquanto o modelo é uma maquete de plástico",
+        "O modelo físico surge antes da observação, ao passo que a hipótese é a lei definitiva"
+      ],
+      "correta": "C",
+      "explicacao": "Hipótese é a explicação provisória proposta para um fenômeno, enquanto o modelo físico é a representação simplificada (frequentemente matemática) utilizada para analisar o sistema.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "ramos da física",
+      "enunciado": "Um engenheiro civil depara-se com um fenômeno complexo: o aquecimento solar de uma fachada de vidro gera dilatação térmica, que por sua vez provoca tensões mecânicas internas nos caixilhos metálicos e induz correntes parasitas induzidas por campos eletromagnéticos externos na estrutura. Quais ramos da Física estão interligados nesse problema complexo?",
+      "alternativas": [
+        "Apenas a Mecânica pura",
+        "Somente Física Moderna e Óptica geométrica",
+        "Apenas Ondulatória e Acústica",
+        "Termodinâmica, Mecânica e Eletromagnetismo",
+        "Exclusivamente Termodinâmica e Termometria básica"
+      ],
+      "correta": "D",
+      "explicacao": "O aquecimento solar e a dilatação envolvem Termodinâmica; as tensões internas envolvem Mecânica; e os campos eletromagnéticos envolvem Eletromagnetismo.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "conceito de física",
+      "enunciado": "Analise a afirmação: 'Na engenharia civil moderna, a distinção entre Física Clássica e Física Moderna é absoluta e intransponível, não havendo sobreposição de conceitos em grandes obras.' Com base na aula, essa afirmação é:",
+      "alternativas": [
+        "Verdadeira, pois o método científico impede a mistura de ramos diferentes da ciência",
+        "Verdadeira, pois a Física Moderna invalidou completamente toda a mecânica clássica de Newton",
+        "Falsa, pois a Física Clássica foi totalmente substituída pelo eletromagnetismo quântico",
+        "Verdadeira, pois pontes e edifícios utilizam exclusivamente física quântica",
+        "Falsa, pois a engenharia utiliza predominantemente a base da Física Clássica (como Mecânica e Termodinâmica), mas recorre cada vez mais à Física Moderna (como sensores a laser e novos materiais)"
+      ],
+      "correta": "E",
+      "explicacao": "A afirmação é falsa porque os ramos se complementam: a base clássica sustenta as estruturas macroscópicas, enquanto a Física Moderna fornece ferramentas avançadas de precisão e materiais.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "modelos físicos",
+      "enunciado": "Um projetista precisa analisar a estabilidade de um talude de terra em uma encosta. Ele decide modelar a terra como um meio contínuo homogêneo, ignorando as variações microscópicas de cada grão de areia. Essa simplificação conceitual caracteriza a construção de um:",
+      "alternativas": [
+        "Teorema absoluto da física moderna",
+        "Modelo físico que abstrai detalhes atômicos/microscópicos para focar nas forças macroscópicas predominantes",
+        "Erro grosseiro que invalida qualquer cálculo de engenharia geotécnica",
+        "Experimento puramente quântico de laboratório",
+        "Processo de conversão de matéria em energia pura"
+      ],
+      "correta": "B",
+      "explicacao": "Tratar meios granulares como contínuos homogêneos é um modelo físico clássico na geotecnia, essencial para viabilizar os cálculos de estabilidade sem perder o rigor macroscópico.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "método científico",
+      "enunciado": "Imagine que um grupo de engenheiros formule um modelo físico para prever o comportamento de uma barragem. Durante a fase de monitoramento com sensores reais, os dados coletados divergem sistematicamente das previsões do modelo. De acordo com o rigor do método científico, qual deve ser a postura da equipe?",
+      "alternativas": [
+        "Descartar imediatamente os dados dos sensores, pois o modelo matemático nunca erra",
+        "Interromper a aplicação da Física na engenharia e basear a obra na intuição pura",
+        "Revisar as hipóteses e as simplificações do modelo físico, ajustando-o para refletir fielmente a realidade observada nos testes",
+        "Transformar o modelo em uma lei absoluta intocável",
+        "Considerar que a matéria e a energia deixaram de obedecer às leis naturais"
+      ],
+      "correta": "C",
+      "explicacao": "Se os testes divergem do modelo, o método científico impõe a revisão e o ajuste do modelo físico para que ele represente corretamente a realidade observada.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "conceito de física",
+      "enunciado": "A respeito do escopo da Física e sua relação com a Engenharia Civil, assinale a alternativa que expressa corretamente a filosofia apresentada no início da sua jornada acadêmica:",
+      "alternativas": [
+        "A Física é a ciência fundamental que investiga as regras da natureza, fornecendo a base indispensável para que o engenheiro projete estruturas seguras através de modelos e do método científico",
+        "Os modelos físicos são cópias perfeitas da realidade que eliminam qualquer margem de aproximação",
+        "O método científico aplica-se apenas à biologia, sendo a física puramente teórica e sem testes",
+        "A engenharia civil utiliza apenas conceitos abstratos de espaço e tempo, ignorando a matéria e a energia",
+        "A Física resume-se a um receituário de fórmulas decoradas que dispensam raciocínio crítico"
+      ],
+      "correta": "A",
+      "explicacao": "Esta alternativa sintetiza perfeitamente a aula: a Física estuda as regras da natureza e dá a base para a engenharia projetar com segurança usando o método científico e modelos adequados.",
+      "fonte": "gemini"
+    }
+  ]
+}

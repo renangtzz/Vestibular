@@ -1,0 +1,148 @@
+export const meta = {
+  objetivos: [
+    "Identificar os algarismos significativos em uma medida experimental",
+    "Diferenciar os algarismos exatos do algarismo duvidoso em uma leitura",
+    "Aplicar as regras de arredondamento e operações matemáticas mantendo a precisão correta",
+    "Compreender a importância da precisão das medidas em projetos de engenharia",
+  ],
+  duracaoMin: 30,
+  assuntos: [
+    "algarismos significativos",
+    "algarismo duvidoso",
+    "precisao de medidas",
+    "arredondamento",
+  ],
+  preRequisitos: ["fisica-m01-a02"],
+};
+
+## Para que serve
+
+Na Engenharia Civil, Renan, a precisão é uma questão de segurança e economia. Imagine que você está calculando a quantidade de concreto para uma laje. Se você medir o comprimento com uma trena de laser milimétrica, mas medir a largura "a olho", o seu resultado final será tão pouco confiável quanto a sua pior medida.
+
+Os algarismos significativos servem para sermos honestos sobre o quão precisa é uma medição. Eles indicam quais números realmente vieram de uma leitura real e qual é a margem de erro aceitável.
+
+<Destaque tipo="engenharia">
+Ao projetar estruturas metálicas, as folgas são calculadas em milímetros. Se um engenheiro ignora os algarismos significativos e arredonda os valores de forma errada, as peças podem não se encaixar no canteiro de obras, gerando prejuízos enormes e atrasos.
+</Destaque>
+
+## A Incerteza da Medida
+
+Nenhuma medida na Física é absolutamente exata. Sempre que usamos um instrumento (uma régua, uma balança ou um cronômetro), existe uma limitação física.
+
+Imagine que você está usando uma régua comum, cuja menor divisão é o milímetro ($1\text{ mm}$). Ao medir um parafuso, você percebe que ele passa do traço de $2{,}4\text{ cm}$, mas não chega ao traço de $2{,}5\text{ cm}$.
+
+Você tem certeza dos números $2$ e $4$. O próximo número, você terá que "estimar". Você pode dizer que é $2{,}43\text{ cm}$ ou $2{,}44\text{ cm}$. Esse último algarismo, que foi estimado, é o que chamamos de **algarismo duvidoso**.
+
+Os algarismos significativos de uma medida são todos os algarismos que temos certeza, mais o primeiro algarismo duvidoso.
+
+<MiniQuiz
+  pergunta="Se uma balança digital mostra o peso de um saco de cimento como 50,2 kg, qual é o algarismo duvidoso?"
+  alternativas={["O 5", "O 0", "O 2", "Não existe algarismo duvidoso em balanças digitais"]}
+  correta={2}
+  explicacao="Em qualquer medida física, o último algarismo à direita é sempre o duvidoso, pois representa a menor precisão do sensor ou da escala."
+/>
+
+## Como contar os algarismos significativos
+
+Para identificar quantos algarismos significativos existem em um número já escrito, seguimos algumas regras práticas. O maior vilão aqui costuma ser o zero.
+
+1.  **Algarismos diferentes de zero:** Todos são sempre significativos. Exemplo: $456{,}8$ tem 4 significativos.
+2.  **Zeros entre números:** São sempre significativos. Exemplo: $2005$ tem 4 significativos.
+3.  **Zeros à esquerda:** Nunca são significativos. Eles servem apenas para posicionar a vírgula. Exemplo: $0{,}005$ tem apenas 1 significativo (o 5).
+4.  **Zeros à direita:** São significativos se houver uma vírgula decimal. Eles indicam a precisão da medida. Exemplo: $2{,}50$ tem 3 significativos. Se o zero não fosse importante, escreveríamos apenas $2{,}5$.
+
+Veja no gráfico abaixo como a precisão (o número de "casas" que enxergamos) muda a nossa percepção da medida.
+
+<Grafico
+  titulo="Visualizando a Precisão"
+  funcoes={[
+    { expr: "0", rotulo: "Régua" }
+  ]}
+  pontos={[
+    { x: "valor", y: 0, rotulo: "Medida" }
+  ]}
+  parametros={[
+    { nome: "valor", rotulo: "Posição do Objeto", min: 5, max: 6, passo: 0.01, valor: 5.43 }
+  ]}
+  x={[4.5, 6.5]}
+  y={[-1, 1]}
+  rotuloX="cm"
+  rotuloY=""
+/>
+
+No gráfico acima, se a régua só tivesse marcas de $1$ em $1\text{ cm}$, você diria que o valor é aproximadamente $5{,}4$. Se ela tivesse marcas a cada $0{,}1\text{ cm}$, você diria $5{,}43$. Note que o número de algarismos aumenta conforme o instrumento melhora.
+
+## Operações: Soma e Subtração
+
+Quando somamos ou subtraímos medidas, o resultado final não pode ter mais casas decimais do que a medida mais "pobre" (com menos casas decimais).
+
+<Exemplo titulo="Exemplo de Soma na Obra">
+Você precisa calcular a altura total de uma coluna composta por uma base de concreto de $0{,}52\text{ m}$ e uma viga de aço de $3{,}1\text{ m}$.
+
+$$0{,}52 + 3{,}1 = 3{,}62$$
+
+No entanto, a medida $3{,}1$ só tem uma casa decimal. Portanto, o resultado deve ser arredondado para uma casa decimal também: **$3{,}6\text{ m}$**.
+</Exemplo>
+
+Isso acontece porque não sabemos o que vem depois do $1$ no número $3{,}1$. Poderia ser $3{,}11$ ou $3{,}19$. Como não sabemos, não podemos afirmar que o resultado termina em $2$.
+
+## Operações: Multiplicação e Divisão
+
+Aqui a regra muda um pouco. O resultado final deve ter o mesmo número de **algarismos significativos** (e não casas decimais) da medida que tiver a menor quantidade deles.
+
+<Exemplo titulo="Cálculo de Área de uma Sala">
+Uma sala retangular mede $4{,}52\text{ m}$ de comprimento (3 significativos) e $2{,}1\text{ m}$ de largura (2 significativos). Qual a área?
+
+$$4{,}52 \times 2{,}1 = 9{,}492$$
+
+Como a largura ($2{,}1$) tem apenas 2 significativos, o resultado deve ser limitado a 2 significativos.
+Arredondando $9{,}492$ para dois algarismos, temos: **$9{,}5\text{ m}²$**.
+</Exemplo>
+
+<MiniQuiz
+  pergunta="Ao multiplicar 10,0 (3 significativos) por 2,0 (2 significativos), qual deve ser o resultado correto?"
+  alternativas={["20", "20,0", "20,00", "2,0"]}
+  correta={0}
+  explicacao="O resultado matemático é 20. Como a medida com menos significativos tem 2 (o 2,0), o resultado deve ter 2 significativos. O número 20 tem dois significativos (o 2 e o 0, já que o zero à direita em números inteiros sem vírgula pode ser ambíguo, mas na física tratamos como significativos se vierem de uma medida)."
+/>
+
+## Regras de Arredondamento
+
+Para deixar o número com a quantidade correta de significativos, muitas vezes precisamos arredondar. Seguimos estas regras básicas:
+
+1.  Se o algarismo a ser eliminado for **menor que 5**, apenas o eliminamos e mantemos o anterior.
+    *   Exemplo: $7{,}34$ para um decimal vira $7{,}3$.
+2.  Se o algarismo a ser eliminado for **maior ou igual a 5**, aumentamos em uma unidade o algarismo anterior.
+    *   Exemplo: $7{,}36$ para um decimal vira $7{,}4$.
+    *   Exemplo: $7{,}35$ para um decimal vira $7{,}4$.
+
+<Destaque tipo="atencao">
+Cuidado ao arredondar em várias etapas! O ideal é fazer toda a conta na calculadora com todos os dígitos e arredondar apenas o **resultado final**. Arredondar no meio do caminho acumula erros.
+</Destaque>
+
+## Notação Científica e Significativos
+
+A notação científica (que você verá na aula anterior ou posterior) é a melhor forma de evitar confusões com o número de significativos.
+
+No número $3000$, não sabemos se os zeros são significativos (medidos) ou se são apenas para dar a ordem de grandeza.
+*   Se escrevermos $3 \times 10^3$, temos 1 significativo.
+*   Se escrevermos $3{,}00 \times 10^3$, temos 3 significativos.
+
+Isso deixa claro para qualquer outro engenheiro qual foi a precisão do seu instrumento.
+
+<Resumo>
+- **Algarismos Significativos** são os algarismos exatos mais o primeiro duvidoso.
+- **Zeros à esquerda** nunca contam; **zeros à direita** contam se houver vírgula decimal.
+- Na **soma/subtração**, o resultado segue o menor número de casas decimais.
+- Na **multiplicação/divisão**, o resultado segue o menor número de algarismos significativos.
+- O arredondamento deve ser feito apenas no valor final para evitar erros acumulados.
+</Resumo>
+
+<Cartoes itens={[
+  { frente: "O que é o algarismo duvidoso?", verso: "É o último algarismo de uma medida, aquele que foi estimado pelo observador." },
+  { frente: "Quantos significativos tem 0,0045?", verso: "Dois (o 4 e o 5). Zeros à esquerda não contam." },
+  { frente: "Quantos significativos tem 120,0?", verso: "Quatro. Zeros à direita após a vírgula são significativos." },
+  { frente: "Qual a regra da soma para significativos?", verso: "O resultado deve ter o mesmo número de casas decimais da medida com menos casas." },
+  { frente: "Qual a regra da multiplicação?", verso: "O resultado deve ter o mesmo número de algarismos significativos da medida com menos significativos." },
+  { frente: "Como arredondar 4,567 para dois decimais?", verso: "4,57 (pois o próximo dígito, 7, é maior que 5)." }
+]} />

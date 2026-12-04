@@ -1,0 +1,146 @@
+export const meta = {
+  objetivos: [
+    "Diferenciar os estados sólido, líquido e gasoso com base na organização das partículas",
+    "Identificar e nomear corretamente todas as mudanças de estado físico",
+    "Interpretar gráficos de aquecimento para distinguir substâncias puras de misturas",
+    "Compreender como a pressão externa influencia os pontos de fusão e ebulição",
+  ],
+  duracaoMin: 35,
+  assuntos: [
+    "mudanças de estado",
+    "pontos de fusão e ebulição",
+    "substâncias puras e misturas no aquecimento",
+  ],
+  preRequisitos: ["quimica-m01-a02"],
+};
+
+## Para que serve
+
+Na Engenharia Civil, o conhecimento dos estados físicos é aplicado diariamente na especificação de materiais. O asfalto (betume), por exemplo, é um material que precisa ser aquecido até o estado líquido para ser aplicado nas vias. Ao esfriar, ele retorna ao estado sólido, adquirindo a rigidez necessária para suportar o tráfego.
+
+<Destaque tipo="engenharia">
+O controle da evaporação da água durante a cura do concreto é crítico: se a água mudar para o estado gasoso rápido demais, o concreto pode fissurar e perder resistência estrutural.
+</Destaque>
+
+## Os três estados clássicos
+
+A matéria pode se apresentar em diferentes estados físicos (ou fases) sem que sua composição química mude. Uma molécula de água é sempre $H_2O$, esteja ela no gelo ou no vapor. O que define o estado é o balanço entre a **energia cinética** (movimento) das partículas e as **forças de atração** entre elas.
+
+### 1. Estado Sólido
+As partículas estão muito próximas e organizadas em posições fixas. Elas apenas vibram, sem se deslocar.
+- **Forma:** Fixa.
+- **Volume:** Fixo.
+- **Atração:** Muito forte.
+
+### 2. Estado Líquido
+As partículas têm mais energia e conseguem deslizar umas sobre as outras, mas ainda permanecem próximas.
+- **Forma:** Variável (moldada pelo recipiente).
+- **Volume:** Fixo.
+- **Atração:** Intermediária.
+
+### 3. Estado Gasoso
+As partículas possuem alta energia e se movem de forma caótica e independente, ocupando todo o espaço disponível.
+- **Forma:** Variável.
+- **Volume:** Variável (pode ser comprimido).
+- **Atração:** Praticamente nula.
+
+Abaixo, você pode ver a estrutura de uma molécula de água. No estado sólido (gelo), essas moléculas formam uma rede rígida; no líquido, elas "rolam" umas sobre as outras; no gasoso, elas voam sozinhas em alta velocidade.
+
+<Molecula3D nome="agua" />
+
+## Mudanças de estado físico
+
+Quando fornecemos ou retiramos calor de um sistema, podemos provocar uma mudança de fase. Cada transição recebe um nome técnico:
+
+| De / Para | Sólido | Líquido | Gasoso |
+| :--- | :--- | :--- | :--- |
+| **Sólido** | - | Fusão | Sublimação |
+| **Líquido** | Solidificação | - | Vaporização |
+| **Gasoso** | Ressublimação | Condensação | - |
+
+### Detalhes importantes:
+- **Vaporização:** Pode ser lenta (evaporação, como a roupa no varal), rápida (ebulição, como a água fervendo) ou instantânea (calefação, como uma gota d'água em uma chapa quente).
+- **Condensação:** Também chamada de liquefação, é o que forma as nuvens ou as gotículas na parte externa de um copo gelado.
+- **Sublimação:** Ocorre em substâncias como o gelo seco ($CO_2$ sólido) e a naftalina, que passam direto para o estado de gás.
+
+<MiniQuiz
+  pergunta="Qual é o nome do processo em que o vapor de água se transforma em água líquida ao tocar uma superfície fria?"
+  alternativas={["Fusão", "Vaporização", "Condensação", "Solidificação"]}
+  correta={2}
+  explicacao="A condensação (ou liquefação) é a passagem do estado gasoso para o líquido."
+/>
+
+## Pontos de Fusão e Ebulição
+
+Para cada substância pura, sob uma pressão constante, existem temperaturas exatas em que as mudanças de estado ocorrem.
+
+- **Ponto de Fusão ($P_f$):** Temperatura em que a substância passa de sólido para líquido. Para a água pura ao nível do mar, é $0$ °C.
+- **Ponto de Ebulição ($P_e$):** Temperatura em que a substância passa de líquido para gasoso. Para a água pura ao nível do mar, é $100$ °C.
+
+<Destaque tipo="atencao">
+Durante a mudança de estado de uma substância pura, a temperatura permanece constante, mesmo que você continue fornecendo calor. Esse calor é chamado de **calor latente** e serve apenas para reorganizar as partículas.
+</Destaque>
+
+## Curvas de aquecimento
+
+O comportamento da temperatura durante o aquecimento nos permite diferenciar substâncias puras de misturas.
+
+### Substância Pura
+O gráfico apresenta **patamares** (linhas horizontais). Isso significa que a temperatura "estaciona" durante a fusão e durante a ebulição até que toda a matéria tenha mudado de estado.
+
+### Misturas
+Nas misturas comuns, a temperatura varia durante as mudanças de estado (não há patamares horizontais perfeitos). Existem, porém, dois casos especiais:
+1. **Mistura Eutética:** Possui ponto de fusão constante, mas ebulição variável (ex.: solda de estanho e chumbo).
+2. **Mistura Azeotrópica:** Possui ponto de ebulição constante, mas fusão variável (ex.: álcool $96\%$).
+
+<Exemplo titulo="Interpretando dados de laboratório">
+Um técnico aquece um sólido desconhecido. Ele observa que o sólido começa a derreter a $80$ °C e a temperatura permanece em $80$ °C até que todo o sólido vire líquido. Depois, o líquido ferve a uma temperatura constante de $218$ °C. O material é uma substância pura ou mistura?
+
+**Resposta:** É uma **substância pura**. A presença de dois patamares de temperatura constante (um na fusão e outro na ebulição) é a "assinatura" de uma substância pura. No caso, esses valores pertencem à naftalina.
+</Exemplo>
+
+## A influência da pressão
+
+A temperatura de ebulição não é fixa para sempre; ela depende da pressão exercida sobre o líquido.
+
+- **Menor pressão:** No topo do Monte Everest, a pressão atmosférica é baixa. Lá, a água ferve a cerca de $71$ °C. É mais fácil para as moléculas "escaparem" para o ar.
+- **Maior pressão:** Dentro de uma panela de pressão, a pressão interna é muito maior que a atmosférica. Isso faz com que a água só ferva por volta de $120$ °C. Como a água líquida fica mais quente, o alimento cozinha muito mais rápido.
+
+<Exemplo titulo="O estado físico do ferro">
+O ferro tem ponto de fusão de $1538$ °C e ponto de ebulição de $2862$ °C. Se uma amostra de ferro está a $2000$ °C, em qual estado ela se encontra?
+
+**Passo a passo:**
+1. Verifique se a temperatura atual é menor que o ponto de fusão. ($2000$ não é menor que $1538$).
+2. Verifique se a temperatura está entre o ponto de fusão e o de ebulição. ($1538 < 2000 < 2862$).
+3. Como a temperatura está acima da fusão e abaixo da ebulição, o ferro está no estado **líquido**.
+</Exemplo>
+
+<MiniQuiz
+  pergunta="Por que a água ferve mais rápido (em temperatura menor) no topo de uma montanha alta?"
+  alternativas={[
+    "Porque lá é mais frio",
+    "Porque a pressão atmosférica é menor",
+    "Porque o ar é mais rarefeito e tem menos oxigênio",
+    "Porque a gravidade é menor",
+  ]}
+  correta={1}
+  explicacao="Com menos pressão empurrando o líquido para baixo, as moléculas precisam de menos energia (menor temperatura) para vencer a barreira e passar para o estado gasoso."
+/>
+
+<Resumo>
+- **Sólido:** Forma e volume fixos; partículas apenas vibram.
+- **Líquido:** Forma variável e volume fixo; partículas deslizam.
+- **Gasoso:** Forma e volume variáveis; partículas com alta liberdade.
+- **Mudanças:** Fusão ($S \to L$), Vaporização ($L \to G$), Solidificação ($L \to S$), Condensação ($G \to L$) e Sublimação ($S \leftrightarrow G$).
+- **Substância Pura:** Possui patamares de temperatura constante durante as mudanças de fase.
+- **Pressão:** O aumento da pressão geralmente aumenta o ponto de ebulição (ex.: panela de pressão).
+</Resumo>
+
+<Cartoes itens={[
+  { frente: "O que é fusão?", verso: "Passagem do estado sólido para o líquido." },
+  { frente: "Qual a diferença entre evaporação e ebulição?", verso: "Evaporação é lenta e na superfície; ebulição é rápida e ocorre em todo o líquido." },
+  { frente: "O que caracteriza uma mistura azeotrópica?", verso: "Uma mistura que possui ponto de ebulição constante, mas ponto de fusão variável." },
+  { frente: "Como se chama a passagem direta do sólido para o gasoso?", verso: "Sublimação." },
+  { frente: "O que acontece com a temperatura de uma substância pura durante a ebulição?", verso: "Ela permanece constante até que toda a substância mude de fase." },
+  { frente: "Por que o asfalto é aquecido na obra?", verso: "Para passar do sólido ao líquido, permitindo sua aplicação e moldagem no solo." }
+]} />

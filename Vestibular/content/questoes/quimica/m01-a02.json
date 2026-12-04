@@ -1,8 +1,452 @@
 {
   "aula": "quimica-m01-a02",
   "questoes": [
-    { "dificuldade": "facil", "assunto": "propriedades gerais", "enunciado": "Qual das propriedades abaixo é uma propriedade **geral** da matéria, isto é, vale para qualquer material?", "alternativas": ["Cor", "Massa", "Ponto de fusão", "Densidade", "Sabor"], "correta": "B", "explicacao": "Massa, volume, inércia e impenetrabilidade valem para toda matéria. Cor, ponto de fusão e densidade são **específicas**: ajudam a identificar cada material." },
-    { "dificuldade": "medio", "assunto": "densidade", "enunciado": "Um bloco de 540 g ocupa 200 cm³. Qual é a sua densidade?", "alternativas": ["0,37 g/cm³", "2,7 g/cm³", "27 g/cm³", "1,08 g/cm³", "5,4 g/cm³"], "correta": "B", "explicacao": "$d = \\dfrac{m}{V} = \\dfrac{540\\ \\text{g}}{200\\ \\text{cm}^3} = 2{,}7\\ \\text{g/cm}^3$, a densidade do alumínio." },
-    { "dificuldade": "dificil", "assunto": "densidade", "enunciado": "Um cubo de concreto tem aresta de 0,5 m e densidade de 2.400 kg/m³. Qual é a sua massa?", "alternativas": ["1.200 kg", "600 kg", "300 kg", "4.800 kg", "150 kg"], "correta": "C", "explicacao": "Volume: $V = 0{,}5^3 = 0{,}125\\ \\text{m}^3$. Massa: $m = d \\cdot V = 2.400 \\cdot 0{,}125 = 300\\ \\text{kg}$. A resposta 1.200 kg aparece quem usa $0{,}5$ em vez de $0{,}5^3$." }
+    {
+      "dificuldade": "facil",
+      "assunto": "propriedades gerais",
+      "enunciado": "Qual das propriedades abaixo é uma propriedade **geral** da matéria, isto é, vale para qualquer material?",
+      "alternativas": [
+        "Cor",
+        "Massa",
+        "Ponto de fusão",
+        "Densidade",
+        "Sabor"
+      ],
+      "correta": "B",
+      "explicacao": "Massa, volume, inércia e impenetrabilidade valem para toda matéria. Cor, ponto de fusão e densidade são **específicas**: ajudam a identificar cada material."
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "densidade",
+      "enunciado": "Um bloco de 540 g ocupa 200 cm³. Qual é a sua densidade?",
+      "alternativas": [
+        "0,37 g/cm³",
+        "2,7 g/cm³",
+        "27 g/cm³",
+        "1,08 g/cm³",
+        "5,4 g/cm³"
+      ],
+      "correta": "B",
+      "explicacao": "$d = \\dfrac{m}{V} = \\dfrac{540\\ \\text{g}}{200\\ \\text{cm}^3} = 2{,}7\\ \\text{g/cm}^3$, a densidade do alumínio."
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "densidade",
+      "enunciado": "Um cubo de concreto tem aresta de 0,5 m e densidade de 2.400 kg/m³. Qual é a sua massa?",
+      "alternativas": [
+        "1.200 kg",
+        "600 kg",
+        "300 kg",
+        "4.800 kg",
+        "150 kg"
+      ],
+      "correta": "C",
+      "explicacao": "Volume: $V = 0{,}5^3 = 0{,}125\\ \\text{m}^3$. Massa: $m = d \\cdot V = 2.400 \\cdot 0{,}125 = 300\\ \\text{kg}$. A resposta 1.200 kg aparece quem usa $0{,}5$ em vez de $0{,}5^3$."
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "propriedades gerais",
+      "enunciado": "Qual das opções abaixo apresenta exclusivamente propriedades gerais da matéria?",
+      "alternativas": [
+        "Oxidação, maleabilidade e dutilidade",
+        "Dureza, tenacidade e ponto de ebulição",
+        "Cor, odor e sabor",
+        "Massa, volume e impenetrabilidade",
+        "Ponto de fusão, densidade e cor"
+      ],
+      "correta": "D",
+      "explicacao": "As propriedades gerais são aquelas que toda matéria possui, como massa, volume e impenetrabilidade. Ponto de fusão, densidade, cor e dureza são propriedades específicas.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "densidade",
+      "enunciado": "Um bloco de concreto possui massa de 2.400 kg e ocupa um volume de 1 m³. Qual é a sua densidade?",
+      "alternativas": [
+        "1.200 kg/m³",
+        "4.800 kg/m³",
+        "240 kg/m³",
+        "1,0 kg/m³",
+        "2.400 kg/m³"
+      ],
+      "correta": "E",
+      "explicacao": "A densidade é calculada dividindo a massa pelo volume. Logo, 2.400 kg divididos por 1 m³ resultam em 2.400 kg/m³.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "propriedades específicas",
+      "enunciado": "Ao analisar um material em um laboratório, o estudante verifica a temperatura exata em que ele passa do estado sólido para o líquido. Essa propriedade específica é chamada de:",
+      "alternativas": [
+        "Ponto de fusão",
+        "Ponto de ebulição",
+        "Densidade",
+        "Inércia",
+        "Impenetrabilidade"
+      ],
+      "correta": "A",
+      "explicacao": "O ponto de fusão é a temperatura em que a matéria realiza a mudança do estado sólido para o líquido. O ponto de ebulição refere-se à passagem do líquido para o gasoso.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "propriedades gerais",
+      "enunciado": "A tendência que a matéria tem de manter o seu estado de repouso ou de movimento, exigindo a aplicação de uma força para alterá-lo, define a propriedade geral denominada:",
+      "alternativas": [
+        "Extensão",
+        "Compressibilidade",
+        "Elasticidade",
+        "Divisibilidade",
+        "Inércia"
+      ],
+      "correta": "E",
+      "explicacao": "A inércia é a propriedade geral pela qual a matéria resiste a mudanças em seu estado de movimento ou repouso.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "propriedades específicas",
+      "enunciado": "As propriedades que são percebidas diretamente pelos nossos sentidos, como a cor e o brilho de um metal, são classificadas como:",
+      "alternativas": [
+        "Propriedades químicas",
+        "Propriedades gerais",
+        "Estados físicos",
+        "Propriedades organolépticas",
+        "Unidades de medida"
+      ],
+      "correta": "D",
+      "explicacao": "Propriedades organolépticas são aquelas captadas pelos sentidos humanos, a exemplo da cor, do brilho, do odor e do sabor.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "matéria e corpo",
+      "enunciado": "Em termos científicos, para que algo seja considerado matéria, é necessário obrigatoriamente que possua:",
+      "alternativas": [
+        "Massa e volume",
+        "Cor e brilho metálico",
+        "Apenas volume",
+        "Temperatura de fusão constante",
+        "Apenas massa"
+      ],
+      "correta": "A",
+      "explicacao": "A definição fundamental de matéria na química estabelece que ela deve possuir massa e ocupar lugar no espaço, ou seja, ter volume.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "propriedades específicas",
+      "enunciado": "A capacidade de um material ser transformado em lâminas finas, muito comum no uso do alumínio na construção, chama-se:",
+      "alternativas": [
+        "Tenacidade",
+        "Inércia",
+        "Maleabilidade",
+        "Dutilidade",
+        "Dureza"
+      ],
+      "correta": "C",
+      "explicacao": "A maleabilidade é a propriedade mecânica que permite transformar o material em lâminas. A dutilidade refere-se à formação de fios.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "propriedades gerais",
+      "enunciado": "A propriedade geral que garante que dois corpos não podem ocupar o mesmo lugar no espaço ao mesmo tempo é chamada de:",
+      "alternativas": [
+        "Compressibilidade",
+        "Massa",
+        "Impenetrabilidade",
+        "Divisibilidade",
+        "Extensão"
+      ],
+      "correta": "C",
+      "explicacao": "A impenetrabilidade é o princípio físico que impede que dois corpos distintos ocupem o mesmo espaço simultaneamente.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "propriedades específicas",
+      "enunciado": "A capacidade que o ferro possui de sofrer oxidação (enferrujar) na presença de oxigênio e umidade é classificada como uma propriedade:",
+      "alternativas": [
+        "Química",
+        "Física",
+        "Mecânica",
+        "Geral",
+        "Organoléptica"
+      ],
+      "correta": "A",
+      "explicacao": "Propriedades químicas envolvem a capacidade da substância de reagir e se transformar em outra, como ocorre no processo de oxidação.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "propriedades específicas",
+      "enunciado": "Um estudante recebeu três amostras sólidas desconhecidas e mediu suas propriedades. Constatou que as três amostras possuem massas diferentes e volumes diferentes, mas apresentam o mesmo ponto de fusão e a mesma densidade. É correto afirmar que:",
+      "alternativas": [
+        "As amostras possuem a mesma massa e volume, contrariando o enunciado",
+        "As amostras são da mesma substância, pois propriedades específicas não dependem do tamanho da amostra",
+        "Tratam-se de substâncias totalmente diferentes, pois massa e volume são diferentes",
+        "As propriedades gerais mudaram, logo a substância mudou",
+        "Não é possível determinar nada, pois faltou medir a inércia das amostras"
+      ],
+      "correta": "B",
+      "explicacao": "Propriedades específicas como ponto de fusão e densidade são constantes para uma mesma substância, independentemente do tamanho ou da quantidade de matéria analisada.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "densidade",
+      "enunciado": "Um recipiente vazio pesa 150 g. Ao ser preenchido totalmente com 200 cm³ de um óleo lubrificante, o conjunto passa a pesar 310 g. Qual é a densidade desse óleo?",
+      "alternativas": [
+        "1,55 g/cm³",
+        "0,75 g/cm³",
+        "1,60 g/cm³",
+        "0,80 g/cm³",
+        "1,00 g/cm³"
+      ],
+      "correta": "D",
+      "explicacao": "Primeiro calculamos a massa do óleo subtraindo o peso do recipiente: $310 - 150 = 160$ g. Depois, dividimos pelo volume: $160 / 200 = 0{,}80$ g/cm³.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "matéria e corpo",
+      "enunciado": "Considere a sequência: barra de ferro bruta, ferro, prego de 2 polegadas. Assinale a alternativa que relaciona corretamente esses itens aos conceitos de matéria, corpo e objeto, respectivamente.",
+      "alternativas": [
+        "Objeto, corpo, matéria",
+        "Matéria, corpo, objeto",
+        "Objeto, matéria, corpo",
+        "Corpo, objeto, matéria",
+        "Corpo, matéria, objeto"
+      ],
+      "correta": "E",
+      "explicacao": "O ferro é a matéria (conceito geral). A barra de ferro bruta é uma porção limitada, logo é um corpo. O prego é um corpo moldado para uma utilidade, sendo um objeto.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "propriedades específicas",
+      "enunciado": "Um engenheiro civil precisa escolher um material para cabos de sustentação que suporte alta tração e possa ser esticado em fios compridos sem romper. Ele deve buscar materiais que apresentem alta:",
+      "alternativas": [
+        "Dureza e maleabilidade",
+        "Densidade e ponto de fusão",
+        "Dutilidade e tenacidade",
+        "Compressibilidade e inércia",
+        "Impenetrabilidade e volume"
+      ],
+      "correta": "C",
+      "explicacao": "A dutilidade permite que o material seja transformado em fios e a tenacidade garante a resistência a impactos e absorção de energia sem romper.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "propriedades gerais",
+      "enunciado": "Quando empurramos um carrinho de mão cheio de areia, sentimos dificuldade inicial para movê-lo devido à sua massa. Essa resistência natural que a matéria oferece à alteração de seu estado de movimento chama-se:",
+      "alternativas": [
+        "Maleabilidade",
+        "Densidade",
+        "Ponto de fusão",
+        "Inércia",
+        "Tenacidade"
+      ],
+      "correta": "D",
+      "explicacao": "A inércia é a propriedade geral que descreve a tendência da matéria de manter seu estado atual, seja de repouso ou de movimento.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "densidade",
+      "enunciado": "Um bloco maciço de um metal desconhecido tem formato cúbico, com aresta de 2 cm. Sua massa medida em laboratório é de 21,6 g. Qual é a densidade desse cubo?",
+      "alternativas": [
+        "10,8 g/cm³",
+        "43,2 g/cm³",
+        "5,4 g/cm³",
+        "1,35 g/cm³",
+        "2,7 g/cm³"
+      ],
+      "correta": "E",
+      "explicacao": "O volume do cubo é calculado elevando a aresta ao cubo ($2 \\cdot 2 \\cdot 2 = 8$ cm³). Dividindo a massa pelo volume: $21{,}6 / 8 = 2{,}7$ g/cm³.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "propriedades específicas",
+      "enunciado": "Identifique a alternativa que contém apenas propriedades específicas da matéria:",
+      "alternativas": [
+        "Ponto de fusão, densidade e dureza",
+        "Massa, volume e inércia",
+        "Inércia, cor e densidade",
+        "Impenetrabilidade, extensão e divisibilidade",
+        "Volume, massa e ponto de ebulição"
+      ],
+      "correta": "A",
+      "explicacao": "Ponto de fusão, densidade e dureza são propriedades específicas, usadas para identificar substâncias. As demais alternativas contêm propriedades gerais.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "densidade",
+      "enunciado": "Um engenheiro civil precisa determinar o volume interno de um tanque metálico vazio. Ele pesa o tanque seco e obtém 40 kg. Em seguida, enche o tanque completamente com água ($d = 1.000$ kg/m³) e o conjunto passa a pesar 290 kg. Qual é o volume interno do tanque?",
+      "alternativas": [
+        "0,33 m³",
+        "0,25 m³",
+        "0,40 m³",
+        "0,29 m³",
+        "0,20 m³"
+      ],
+      "correta": "B",
+      "explicacao": "A massa da água é a massa total menos a massa do tanque vazio: $290 - 40 = 250$ kg. Como a densidade da água é $1.000$ kg/m³, o volume é $m / d = 250 / 1.000 = 0{,}25$ m³.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "propriedades específicas",
+      "enunciado": "Três líquidos imiscíveis e de densidades diferentes são colocados em um proveta alta: Água ($1{,}0$ g/cm³), Mercúrio ($13{,}6$ g/cm³) e Óleo ($0{,}8$ g/cm³). Um bloco de alumínio com densidade de $2{,}7$ g/cm³ é solto na proveta. Em qual interface o bloco irá parar?",
+      "alternativas": [
+        "Dissolver-se-á completamente no óleo",
+        "No fundo do recipiente, abaixo do mercúrio",
+        "Entre a camada de água e a camada de mercúrio",
+        "Flutuando na superfície do óleo",
+        "Entre a camada de óleo e a camada de água"
+      ],
+      "correta": "C",
+      "explicacao": "Os líquidos organizam-se por densidade do mais denso para o menos denso no fundo: Mercúrio embaixo, Água no meio, Óleo em cima. O alumínio ($2{,}7$ g/cm³) afunda no óleo e na água, mas é menos denso que o mercúrio ($13{,}6$ g/cm³), logo para entre a água e o mercúrio.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "densidade",
+      "enunciado": "Um pilar de concreto armado tem volume de 2 m³. O projeto exige que a densidade média da estrutura seja de 2.400 kg/m³. Sabendo que a armadura de aço adiciona uma massa de 800 kg ao pilar, qual deve ser a densidade do concreto simples utilizado para preencher o restante do volume, desconsiderando variações?",
+      "alternativas": [
+        "3.000 kg/m³",
+        "2.800 kg/m³",
+        "2.400 kg/m³",
+        "2.200 kg/m³",
+        "2.000 kg/m³"
+      ],
+      "correta": "E",
+      "explicacao": "A massa total desejada do pilar é volume vezes densidade média: $2 \\cdot 2.400 = 4.800$ kg. Subtraindo a massa do aço, temos a massa do concreto: $4.800 - 800 = 4.000$ kg. Dividindo pelo volume do pilar ($2$ m³), encontramos a densidade do concreto: $4.000 / 2 = 2.000$ kg/m³.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "propriedades gerais",
+      "enunciado": "Um recipiente cilíndrico rígido e fechado possui volume fixo de 2 litros e contém ar atmosférico sob pressão normal. Ao comprimirmos o êmbolo interno sem deixar escapar gás, qual propriedade geral da matéria explica a redução temporária do volume e qual propriedade faz o gás retornar ao volume anterior se soltarmos o êmbolo?",
+      "alternativas": [
+        "Compressibilidade e elasticidade",
+        "Inércia e impenetrabilidade",
+        "Divisibilidade e extensão",
+        "Impenetrabilidade e massa",
+        "Elasticidade e compressibilidade"
+      ],
+      "correta": "A",
+      "explicacao": "A capacidade da matéria de diminuir de volume sob pressão é a compressibilidade. A capacidade de retornar ao volume original quando a pressão cessa é a elasticidade.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "densidade",
+      "enunciado": "Um bloco de rocha porosa tem massa de 400 g e volume aparente (incluindo os poros) de 250 cm³. Se os poros da rocha representam 20% do volume total e estão preenchidos por ar (cuja massa pode ser desprezada), qual é a densidade real do material sólido que compõe a rocha?",
+      "alternativas": [
+        "1,6 g/cm³",
+        "2,5 g/cm³",
+        "3,2 g/cm³",
+        "2,0 g/cm³",
+        "1,28 g/cm³"
+      ],
+      "correta": "D",
+      "explicacao": "O volume aparente é 250 cm³. Os poros ocupam 20%, logo o volume do sólido puro é 80% de 250 cm³, que resulta em 200 cm³. A densidade real é a massa dividida pelo volume do sólido puro: $400 / 200 = 2{,}0$ g/cm³.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "densidade",
+      "enunciado": "Duas esferas sólidas de materiais distintos, A e B, possuem massas iguais. A esfera A tem raio igual ao dobro do raio da esfera B. Sabendo que o volume de uma esfera é dado por $V = \\frac{4}{3}\\pi r^3$, qual é a relação entre as densidades das esferas ($d_A / d_B$)?",
+      "alternativas": [
+        "8,0",
+        "0,125",
+        "0,5",
+        "2,0",
+        "4,0"
+      ],
+      "correta": "B",
+      "explicacao": "Como o raio de A é o dobro de B ($r_A = 2r_B$), o volume de A é $2^3 = 8$ vezes o volume de B ($V_A = 8V_B$). Como as massas são iguais, a densidade é inversamente proporcional ao volume ($d = m/V$). Logo, $d_A / d_B = V_B / V_A = 1/8 = 0{,}125$.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "propriedades específicas",
+      "enunciado": "Um analista de materiais precisa identificar se uma barra metálica recebida na obra é de cobre puro. Ele mede a massa e o volume, calculando uma densidade de 8,7 g/cm³. Sabendo que a literatura técnica aponta a densidade do cobre puro como 8,9 g/cm³ a 20°C, o analista conclui corretamente que:",
+      "alternativas": [
+        "A barra é de ouro, pois a densidade está próxima",
+        "A barra é obrigatoriamente de cobre puro, pois pequenas variações são irrelevantes",
+        "A densidade não serve para verificar pureza de metais na engenharia",
+        "A barra pode conter impurezas ou ligas metálicas, pois a densidade é uma propriedade específica que serve para identificar desvios na composição",
+        "A massa foi medida incorretamente para cima"
+      ],
+      "correta": "D",
+      "explicacao": "Como a densidade é uma propriedade específica e constante para uma substância pura, qualquer divergência em relação ao valor tabelado indica a presença de impurezas ou que se trata de uma liga metálica diferente.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "propriedades específicas",
+      "enunciado": "Na construção civil, a escolha entre brita de gnaisse e brita de arenito para lastro ferroviário ou fundações depende, entre outros fatores, da dureza e da tenacidade. Sobre essas propriedades específicas, assinale a afirmativa correta:",
+      "alternativas": [
+        "Tenacidade e dureza medem exatamente a mesma grandeza física relacionada ao peso",
+        "A dureza mede a resistência ao risco superficial, enquanto a tenacidade avalia a capacidade de absorver impacto sem romper",
+        "A tenacidade é uma propriedade geral que vale para qualquer corpo sólido",
+        "A dureza de um mineral depende diretamente de sua massa total e de seu volume",
+        "Materiais com alta tenacidade possuem sempre baixa densidade"
+      ],
+      "correta": "B",
+      "explicacao": "Dureza refere-se especificamente à resistência ao risco superficial (escala de Mohs), enquanto tenacidade é a capacidade de absorver energia e resistir a impactos sem fraturar. Ambas são propriedades específicas/mecânicas.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "matéria e corpo",
+      "enunciado": "Durante uma aula prática de engenharia, um aluno analisou uma barra de ferro bruta e um prego fabricado a partir dessa mesma barra de ferro. Assinale a alternativa que classifica corretamente esses dois elementos segundo os conceitos da matéria.",
+      "alternativas": [
+        "A barra de ferro é um objeto e o prego é uma matéria pura.",
+        "Ambos são classificados apenas como matéria, sem distinção de forma.",
+        "Ambos são considerados objetos, pois possuem utilidade na construção.",
+        "O prego é uma matéria e a barra de ferro é um corpo moldado.",
+        "A barra de ferro é um corpo e o prego é um objeto."
+      ],
+      "correta": "E",
+      "explicacao": "A matéria é o conceito geral (o ferro). Uma porção limitada de matéria forma um corpo (a barra de ferro bruta). Quando esse corpo ganha uma forma voltada para uma utilidade específica, passa a ser chamado de objeto (o prego). O erro das outras alternativas está em inverter essas definições ou tratar a matéria sem os conceitos de limitação estrutural.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "propriedades gerais",
+      "enunciado": "Um operário tenta empurrar um tambor cheio de concreto que está completamente em repouso sobre o piso de uma obra e percebe uma grande resistência inicial para movê-lo. Qual propriedade geral da matéria explica diretamente essa resistência ao movimento?",
+      "alternativas": [
+        "A inércia, que é a tendência da matéria de manter o seu estado de repouso.",
+        "A divisibilidade, que permite separar o concreto em partes menores.",
+        "A compressibilidade, que reduz o volume do concreto sob forte pressão.",
+        "A densidade, que relaciona o peso do concreto com o volume do tambor.",
+        "A impenetrabilidade, que impede o tambor de ocupar o espaço do piso."
+      ],
+      "correta": "A",
+      "explicacao": "A inércia é a propriedade geral que define a tendência de um corpo em manter seu estado de repouso ou de movimento retilíneo uniforme, exigindo uma força externa para alterá-lo. Densidade é propriedade específica, e impenetrabilidade trata de dois corpos não ocuparem o mesmo espaço simultaneamente.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "densidade",
+      "enunciado": "Um reservatório metálico vazio tem massa de $40 \\text{ kg}$. Quando preenchido totalmente com $250 \\text{ litros}$ de um óleo combustível, a massa total do conjunto sobe para $240 \\text{ kg}$. Qual é a densidade desse óleo em $\\text{g/cm³}$?",
+      "alternativas": [
+        "1,20 g/cm³",
+        "1,00 g/cm³",
+        "0,80 g/cm³",
+        "0,64 g/cm³",
+        "0,96 g/cm³"
+      ],
+      "correta": "C",
+      "explicacao": "Primeiro calculamos a massa do óleo subtraindo a massa do reservatório vazio da massa total: $240 - 40 = 200 \\text{ kg}$. O volume é de $250 \\text{ litros}$, o que equivale a $250 \\text{ dm³}$ ou $250.000 \\text{ cm³}$. Convertendo a massa para gramas ($200 \\text{ kg} = 200.000 \\text{ g}$), temos $d = 200.000 / 250.000 = 0{,}80 \\text{ g/cm³}$ (ou dividindo $200 \\text{ kg}$ por $250 \\text{ litros}$, obtemos $0{,}80 \\text{ kg/L}$, que numericamente equivale a $0{,}80 \\text{ g/cm³}$). O erro comum é esquecer de descontar a tara do reservatório ou errar conversões de unidades.",
+      "fonte": "gemini"
+    }
   ]
 }

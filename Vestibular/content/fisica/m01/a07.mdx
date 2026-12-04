@@ -1,0 +1,169 @@
+export const meta = {
+  objetivos: [
+    "Diferenciar grandezas escalares de grandezas vetoriais com clareza",
+    "Identificar os três elementos fundamentais de um vetor: módulo, direção e sentido",
+    "Representar graficamente um vetor e utilizar a notação matemática correta",
+    "Compreender a importância da orientação espacial em problemas de Engenharia Civil",
+  ],
+  duracaoMin: 30,
+  assuntos: ["grandezas escalares", "grandezas vetoriais", "elementos de um vetor", "representação de vetores"],
+  preRequisitos: ["fisica-m01-a02"],
+};
+
+## Para que serve
+
+Imagine que você está no canteiro de obras de um prédio em Porto Alegre. Um guindaste precisa içar uma viga de aço. Se o operador disser apenas que vai aplicar uma força de 500 Newtons, a informação está incompleta. Para onde ele vai puxar? Para cima? Para o lado?
+
+Na Física e na Engenharia, muitas informações só fazem sentido se soubermos a orientação. Um erro na direção de uma força pode causar o desabamento de uma estrutura ou o tombamento de uma máquina.
+
+<Destaque tipo="engenharia">
+Na Engenharia Civil, o estudo de estruturas (como pontes e edifícios) depende inteiramente de vetores. As forças do vento, o peso da laje e a reação do solo são todos tratados como vetores para garantir que a soma de tudo resulte em equilíbrio.
+</Destaque>
+
+## Grandezas Escalares
+
+As **grandezas escalares** são aquelas que ficam perfeitamente definidas apenas com um número (valor numérico) e uma unidade de medida. Você não precisa de mais nada para entendê-las.
+
+Pense no seu cronômetro: se uma reação química leva 30 segundos, você entendeu tudo. Não existe "30 segundos para a direita" ou "30 segundos para o norte". O tempo simplesmente flui.
+
+Exemplos comuns de grandezas escalares:
+- **Massa:** 70 kg.
+- **Tempo:** 15 min.
+- **Temperatura:** 25 °C.
+- **Volume:** 5 m³.
+- **Energia:** 200 J.
+
+Se você somar 2 kg de areia com 3 kg de areia, terá sempre 5 kg. A conta é puramente aritmética.
+
+## Grandezas Vetoriais
+
+As **grandezas vetoriais** são diferentes. Para entendê-las completamente, você precisa de três informações essenciais:
+1.  **Módulo:** O "tamanho" ou a intensidade da grandeza (o número e a unidade).
+2.  **Direção:** A reta ao longo da qual a grandeza atua (ex: horizontal, vertical, inclinada).
+3.  **Sentido:** Para qual lado da reta a grandeza aponta (ex: para a direita, para cima, de leste para oeste).
+
+Exemplos de grandezas vetoriais:
+- **Deslocamento:** "Caminhe 10 metros para o norte".
+- **Velocidade:** "O carro viaja a 80 km/h na BR-116, sentido interior-capital".
+- **Força:** "Empurre a mesa com 50 N para a frente".
+- **Aceleração:** A gravidade puxa os objetos para baixo.
+
+<MiniQuiz
+  pergunta="Qual das alternativas abaixo apresenta apenas grandezas escalares?"
+  alternativas={[
+    "Massa, tempo e temperatura",
+    "Força, velocidade e aceleração",
+    "Volume, energia e deslocamento",
+    "Temperatura, força e tempo"
+  ]}
+  correta={0}
+  explicacao="Massa, tempo e temperatura não possuem direção nem sentido. Deslocamento, força e velocidade são vetoriais."
+/>
+
+## A anatomia de um vetor
+
+Na Matemática e na Física, representamos um vetor como uma **seta**. O desenho dessa seta não é por acaso; ele carrega todas as informações que discutimos.
+
+- **O comprimento da seta** representa o **módulo**. Quanto maior a seta, maior a intensidade da força ou da velocidade.
+- **A inclinação da reta** onde a seta está desenhada representa a **direção**.
+- **A ponta da seta** indica o **sentido**.
+
+<Destaque tipo="atencao">
+Cuidado para não confundir **direção** com **sentido**!
+A direção é a rua (ex: Avenida Ipiranga). O sentido é o lado para onde você vai (ex: sentido Centro ou sentido Bairro). Em uma mesma direção, existem sempre dois sentidos possíveis.
+</Destaque>
+
+No gráfico abaixo, você pode ajustar o ângulo (direção) e o comprimento (módulo) de um vetor força saindo da origem. Observe como a "ponta" define para onde a força está agindo.
+
+<Grafico
+  titulo="Representação de um Vetor Força"
+  funcoes={[
+    { expr: "(tan(a*pi/180))*x", rotulo: "Direção do Vetor", cor: "var(--marca)" }
+  ]}
+  parametros={[
+    { nome: "a", rotulo: "Ângulo (Direção)", min: 0, max: 90, passo: 5, valor: 30 },
+    { nome: "m", rotulo: "Módulo (Intensidade)", min: 1, max: 10, passo: 1, valor: 5 }
+  ]}
+  pontos={[
+    { x: "m*cos(a*pi/180)", y: "m*sen(a*pi/180)", rotulo: "Extremidade do Vetor" }
+  ]}
+  x={[0, 12]}
+  y={[0, 10]}
+  rotuloX="x"
+  rotuloY="y"
+/>
+
+## Notação Matemática
+
+Para não termos que desenhar setas o tempo todo, usamos uma notação especial. Escrevemos uma letra com uma pequena seta em cima: $\vec{v}$ (lê-se "vetor v").
+
+Se quisermos falar apenas do valor numérico (o módulo), sem nos preocupar com a direção, usamos apenas a letra $v$ ou colocamos o vetor entre barras: $|\vec{v}|$.
+
+Por exemplo:
+- $\vec{F}$: Representa a força completa (com direção e sentido).
+- $F = 10\text{ N}$: Representa apenas a intensidade dessa força.
+
+<Exemplo titulo="Identificando elementos de um vetor">
+Um carro se move em uma estrada horizontal, da esquerda para a direita, com velocidade de 60 km/h. Identifique os elementos desse vetor velocidade $\vec{v}$.
+
+**Resolução:**
+1. **Módulo:** É o valor numérico com unidade. Portanto, $v = 60\text{ km/h}$.
+2. **Direção:** É a reta de movimento. No caso, a direção é **horizontal**.
+3. **Sentido:** É a orientação na reta. No caso, **da esquerda para a direita** (ou para o leste).
+</Exemplo>
+
+## Distância percorrida vs. Deslocamento
+
+Este é um ponto clássico que confunde muitos estudantes, Renan. A **distância percorrida** é uma grandeza escalar, enquanto o **deslocamento** é uma grandeza vetorial.
+
+Imagine que você sai do prédio da Engenharia da UFRGS, dá uma volta completa no quarteirão e volta exatamente para o mesmo lugar.
+- Sua **distância percorrida** pode ter sido de 400 metros (escalar). Você andou, gastou energia e gastou a sola do sapato.
+- Seu **deslocamento** ($\vec{d}$) é **zero**. Como você voltou para o ponto de partida, a "seta" que liga o início ao fim não tem comprimento.
+
+<Exemplo titulo="Cálculo de deslocamento vetorial">
+Um operário caminha 3 metros para o Norte e, em seguida, 4 metros para o Leste. Qual foi a distância percorrida e qual o módulo do seu deslocamento?
+
+**Resolução:**
+1. **Distância percorrida (escalar):** Basta somar os valores. $3\text{ m} + 4\text{ m} = 7\text{ metros}$.
+2. **Deslocamento (vetorial):** O deslocamento é o vetor que liga o ponto inicial ao final. Como Norte e Leste formam um ângulo de 90°, usamos o Teorema de Pitágoras:
+$$d^2 = 3^2 + 4^2$$
+$$d^2 = 9 + 16 = 25$$
+$$d = \sqrt{25} = 5\text{ metros}$$
+
+O módulo do deslocamento é $5\text{ metros}$. Observe que o valor vetorial ($5\text{ m}$) é diferente do escalar ($7\text{ m}$).
+</Exemplo>
+
+<MiniQuiz
+  pergunta="Se um vetor tem módulo 10 e sua direção é vertical, quais são os sentidos possíveis?"
+  alternativas={[
+    "Direita ou esquerda",
+    "Norte ou Sul",
+    "Para cima ou para baixo",
+    "Horizontal ou inclinado"
+  ]}
+  correta={2}
+  explicacao="Na direção vertical, os sentidos possíveis são para cima ou para baixo. Norte/Sul refere-se geralmente a mapas (direção norte-sul)."
+/>
+
+## Por que isso importa na Engenharia?
+
+Quando você estiver estudando **Isostática** (uma matéria fundamental da Engenharia Civil), você aprenderá que um prédio não cai porque a soma vetorial de todas as forças que atuam nele é zero.
+
+Se o peso do prédio (vetor para baixo) for maior que a resistência do solo (vetor para cima), o prédio afunda. Se houver uma força de vento muito forte (vetor horizontal) e a fundação não aplicar uma força contrária (vetor horizontal oposto), o prédio tomba. Percebe como a direção e o sentido são vitais? Sem vetores, a Engenharia Civil seria apenas um "chute".
+
+<Resumo>
+- **Grandezas Escalares:** Precisam apenas de valor e unidade (ex: massa, tempo).
+- **Grandezas Vetoriais:** Precisam de módulo, direção e sentido (ex: força, velocidade).
+- **Vetor:** Representado por uma seta. O tamanho é o módulo, a reta é a direção e a ponta é o sentido.
+- **Notação:** Usa-se uma letra com seta em cima ($\vec{A}$). O módulo é apenas a letra ($A$).
+- **Diferença crucial:** Distância percorrida (escalar) é o caminho total; Deslocamento (vetorial) é a linha reta do início ao fim.
+</Resumo>
+
+<Cartoes itens={[
+  { frente: "O que define uma grandeza escalar?", verso: "Um número e uma unidade de medida." },
+  { frente: "Quais são os três elementos de um vetor?", verso: "Módulo, direção e sentido." },
+  { frente: "Qual a diferença entre direção e sentido?", verso: "Direção é a reta suporte (ex: vertical); sentido é a orientação na reta (ex: para baixo)." },
+  { frente: "Dê 3 exemplos de grandezas vetoriais.", verso: "Força, velocidade e deslocamento." },
+  { frente: "Dê 3 exemplos de grandezas escalares.", verso: "Massa, temperatura e tempo." },
+  { frente: "Como se representa o módulo de um vetor v?", verso: "Pela letra sem a seta (v) ou pelo vetor entre barras (|v|)." },
+]} />

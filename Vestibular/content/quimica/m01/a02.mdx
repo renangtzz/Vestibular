@@ -1,0 +1,160 @@
+export const meta = {
+  objetivos: [
+    "Definir o conceito de matéria, corpo e objeto",
+    "Identificar e diferenciar as propriedades gerais e específicas da matéria",
+    "Calcular a densidade de diferentes materiais e compreender sua importância física",
+    "Relacionar o conhecimento das propriedades da matéria com a seleção de materiais na Engenharia Civil",
+  ],
+  duracaoMin: 30,
+  assuntos: ["propriedades gerais", "densidade", "propriedades específicas", "matéria e corpo"],
+  preRequisitos: ["quimica-m01-a01"],
+};
+
+## Para que serve
+
+Imagine que você, como futuro engenheiro formado pela UFRGS, precise escolher o material para o preenchimento de uma laje que não pode ser muito pesada. Você usaria concreto convencional, isopor (EPS) ou argila expandida? Para tomar essa decisão, você não olha apenas para o preço, mas para as **propriedades da matéria**.
+
+<Destaque tipo="engenharia">
+Na Engenharia Civil, o conhecimento da densidade e da resistência dos materiais é o que garante que um edifício não desabe sob o próprio peso. O cálculo de cargas de uma estrutura depende diretamente da relação entre a massa e o volume dos materiais utilizados.
+</Destaque>
+
+## O que é matéria?
+
+Para a Química, **matéria** é tudo aquilo que tem massa e ocupa lugar no espaço (volume). Basicamente, tudo o que você consegue tocar, ver ou sentir o peso ao redor de você é matéria: o aço das vigas, a água do cimento, o ar que você respira e até você mesmo.
+
+Para facilitar o estudo, dividimos a matéria em três conceitos fundamentais:
+
+1.  **Matéria:** É o conceito geral (exemplo: o ferro).
+2.  **Corpo:** É uma porção limitada da matéria (exemplo: uma barra de ferro bruta).
+3.  **Objeto:** É um corpo que foi moldado para uma utilidade específica (exemplo: um prego de ferro ou uma viga em I).
+
+## Propriedades Gerais da Matéria
+
+As propriedades gerais são aquelas que **toda matéria possui**, independentemente de sua composição. Se você encontrar um material desconhecido, ele certamente terá massa e volume, por isso essas propriedades não servem para identificar *qual* é o material.
+
+As principais são:
+
+*   **Massa:** É a quantidade de matéria de um corpo. No Sistema Internacional, medimos em quilogramas ($kg$).
+*   **Extensão (Volume):** É o espaço que a matéria ocupa. Um tijolo ocupa um espaço determinado no canteiro de obras.
+*   **Impenetrabilidade:** Dois corpos não podem ocupar o mesmo lugar no espaço ao mesmo tempo. Se você mergulha uma pedra em um balde cheio de água, a água transborda.
+*   **Inércia:** A matéria tende a manter seu estado de repouso ou movimento, a menos que uma força externa atue sobre ela. É por isso que é difícil empurrar um saco de cimento parado.
+*   **Divisibilidade:** A matéria pode ser dividida em partes cada vez menores, até certo limite, sem perder suas propriedades.
+*   **Compressibilidade e Elasticidade:** A matéria pode diminuir de volume sob pressão (compressão) e voltar ao volume original quando a pressão cessa (elasticidade).
+
+<MiniQuiz
+  pergunta="Se você tentar colocar um prego em uma madeira e ele 'empurra' as fibras para o lado para entrar, qual propriedade geral impede que o prego e a madeira ocupem o mesmo espaço?"
+  alternativas={[
+    "Inércia",
+    "Divisibilidade",
+    "Impenetrabilidade",
+    "Elasticidade"
+  ]}
+  correta={2}
+  explicacao="A impenetrabilidade define que dois corpos não ocupam o mesmo lugar simultaneamente. O prego precisa deslocar a matéria da madeira para conseguir entrar."
+/>
+
+## Propriedades Específicas da Matéria
+
+Diferente das gerais, as propriedades específicas permitem **identificar** a substância. Elas são a "identidade" do material.
+
+### Propriedades Físicas
+São constantes físicas que não alteram a natureza da matéria quando medidas. As mais importantes para nós são:
+
+*   **Ponto de Fusão (PF):** Temperatura em que a matéria passa do estado sólido para o líquido.
+*   **Ponto de Ebulição (PE):** Temperatura em que a matéria passa do líquido para o gasoso.
+*   **Densidade:** A relação entre a massa e o volume.
+
+### Propriedades Químicas
+Referem-se à capacidade de uma substância de reagir e se transformar em outra. Por exemplo, a capacidade do ferro de sofrer oxidação (enferrujar) na presença de oxigênio e umidade.
+
+### Propriedades Organolépticas
+São aquelas percebidas pelos nossos sentidos: cor, brilho, odor e sabor. Na engenharia, o brilho metálico ou a cor de um solo podem dar pistas sobre sua composição.
+
+## O conceito de Densidade
+
+A densidade ($d$) é talvez a propriedade mais usada no dia a dia de um engenheiro. Ela nos diz quão "compactada" está a matéria em um determinado volume.
+
+A fórmula para calcular a densidade é:
+
+$$
+d = \frac{m}{V}
+$$
+
+Onde:
+*   $d$ é a densidade (geralmente em $g/cm³$ ou $kg/m³$).
+*   $m$ é a massa.
+*   $V$ é o volume.
+
+<Destaque tipo="atencao">
+A densidade da água pura é de aproximadamente $1{,}0 \text{ g/cm³}$ (ou $1000 \text{ kg/m³}$). Qualquer objeto com densidade maior que $1{,}0$ afundará na água, e qualquer um com densidade menor flutuará.
+</Destaque>
+
+Muitos elementos químicos que você usará na engenharia possuem densidades muito diferentes. Veja na tabela periódica abaixo como a densidade varia entre os elementos (clique nos elementos para ver detalhes como o estado físico e a categoria):
+
+<TabelaPeriodica colorir="categoria" />
+
+## Exemplos Resolvidos
+
+Vamos aplicar o conceito de densidade em situações práticas que você encontrará no curso de Engenharia.
+
+<Exemplo titulo="Cálculo de massa de uma viga">
+Uma viga de alumínio possui um volume de $0{,}05 \text{ m³}$. Sabendo que a densidade do alumínio é de $2700 \text{ kg/m³}$, qual é a massa dessa viga?
+
+**Resolução:**
+Utilizamos a fórmula da densidade rearranjada para encontrar a massa:
+$$d = \frac{m}{V} \Rightarrow m = d \cdot V$$
+
+Substituindo os valores:
+$$m = 2700 \cdot 0{,}05$$
+$$m = 135 \text{ kg}$$
+
+A viga possui uma massa de $135$ quilogramas.
+</Exemplo>
+
+<Exemplo titulo="Identificação de material por densidade">
+Um estudante de engenharia encontrou um bloco metálico de $89 \text{ g}$ que ocupa um volume de $10 \text{ cm³}$. Ele suspeita que seja cobre. Sabendo que a densidade do cobre é $8{,}9 \text{ g/cm³}$, a suspeita está correta?
+
+**Resolução:**
+Calculamos a densidade do bloco encontrado:
+$$d = \frac{89}{10} = 8{,}9 \text{ g/cm³}$$
+
+Como o valor calculado coincide exatamente com a densidade tabelada do cobre, a suspeita está **correta**.
+</Exemplo>
+
+<MiniQuiz
+  pergunta="Se um material tem massa de 500g e volume de 1000cm³, qual sua densidade e ele flutuaria na água (d = 1g/cm³)?"
+  alternativas={[
+    "0,5 g/cm³ e afunda",
+    "2,0 g/cm³ e flutua",
+    "0,5 g/cm³ e flutua",
+    "5,0 g/cm³ e afunda"
+  ]}
+  correta={2}
+  explicacao="d = 500 / 1000 = 0,5 g/cm³. Como 0,5 é menor que 1 (densidade da água), o material flutua."
+/>
+
+## Propriedades Mecânicas (Destaque para Engenharia)
+
+Além das propriedades químicas clássicas, na Engenharia Civil você estudará propriedades específicas que chamamos de **mecânicas**:
+
+1.  **Dureza:** Resistência que a superfície de um material oferece ao risco. O diamante é muito duro; o talco é pouco duro.
+2.  **Tenacidade:** Capacidade de um material absorver energia e resistir ao impacto sem se romper. O aço é muito tenaz.
+3.  **Dutilidade:** Capacidade de um material ser deformado em fios sem quebrar (como o cobre dos fios elétricos).
+4.  **Maleabilidade:** Capacidade de ser transformado em lâminas (como o alumínio).
+
+<Resumo>
+- **Matéria** é tudo que tem massa e volume. **Corpo** é uma porção da matéria e **Objeto** é um corpo com utilidade.
+- **Propriedades Gerais** (massa, volume, inércia, impenetrabilidade) valem para toda matéria.
+- **Propriedades Específicas** (PF, PE, densidade) identificam a substância.
+- **Densidade** é a razão entre massa e volume ($d = m/V$).
+- Na **Engenharia**, as propriedades definem a escolha de materiais para suportar cargas e resistir ao ambiente.
+</Resumo>
+
+<Cartoes itens={[
+  { frente: "O que é impenetrabilidade?", verso: "Propriedade que impede dois corpos de ocuparem o mesmo lugar ao mesmo tempo." },
+  { frente: "Qual a fórmula da densidade?", verso: "d = m / V (densidade é igual a massa dividida pelo volume)." },
+  { frente: "O que diferencia corpo de objeto?", verso: "O objeto é um corpo que possui uma finalidade ou utilidade específica." },
+  { frente: "O que são propriedades organolépticas?", verso: "Aquelas percebidas pelos sentidos, como cor, cheiro e sabor." },
+  { frente: "O que acontece se um objeto tem densidade menor que a do líquido onde está?", verso: "O objeto irá flutuar." },
+  { frente: "A massa é uma propriedade geral ou específica?", verso: "Geral, pois toda matéria possui massa, não servindo para identificar a substância." }
+]} />

@@ -1,0 +1,156 @@
+export const meta = {
+  objetivos: [
+    "Compreender a fórmula física como uma igualdade matemática que representa uma lei da natureza",
+    "Aplicar o princípio da equivalência para manipular termos de um lado para o outro da igualdade",
+    "Isolar incógnitas em diferentes posições da equação, incluindo denominadores e potências",
+    "Desenvolver agilidade no manejo de equações fundamentais para a Engenharia Civil"
+  ],
+  duracaoMin: 30,
+  assuntos: ["isolamento de variáveis", "equações físicas", "álgebra aplicada", "operações inversas"],
+  preRequisitos: ["fisica-m01-a02"],
+};
+
+## Para que serve
+
+Na Física e na Engenharia, as fórmulas não são apenas "receitas" para achar um resultado. Elas descrevem como o mundo funciona. Muitas vezes, a fórmula que você tem nos livros traz uma variável isolada (como a Força), mas o que você realmente precisa descobrir no canteiro de obras é outra coisa (como a aceleração ou a massa).
+
+Saber isolar variáveis é o que permite que você use uma única lei física para resolver dezenas de problemas diferentes.
+
+<Destaque tipo="engenharia">
+Imagine que você está projetando um pilar. A fórmula da tensão é $\sigma = F / A$ (Tensão é igual a Força dividida pela Área). Se você já sabe qual é a carga total do prédio ($F$) e qual a tensão máxima que o concreto suporta ($\sigma$), você precisa isolar a Área ($A$) para saber o tamanho que o pilar deve ter. Sem isolar variáveis, você teria que decorar centenas de fórmulas diferentes para a mesma situação.
+</Destaque>
+
+## A Equação como uma Balança
+
+O segredo para nunca errar o isolamento de uma variável é imaginar a fórmula como uma **balança de dois pratos**. O sinal de igual ($=$) é o fiel da balança. Ele diz que tudo o que está do lado esquerdo tem exatamente o mesmo "peso" matemático do que está do lado direito.
+
+Para manter o equilíbrio, existe uma regra de ouro: **Tudo o que você fizer de um lado da igualdade, deve fazer exatamente igual do outro lado.**
+
+Se você quer "sumir" com um número que está somando do lado esquerdo, você subtrai esse mesmo número dos dois lados. Se quer tirar um número que está multiplicando, divide os dois lados por ele.
+
+## Operações Inversas
+
+Isolar uma variável significa deixá-la sozinha de um lado do sinal de igual. Para isso, "mandamos" os outros termos para o outro lado usando a **operação inversa**.
+
+Confira a tabela de "antídotos" matemáticos:
+
+| Operação Atual | Operação Inversa (O Antídoto) |
+| :--- | :--- |
+| Adição ($+$) | Subtração ($-$) |
+| Subtração ($-$) | Adição ($+$) |
+| Multiplicação ($\cdot$) | Divisão ($/$) |
+| Divisão ($/$) | Multiplicação ($\cdot$) |
+| Potência ($x²$) | Raiz Quadrada ($\sqrt{x}$) |
+| Raiz ($\sqrt{x}$) | Potência ($x²$) |
+
+<MiniQuiz
+  pergunta="Se temos a equação V = d / t e queremos isolar a distância (d), qual operação devemos fazer com o tempo (t)?"
+  alternativas={[
+    "Subtrair t dos dois lados",
+    "Dividir os dois lados por t",
+    "Multiplicar os dois lados por t",
+    "Elevar os dois lados ao quadrado"
+  ]}
+  correta={2}
+  explicacao="Como o t está dividindo o d, a operação inversa é a multiplicação. Multiplicando os dois lados por t, ele desaparece do lado direito e aparece multiplicando o V."
+/>
+
+## O Passo a Passo do Isolamento
+
+Quando uma fórmula é mais complexa, como $v = v_0 + a \cdot t$, você deve seguir uma ordem de prioridade. Pense nisso como "descascar uma cebola": comece pelas camadas mais externas, ou seja, pelos termos que estão mais longe da variável que você quer isolar.
+
+1.  **Identifique a incógnita:** Circule mentalmente a letra que você quer deixar sozinha.
+2.  **Lide com somas e subtrações:** Se houver termos somando ou subtraindo a sua incógnita, mova-os primeiro.
+3.  **Lide com multiplicações e divisões:** Depois que os termos "soltos" saíram, cuide de quem está multiplicando ou dividindo a incógnita.
+4.  **Lide com potências e raízes:** Por último, livre-se dos expoentes.
+
+<Exemplo titulo="Isolando a aceleração (a) na fórmula da velocidade">
+Dada a fórmula: $v = v_0 + a \cdot t$. Queremos isolar $a$.
+
+**Passo 1:** O termo $v_0$ está somando. Vamos subtrair $v_0$ dos dois lados:
+$$v - v_0 = a \cdot t$$
+
+**Passo 2:** O tempo ($t$) está multiplicando a nossa incógnita ($a$). Vamos dividir os dois lados por $t$:
+$$\frac{v - v_0}{t} = a$$
+
+**Resultado:** $a = \frac{v - v_0}{t}$.
+</Exemplo>
+
+## O Perigo do Denominador
+
+Um erro muito comum ocorre quando a variável que queremos isolar está na parte de baixo de uma fração (o denominador). Você **não pode** simplesmente tirar quem está em cima e achar que a variável "subiu".
+
+<Destaque tipo="atencao">
+Se a sua incógnita está no denominador, o primeiro passo deve ser tirá-la de lá multiplicando-a em ambos os lados. Ela precisa estar "no topo" para ser isolada.
+</Destaque>
+
+<Exemplo titulo="Isolando a Área (A) na fórmula da Tensão">
+Fórmula: $\sigma = \frac{F}{A}$. Queremos isolar $A$.
+
+**Passo 1:** Multiplicamos os dois lados por $A$ para tirá-lo do denominador:
+$$A \cdot \sigma = F$$
+
+**Passo 2:** Agora que $A$ está em cima, queremos deixá-lo sozinho. A tensão ($\sigma$) está multiplicando $A$, então dividimos os dois lados por $\sigma$:
+$$A = \frac{F}{\sigma}$$
+</Exemplo>
+
+## Visualizando Relações
+
+Quando isolamos uma variável, fica fácil ver como ela se comporta em relação às outras. No gráfico abaixo, veja a relação entre Força ($F$), Massa ($m$) e Aceleração ($a$) da Segunda Lei de Newton ($F = m \cdot a$). 
+
+Se isolarmos a aceleração, temos $a = F / m$. Mova os controles e observe o que acontece com a aceleração quando você aumenta a força aplicada ou a massa do objeto.
+
+<Grafico
+  titulo="Aceleração em função da Força"
+  funcoes={[{ expr: "x / m", rotulo: "a = F / m", cor: "var(--marca)" }]}
+  parametros={[{ nome: "m", rotulo: "Massa (kg)", min: 1, max: 20, passo: 1, valor: 5 }]}
+  x={[0, 100]}
+  y={[0, 50]}
+  rotuloX="Força (N)"
+  rotuloY="Aceleração (m/s²)"
+/>
+
+Perceba que, para uma mesma força, se a massa aumenta, a reta fica menos inclinada (a aceleração diminui). Isso é o que chamamos de grandezas inversamente proporcionais.
+
+## Potências e Raízes
+
+Na Engenharia Civil, muitas fórmulas de resistência de materiais envolvem termos ao quadrado ou ao cubo. O procedimento é o mesmo: a potência "passa" para o outro lado como raiz.
+
+<Exemplo titulo="Isolando o raio (r) na área do círculo">
+A área de uma seção transversal de um pilar circular é $A = \pi \cdot r^2$. Como descobrir o raio necessário para uma área $A$?
+
+**Passo 1:** O $\pi$ está multiplicando $r^2$. Passamos dividindo:
+$$\frac{A}{\pi} = r^2$$
+
+**Passo 2:** O expoente $2$ (quadrado) tem como operação inversa a raiz quadrada:
+$$r = \sqrt{\frac{A}{\pi}}$$
+</Exemplo>
+
+<MiniQuiz
+  pergunta="Na fórmula da energia cinética, Ec = (m · v²) / 2, qual o primeiro passo para isolar a velocidade (v)?"
+  alternativas={[
+    "Tirar a raiz quadrada de Ec",
+    "Multiplicar os dois lados por 2",
+    "Dividir os dois lados por m",
+    "Subtrair 2 de Ec"
+  ]}
+  correta={1}
+  explicacao="Embora você possa dividir por m primeiro, multiplicar por 2 é o passo mais comum para eliminar a fração e 'limpar' o lado direito da equação."
+/>
+
+<Resumo>
+- Uma fórmula é uma **igualdade**; o que você faz de um lado, deve fazer do outro.
+- Para isolar uma variável, use a **operação inversa**: $+$ vira $-$, $\cdot$ vira $/$, e $x^2$ vira $\sqrt{x}$.
+- Siga a ordem: primeiro remova quem está somando/subtraindo, depois quem está multiplicando/dividindo.
+- Se a incógnita estiver no **denominador**, multiplique os dois lados por ela para "subi-la".
+- Isolar variáveis permite entender se grandezas são **diretamente** ou **inversamente** proporcionais.
+</Resumo>
+
+<Cartoes itens={[
+  { frente: "Qual a operação inversa da multiplicação?", verso: "A divisão." },
+  { frente: "O que fazer primeiro: remover uma soma ou uma multiplicação?", verso: "Geralmente a soma (quem está mais 'longe' da incógnita)." },
+  { frente: "Como isolar x em y = a + x?", verso: "Subtraindo a de ambos os lados: x = y - a." },
+  { frente: "Como isolar x em y = a · x?", verso: "Dividindo ambos os lados por a: x = y / a." },
+  { frente: "Se x² = 16, como isolamos x?", verso: "Aplicando a raiz quadrada nos dois lados: x = √16." },
+  { frente: "O que acontece se eu multiplicar apenas um lado da equação?", verso: "A igualdade deixa de ser verdadeira; a balança desequilibra." }
+]} />

@@ -1,0 +1,138 @@
+export const meta = {
+  objetivos: [
+    "Compreender a Física como a ciência que estuda a matéria, a energia e suas interações",
+    "Identificar os principais ramos da Física e suas aplicações",
+    "Compreender o conceito de modelo físico e por que simplificamos a realidade",
+    "Reconhecer a importância fundamental da Física na Engenharia Civil",
+  ],
+  duracaoMin: 25,
+  assuntos: ["conceito de física", "ramos da física", "método científico", "modelos físicos"],
+  preRequisitos: [],
+};
+
+## Para que serve
+
+Seja bem-vindo ao início da sua jornada na Física! Se você olhar ao seu redor agora, tudo o que se move, aquece, ilumina ou sustenta peso obedece a regras precisas da natureza. A Física é a ciência que descobre e descreve essas regras.
+
+Na Engenharia Civil, você não pode construir no escuro tentando adivinhar se uma estrutura vai parar em pé. Cada cálculo de vigas, colunas, pontes e barragens depende diretamente das leis da Física.
+
+<Destaque tipo="engenharia">
+Para projetar um edifício de 30 andares, o engenheiro civil precisa prever o peso próprio da estrutura, a ação dos ventos, as variações de temperatura que fazem o concreto dilatar e até o impacto de possíveis tremores. Tudo isso é aplicação direta da Física.
+</Destaque>
+
+## O que é a Física?
+
+A palavra **Física** vem do grego *physis*, que significa "natureza". Ela é a ciência natural fundamental que estuda a **matéria**, a **energia**, o **espaço**, o **tempo** e as relações entre todos eles.
+
+A matéria é tudo o que tem massa e ocupa lugar no espaço (como o aço, a água ou o ar). A energia é a capacidade de realizar trabalho ou produzir transformações (como a luz solar, o calor ou a eletricidade).
+
+A Física não é uma lista de fórmulas mágicas para memorizar. Ela funciona através do **método científico**:
+
+1. **Observação:** Notamos um fenômeno na natureza (exemplo: uma maçã cai da árvore).
+2. **Pergunta:** Por que e como isso acontece?
+3. **Hipotese e Modelo:** Propomos uma explicação simplificada e matemática para o fenômeno.
+4. **Experimento e Teste:** Medimos o fenômeno em laboratório ou no mundo real.
+5. **Teoria ou Lei:** Se a explicação for confirmada repetidamente por testes, ela se torna uma teoria ou lei física.
+
+## Os grandes ramos da Física
+
+Para facilitar o estudo, a Física é dividida em grandes áreas. Tradicionalmente, separamos a **Física Clássica** (desenvolvida até o final do século XIX) da **Física Moderna** (desenvolvida a partir do século XX).
+
+| Ramos da Física | O que estuda? | Exemplo na Engenharia Civil |
+| --- | --- | --- |
+| **Mecânica** | Movimento, forças e equilíbrio dos corpos. | Cálculo de cargas em pontes e estabilidade de solo. |
+| **Termodinâmica** | Calor, temperatura e transformações de energia. | Dilatação térmica de trilhos e isolamento térmico de prédios. |
+| **Eletromagnetismo** | Cargas elétricas, correntes e campos magnéticos. | Projetos de instalações elétricas prediais e motores de obras. |
+| **Ondulatória e Óptica** | Ondas (som, vibrações) e o comportamento da luz. | Acústica de auditórios e iluminação natural de edifícios. |
+| **Física Moderna** | Relatividade, física quântica e universo atômico. | Sensores a laser para topografia e novos materiais nanoestruturados. |
+
+<MiniQuiz
+  pergunta="Qual ramo da Física é o principal responsável por estudar as forças que mantêm uma ponte em equilíbrio?"
+  alternativas={["Termodinâmica", "Mecânica", "Eletromagnetismo", "Óptica"]}
+  correta={1}
+  explicacao="A Mecânica (em especial a área chamada Estática) é o ramo que estuda as forças e as condições para que os corpos permaneçam em equilíbrio."
+/>
+
+## Modelos físicos: a arte de simplificar
+
+O mundo real é extremamente complexo. Quando um carro anda na rua, há atrito das rodas com o asfalto, resistência do ar, variação do vento, imperfeições na pista e aquecimento do motor.
+
+Tentando colocar todas as variáveis ao mesmo tempo numa conta, a matemática ficaria impossível. É aí que entra o conceito de **modelo físico**.
+
+Um modelo físico é uma representação simplificada da realidade que preserva apenas os fatores mais importantes. Por exemplo:
+
+- Se queremos calcular o tempo de viagem de um carro entre duas cidades, podemos tratar o carro como um **ponto material** (ignorar o tamanho dele) e ignorar o vento fraco.
+- Se queremos calcular o freio do carro, aí sim o atrito dos pneus torna-se o fator principal.
+
+Abaixo, veja um modelo matemático simples de movimento: a posição de um veículo em função do tempo, onde consideramos a velocidade constante. Ajuste a velocidade e veja como a linha da posição se comporta.
+
+<Grafico
+  titulo="Modelo físico: Posição de um veículo ao longo do tempo"
+  funcoes={[{ expr: "v*x", rotulo: "Posição x (m)" }]}
+  parametros={[{ nome: "v", rotulo: "Velocidade v (m/s)", min: 1, max: 20, passo: 1, valor: 5 }]}
+  pontos={[{ x: 4, y: "4*v", rotulo: "t = 4 s" }]}
+  x={[0, 10]}
+  y={[0, 200]}
+  rotuloX="Tempo t (s)"
+  rotuloY="Posição (m)"
+/>
+
+<Destaque tipo="atencao">
+Um modelo não é uma mentira; é uma aproximação útil. Na Engenharia, saber quais simplificações podem ser feitas sem comprometer a segurança da estrutura é a habilidade mais importante do profissional.
+</Destaque>
+
+## Exemplos resolvidos
+
+<Exemplo titulo="Identificação de ramos da Física">
+Um engenheiro civil está projetando um grande auditório para shows na UFRGS. Ele precisa resolver três problemas:
+
+1. Garantir que o teto suportará o peso do telhado sem arriar.
+2. Evitar que o som do palco produza ecos indesejados para a plateia.
+3. Garantir que o calor gerado pelo público seja dissipado pelo sistema de ventilação.
+
+Quais ramos da Física o engenheiro usará em cada problema?
+
+**Resolução:**
+
+- **Problema 1 (Sustentação do teto):** Trata de peso e sustentação de forças. É um problema da **Mecânica** (Estática).
+- **Problema 2 (Propagação de som):** O som é uma onda mecânica. Trata-se do estudo de **Ondulatória** (Acústica).
+- **Problema 3 (Dissipação de calor):** Envolve transferência de calor e temperatura. Trata-se da **Termodinâmica**.
+</Exemplo>
+
+<Exemplo titulo="Importância das aproximações">
+Ao calcular a resistência de um pilar de concreto num prédio residencial comum, um estudante de Engenharia propôs incluir na conta a atração gravitacional da Lua sobre o prédio. Essa aproximação faz sentido?
+
+**Resolução:**
+
+Não faz sentido. A atração da Lua existe, mas seu efeito sobre o pilar de um prédio é ridiculamente pequeno quando comparado ao peso do próprio prédio e à gravidade da Terra.
+
+Na Física e na Engenharia, desconsiderar a gravidade da Lua nesse caso é uma **simplificação válida e necessária**, pois simplifica os cálculos sem alterar o resultado prático ou colocar a segurança em risco.
+</Exemplo>
+
+<MiniQuiz
+  pergunta="O que é um modelo físico?"
+  alternativas={[
+    "Uma cópia perfeita e idêntica de todos os detalhes do mundo real",
+    "Uma simplificação da realidade que considera apenas os fatores essenciais",
+    "Uma regra matemática que nunca pode ser alterada",
+    "Uma maquete de plástico usada apenas para decoração de escritórios"
+  ]}
+  correta={1}
+  explicacao="Um modelo físico abstrai detalhes irrelevantes para focar nas variáveis que realmente importam para resolver o problema."
+/>
+
+<Resumo>
+- A **Física** estuda a matéria, a energia, o espaço e o tempo através do método científico.
+- Os principais ramos são **Mecânica**, **Termodinâmica**, **Eletromagnetismo**, **Ondulatória/Óptica** e **Física Moderna**.
+- **Modelos físicos** são simplificações da realidade que tornam os problemas possíveis de serem resolvidos matematicamente.
+- A **Engenharia Civil** é a aplicação prática da Física para projetar e construir estruturas seguras e eficientes.
+</Resumo>
+
+<Cartoes itens={[
+  { frente: "O que é a Física?", verso: "A ciência natural que estuda a matéria, a energia, o espaço, o tempo e suas interações fundamentais." },
+  { frente: "Qual o foco principal da Mecânica?", verso: "O estudo do movimento, das forças e do equilíbrio dos corpos." },
+  { frente: "Qual ramo da Física estuda o calor e a temperatura?", verso: "A Termodinâmica." },
+  { frente: "O que é um modelo físico?", verso: "Uma representação simplificada da realidade que mantém apenas os fatores essenciais para a análise." },
+  { frente: "Por que simplificamos a realidade ao resolver um problema de Física?", verso: "Para tornar os cálculos viáveis sem perder a precisão necessária para a aplicação prática." },
+  { frente: "Qual a diferença entre matéria e energia?", verso: "Matéria tem massa e ocupa espaço. Energia é a capacidade de realizar trabalho ou gerar transformações." }
+]} />

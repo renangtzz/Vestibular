@@ -1,0 +1,455 @@
+{
+  "aula": "fisica-m01-a03",
+  "questoes": [
+    {
+      "dificuldade": "facil",
+      "assunto": "sistema internacional de unidades",
+      "enunciado": "Qual é o principal objetivo da criação do Sistema Internacional de Unidades (SI)?",
+      "alternativas": [
+        "Eliminar o uso de números decimais nos cálculos de engenharia e física.",
+        "Padronizar as medições em âmbito mundial para facilitar a comunicação e evitar erros em projetos e na ciência.",
+        "Garantir que apenas países desenvolvidos possam fabricar equipamentos industriais.",
+        "Substituir todas as línguas faladas no mundo por termos científicos em latim.",
+        "Criar uma unidade única para todas as grandezas existentes na natureza, sem distinção."
+      ],
+      "correta": "B",
+      "explicacao": "O SI foi criado para servir como um idioma oficial e universal das medições, permitindo que cientistas, engenheiros e fornecedores do mundo inteiro entendam os mesmos valores sem risco de falhas. A alternativa que menciona a padronização mundial está correta. As demais trazem afirmações falsas ou sem sentido sobre o sistema.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "grandezas de base",
+      "enunciado": "De acordo com o Sistema Internacional de Unidades, qual é a grandeza de base utilizada para medir o tempo e qual é o seu símbolo?",
+      "alternativas": [
+        "Milissegundo, ms",
+        "Dia, d",
+        "Segundo, s",
+        "Minuto, min",
+        "Hora, h"
+      ],
+      "correta": "C",
+      "explicacao": "A grandeza de base do SI para o tempo é o segundo, cujo símbolo oficial é a letra minúscula s. Hora e minuto são unidades tradicionais fora do SI, enquanto milissegundo utiliza um prefixo. A confusão comum ocorre por usarmos o minuto e a hora no dia a dia.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "grandezas de base",
+      "enunciado": "Qual das seguintes opções apresenta exclusivamente unidades oficiais de grandezas de base do Sistema Internacional?",
+      "alternativas": [
+        "Metro, quilograma, segundo",
+        "Metro, litro, quilograma",
+        "Quilômetro, metro, centímetro",
+        "Quilograma, grama, tonelada",
+        "Metro quadrado, metro cúbico, segundo"
+      ],
+      "correta": "A",
+      "explicacao": "As sete grandezas de base do SI incluem o comprimento (metro), a massa (quilograma) e o tempo (segundo). A alternativa com litro, grama, tonelada ou unidades derivadas (como metro quadrado) está incorreta porque o litro e a tonelada não são bases do SI, grama tem prefixo e metro quadrado é grandeza derivada.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "sistema internacional de unidades",
+      "enunciado": "Ao escrever uma medida em um relatório técnico de engenharia utilizando o SI, um engenheiro precisa seguir regras rígidas de escrita. Assinale a alternativa que aplica corretamente todas essas regras:",
+      "alternativas": [
+        "15 kgs.",
+        "15Kg",
+        "15 quilogramas.",
+        "15 Kg.",
+        "15 kg"
+      ],
+      "correta": "E",
+      "explicacao": "Os símbolos do SI não levam ponto final, não possuem plural e devem vir separados do número por um espaço. Além disso, quando não homenageiam cientistas, usam letra minúscula. Logo, 15 kg está correto. O uso de 'kgs' adiciona um plural inválido, o ponto no final desrespeita a norma e a letra maiúscula em 'Kg' está errada.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "grandezas derivadas",
+      "enunciado": "Como é formada a unidade de medida da área no Sistema Internacional de Unidades?",
+      "alternativas": [
+        "Pela multiplicação de três comprimentos, resultando em metros cúbicos.",
+        "Pela divisão do comprimento pelo tempo, resultando em metros por segundo.",
+        "Pela soma das arestas do sólido geométrico em metros.",
+        "Pela multiplicação de dois comprimentos, resultando em metros quadrados.",
+        "Pela conversão direta do volume em litros."
+      ],
+      "correta": "D",
+      "explicacao": "A área é uma grandeza derivada obtida multiplicando duas dimensões de comprimento, o que gera a unidade metro quadrado (m por m, ou m²). Multiplicar três comprimentos gera volume (m³), e dividir comprimento por tempo gera velocidade.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "prefixos do si",
+      "enunciado": "Qual é o fator multiplicador associado ao prefixo quilo (k) no Sistema Internacional de Unidades?",
+      "alternativas": [
+        "1.000 (mil vezes)",
+        "0,001 (um milésimo)",
+        "10 (dez vezes)",
+        "1.000.000 (um milhão de vezes)",
+        "100 (cem vezes)"
+      ],
+      "correta": "A",
+      "explicacao": "O prefixo quilo, representado pelo símbolo k minúsculo, significa multiplicar a unidade por mil (10³). Multiplicar por um milhão corresponde ao mega (M), e multiplicar por um milésimo corresponde ao mili (m).",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "prefixos do si",
+      "enunciado": "Na leitura de fichas técnicas de materiais de construção, é comum encontrar o prefixo mili (m). Qual é o significado numérico desse prefixo?",
+      "alternativas": [
+        "Multiplicar por 1.000",
+        "Multiplicar por 1.000.000",
+        "Dividir por 100",
+        "Multiplicar por 0,001",
+        "Dividir por 1.000.000.000"
+      ],
+      "correta": "D",
+      "explicacao": "O prefixo mili (símbolo m minúsculo) indica um submúltiplo igual a 10⁻³, ou seja, 0,001 (um milésimo) ou divisão por 1.000. Confundir com 1.000 é o erro clássico de trocar mili por quilo.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "sistema internacional de unidades",
+      "enunciado": "Qual dos seguintes símbolos do SI possui letra maiúscula por homenagear o sobrenome de um cientista?",
+      "alternativas": [
+        "kg, de quilograma",
+        "s, de segundo",
+        "A, de ampère",
+        "mol, de mol",
+        "m, de metro"
+      ],
+      "correta": "C",
+      "explicacao": "O ampère (símbolo A) homenageia o físico André-Marie Ampère, razão pela qual seu símbolo é maiúsculo. Metro, segundo, quilograma e mol derivam de nomes comuns e iniciam com minúscula. A pegadinha é achar que toda unidade começa com maiúscula.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "grandezas derivadas",
+      "enunciado": "Qual é a unidade derivada do SI para a velocidade de um veículo ou fluido?",
+      "alternativas": [
+        "quilograma por metro cúbico (kg/m³)",
+        "metro por segundo (m/s)",
+        "metro cúbico por segundo (m³/s)",
+        "metro por segundo ao quadrado (m/s²)",
+        "quilômetro por hora (km/h)"
+      ],
+      "correta": "B",
+      "explicacao": "A unidade oficial de velocidade no Sistema Internacional é o metro por segundo (m/s), obtida dividindo a unidade de comprimento (metro) pela unidade de tempo (segundo). O quilômetro por hora é muito usado no dia a dia, mas não pertence ao SI.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "prefixos do si",
+      "enunciado": "Se um projeto de infraestrutura menciona uma potência de gerador igual a 3 MW, o que a letra M maiúscula representa?",
+      "alternativas": [
+        "Minuto, indicando uma unidade de tempo",
+        "Metro, indicando a unidade de comprimento",
+        "Giga, indicando 1.000.000.000 de vezes a unidade",
+        "Mili, indicando 0,001 vezes a unidade",
+        "Mega, indicando 1.000.000 de vezes a unidade"
+      ],
+      "correta": "E",
+      "explicacao": "O M maiúsculo indica o prefixo mega, que vale 10⁶ (um milhão). O erro mais comum é confundir com o m minúsculo (mili). Outro erro é confundi-lo com metro ou minuto.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "grandezas derivadas",
+      "enunciado": "Uma laje de concreto retangular tem comprimento de 5 m e largura de 3 m. Qual é a área dessa laje expressa na unidade derivada correta do SI?",
+      "alternativas": [
+        "15 m²",
+        "15 m",
+        "8 m²",
+        "15 m³",
+        "8 m"
+      ],
+      "correta": "A",
+      "explicacao": "A área da laje é calculada multiplicando o comprimento pela largura: 5 m vezes 3 m resulta em 15 m². A alternativa 8 m² resulta de somar os lados em vez de multiplicar. A alternativa 15 m usa unidade incorreta de comprimento, e 15 m³ usa unidade de volume.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "prefixos do si",
+      "enunciado": "Em um canteiro de obras, a distância entre dois pilares é medida como 2.500 mm. Qual é o valor dessa distância quando convertida para metros usando as regras do SI?",
+      "alternativas": [
+        "250 m",
+        "0,25 m",
+        "2,5 m",
+        "25 m",
+        "2.500.000 m"
+      ],
+      "correta": "C",
+      "explicacao": "O prefixo mili (m) significa multiplicar por 0,001 ou dividir por 1.000. Logo, 2.500 mm divididos por 1.000 resultam em 2,5 m. Quem multiplicou por 1.000 encontrou 2.500.000 m, e quem errou a casa decimal achou 25 m ou 0,25 m.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "grandezas derivadas",
+      "enunciado": "Um bloco maciço de concreto possui um volume de 2 m³ e massa de 4.800 kg. Qual é a massa específica (densidade) desse bloco na unidade derivada correta do SI?",
+      "alternativas": [
+        "2.400 m³/kg",
+        "9.600 kg m³",
+        "2.400 kg m",
+        "9.600 kg/m³",
+        "2.400 kg/m³"
+      ],
+      "correta": "E",
+      "explicacao": "A massa específica é calculada dividindo a massa pelo volume: 4.800 kg divididos por 2 m³ resultam em 2.400 kg/m³. Quem multiplicou massa por volume encontrou 9.600, e quem inverteu a divisão encontrou m³/kg.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "prefixos do si",
+      "enunciado": "Uma tubulação de grande porte possui diâmetro de 1,5 m. Exprimindo essa medida em milímetros (mm), qual é o valor obtido?",
+      "alternativas": [
+        "15.000 mm",
+        "1.500 mm",
+        "150 mm",
+        "0,015 mm",
+        "0,0015 mm"
+      ],
+      "correta": "B",
+      "explicacao": "Como 1 metro possui 1.000 milímetros, multiplicamos 1,5 por 1.000, o que resulta em 1.500 mm. Quem dividiu por 1.000 encontrou valores menores como 0,0015 ou 0,015, e quem errou a vírgula achou 150 ou 15.000.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "grandezas de base",
+      "enunciado": "Identifique a alternativa que relaciona corretamente uma grandeza física com sua respectiva unidade de base oficial do SI:",
+      "alternativas": [
+        "Temperatura - grau Celsius",
+        "Massa - grama",
+        "Quantidade de substância - quilograma",
+        "Corrente elétrica - ampère",
+        "Intensidade luminosa - lúmen"
+      ],
+      "correta": "D",
+      "explicacao": "A corrente elétrica tem como unidade de base oficial o ampère (A). Quantidade de substância usa o mol (e não quilograma). Temperatura usa o kelvin (e não grau Celsius). Intensidade luminosa usa a candela (e não lúmen, que é derivada). Massa usa o quilograma (e não grama).",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "prefixos do si",
+      "enunciado": "Em um projeto elétrico predial, a energia consumida é medida em megajoules (MJ). Sabendo que o prefixo mega (M) equivale a 10⁶, como se escreve 4.500.000 J usando esse prefixo?",
+      "alternativas": [
+        "4.500 kJ",
+        "45 MJ",
+        "4,5 MJ",
+        "0,45 MJ",
+        "4.500 mJ"
+      ],
+      "correta": "C",
+      "explicacao": "Para transformar joules em megajoules, dividimos o valor por 1.000.000 (ou movemos a vírgula seis casas para a esquerda), obtendo 4,5 MJ. Escrever 4.500 kJ confunde mega com quilo, e escrever 4.500 mJ confunde mega com mili.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "sistema internacional de unidades",
+      "enunciado": "Sobre as unidades tradicionais que NÃO pertencem ao SI mas são muito usadas no cotidiano e na engenharia, assinale a afirmação correta:",
+      "alternativas": [
+        "O litro é a unidade oficial do SI para volume, substituindo o metro cúbico.",
+        "A tonelada é uma unidade de base do SI para medir grandes massas em obras.",
+        "O grau Celsius é a unidade de base do SI para temperatura termodinâmica.",
+        "O quilômetro por hora é a unidade oficial do SI para velocidade de veículos.",
+        "A hora e o minuto são unidades de tempo muito usadas, mas a unidade oficial de base do SI é o segundo."
+      ],
+      "correta": "E",
+      "explicacao": "A unidade oficial de tempo no SI é o segundo, embora hora e minuto continuem sendo aceitos no dia a dia. Litro não é unidade de base do SI (é o metro cúbico), tonelada não é base (é o quilograma), grau Celsius não é base (é o kelvin) e km/h não é do SI (é m/s).",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "prefixos do si",
+      "enunciado": "Um terreno plano tem largura de 12.000 mm. Qual é a medida correta desse comprimento expressa em metros e sem o prefixo mili?",
+      "alternativas": [
+        "1.200 m",
+        "1,2 m",
+        "120 m",
+        "12 m",
+        "0,12 m"
+      ],
+      "correta": "D",
+      "explicacao": "Para converter de milímetros para metros, divide-se o valor por 1.000. Dividindo 12.000 por 1.000, obtém-se 12 m. Deslizes na contagem dos zeros levam aos valores 1,2 m ou 120 m.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "grandezas derivadas",
+      "enunciado": "A força é uma grandeza derivada no SI cuja unidade é o newton (N). Sabendo que o newton equivale à combinação kg·m/s², qual das seguintes análises dimensionais está correta para a força?",
+      "alternativas": [
+        "Massa dividida pelo volume",
+        "Massa multiplicada por comprimento e dividida pelo quadrado do tempo",
+        "Massa multiplicada por comprimento e dividida pelo tempo",
+        "Comprimento dividido pelo quadrado do tempo",
+        "Massa multiplicada pela velocidade"
+      ],
+      "correta": "B",
+      "explicacao": "A unidade kg·m/s² indica que a força é formada por massa (kg, associada ao quilograma), comprimento (m, associado ao metro) e o inverso do quadrado do tempo (s⁻², associado ao segundo ao quadrado). As outras opções descrevem outras grandezas como velocidade, densidade ou quantidade de movimento.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "prefixos do si",
+      "enunciado": "Uma barra de metal tem comprimento de 0,0035 m. Usando um prefixo adequado do SI para evitar zeros desnecessários, como podemos escrever essa medida?",
+      "alternativas": [
+        "3,5 mm",
+        "3,5 km",
+        "0,35 cm",
+        "35 mm",
+        "35 cm"
+      ],
+      "correta": "A",
+      "explicacao": "Multiplicando 0,0035 m por 1.000, obtemos 3,5 milímetros (3,5 mm), pois o prefixo mili vale 0,001. A alternativa 35 mm representaria 0,035 m, e 35 cm representaria 0,35 m.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "grandezas derivadas",
+      "enunciado": "Em um canteiro de obras, projeta-se um reservatório cúbico de água com 3 m de aresta interna. Sabendo que 1 m³ equivale a 1.000 litros (L), qual é a capacidade total de armazenamento desse reservatório expressa em litros?",
+      "alternativas": [
+        "9.000 L",
+        "270.000 L",
+        "2.700 L",
+        "3.000 L",
+        "27.000 L"
+      ],
+      "correta": "E",
+      "explicacao": "Primeiro calcula-se o volume em unidades do SI: V = 3 m vezes 3 m vezes 3 m = 27 m³. Como 1 m³ corresponde a 1.000 litros, multiplica-se 27 por 1.000, resultando em 27.000 L. Errar o cálculo do cubo (fazendo 3 vezes 3 = 9) leva a 9.000 L, e esquecer a potência cúbica leva a 2.700 L.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "prefixos do si",
+      "enunciado": "Uma empreiteira analisa duas ofertas de cabos de aço. O cabo A tem diâmetro de 1.200 micrômetros (µm) e o cabo B tem diâmetro de 0,0014 m. Sabendo que o prefixo micro (µ) vale 10⁻⁶, qual dos dois cabos possui o maior diâmetro e qual é a diferença entre eles em metros?",
+      "alternativas": [
+        "O cabo B é maior; a diferença é de 0,0002 m",
+        "O cabo A é maior; a diferença é de 0,0002 m",
+        "Eles têm exatamente o mesmo diâmetro",
+        "O cabo A é maior; a diferença é de 0,2 m",
+        "O cabo B é maior; a diferença é de 0,0010 m"
+      ],
+      "correta": "A",
+      "explicacao": "Convertendo o cabo A para metros: 1.200 µm = 1.200 vezes 10⁻⁶ m = 0,0012 m. O cabo B mede 0,0014 m. Comparando os dois, 0,0014 m é maior que 0,0012 m (logo, o cabo B é maior). A diferença é 0,0014 - 0,0012 = 0,0002 m. Errar a conversão do micrômetro leva a conclusões falsas.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "sistema internacional de unidades",
+      "enunciado": "Um engenheiro civil está redigindo um contrato internacional e precisa verificar a conformidade de quatro especificações escritas por sua equipe junior. Qual das especificações abaixo desrespeita completamente as normas do SI?",
+      "alternativas": [
+        "Uma viga com 6,2 m de comprimento",
+        "Um intervalo de tempo de 45 seg.",
+        "Um painel elétrico de 400 kW",
+        "Uma massa de concreto de 2,5 toneladas (2,5 t)",
+        "Uma temperatura de 300 K"
+      ],
+      "correta": "B",
+      "explicacao": "A especificação de tempo utiliza 'seg.', que inclui um ponto final e abreviação incorreta. No SI, o símbolo correto para segundo é apenas 's', sem ponto. As demais opções (m, kW, t como unidade fora do SI aceita no comércio, e K) estão escritas corretamente dentro de seus contextos.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "grandezas derivadas",
+      "enunciado": "Um bloco prismático de concreto tem área da base igual a 0,8 m² e altura de 50 cm. Sabendo que a massa específica do concreto é de 2.500 kg/m³, qual é a massa total desse bloco no SI?",
+      "alternativas": [
+        "100.000 kg",
+        "2.000 kg",
+        "100 kg",
+        "1.000 kg",
+        "10.000 kg"
+      ],
+      "correta": "D",
+      "explicacao": "Primeiro convertemos a altura para metros: 50 cm = 0,5 m. Calculamos o volume multiplicando a área da base pela altura: V = 0,8 m² vezes 0,5 m = 0,4 m³. Em seguida, multiplicamos o volume pela massa específica para achar a massa: M = V vezes densidade = 0,4 m³ vezes 2.500 kg/m³ = 1.000 kg. Quem esqueceu de converter cm para metros usou 50 em vez de 0,5 e encontrou 100.000 kg.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "prefixos do si",
+      "enunciado": "Em um levantamento topográfico, três trechos de uma rodovia foram medidos com diferentes unidades: o trecho 1 mede 4.500 m; o trecho 2 mede 3,2 km; e o trecho 3 mede 1.800.000 mm. Qual é a soma total dos comprimentos desses três trechos expressa em quilômetros (km)?",
+      "alternativas": [
+        "7,9 km",
+        "9.500 km",
+        "9,5 km",
+        "95 km",
+        "0,95 km"
+      ],
+      "correta": "C",
+      "explicacao": "Convertendo cada trecho para quilômetros: trecho 1 (4.500 m = 4,5 km); trecho 2 (3,2 km já está em quilômetros); trecho 3 (1.800.000 mm = 1.800 m = 1,8 km). Somando todos: 4,5 + 3,2 + 1,8 = 9,5 km. Erros na conversão de milímetros ou metros levam a resultados totalmente incorretos como 7,9 ou 95 km.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "grandezas de base",
+      "enunciado": "Uma questão conceitual de laboratório exige identificar qual das seguintes grandezas NÃO é uma grandeza de base do Sistema Internacional, mas sim uma grandeza derivada que depende de outras:",
+      "alternativas": [
+        "Massa",
+        "Temperatura termodinâmica",
+        "Tempo",
+        "Corrente elétrica",
+        "Força"
+      ],
+      "correta": "E",
+      "explicacao": "A força é uma grandeza derivada (medida em newtons, que equivalem a kg·m/s²). Massa, temperatura termodinâmica, tempo e corrente elétrica fazem parte estritamente do grupo das sete grandezas de base do SI.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "prefixos do si",
+      "enunciado": "Um chip eletrônico opera com uma corrente de 450 µA (micrômetros de ampère, ou melhor, microampères). Qual é o valor dessa corrente expresso em ampères (A) em notação padrão?",
+      "alternativas": [
+        "0,000045 A",
+        "0,00045 A",
+        "450.000 A",
+        "0,045 A",
+        "0,45 A"
+      ],
+      "correta": "B",
+      "explicacao": "O prefixo micro (µ) vale 10⁻⁶, o que significa dividir por 1.000.000 (ou mover a vírgula seis casas para a esquerda). Logo, 450 µA = 450 vezes 10⁻⁶ A = 0,00045 A. Errar a quantidade de casas decimais ao dividir por um milhão leva a 0,045 ou 0,000045.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "grandezas derivadas",
+      "enunciado": "Um reservatório cilíndrico de água possui raio da base igual a 2 m e altura de 3 m. Utilizando a fórmula do volume do cilindro ($V = \\pi \\times r^2 \\times h$) e adotando $\\pi \\approx 3{,}14$, qual é o volume desse reservatório em metros cúbicos e qual é a unidade derivada correspondente?",
+      "alternativas": [
+        "12,56 m³; unidade de volume",
+        "37,68 m²; unidade de área",
+        "37,68 m³; unidade de volume",
+        "18,84 m³; unidade de volume",
+        "18,84 m²; unidade de área"
+      ],
+      "correta": "C",
+      "explicacao": "Calculando o volume: V = 3,14 vezes (2)² vezes 3 = 3,14 vezes 4 vezes 3 = 3,14 vezes 12 = 37,68 m³. Como se trata de um volume espacial (três dimensões de comprimento multiplicadas), a unidade derivada correta é o metro cúbico (m³). A alternativa 37,68 m² usa unidade de área incorretamente, e 18,84 surge de esquecer de elevar o raio ao quadrado.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "sistema internacional de unidades",
+      "enunciado": "Analise as seguintes proposições sobre as regras de escrita e os conceitos do Sistema Internacional (SI): I. Os símbolos das unidades nunca devem ser seguidos de ponto final, exceto no fim de frases; II. O quilograma é a única grandeza de base do SI cujo nome já inclui um prefixo; III. Símbolos de unidades derivadas que homenageiam cientistas devem iniciar com letra minúscula. Quais estão corretas?",
+      "alternativas": [
+        "Apenas II e III",
+        "Apenas I e III",
+        "I, II e III",
+        "Apenas I e II",
+        "Apenas I"
+      ],
+      "correta": "D",
+      "explicacao": "A proposição I está correta (o ponto só ocorre no fim da frase). A proposição II está correta (o quilograma traz o prefixo quilo). A proposição III está FALSA porque símbolos derivados que homenageiam cientistas (como N de newton ou Pa de pascal) usam letra MAIÚSCULA. Portanto, apenas I e II estão corretas.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "prefixos do si",
+      "enunciado": "Uma linha de transmissão elétrica transfere uma potência de 1,2 GW (gigawatts). Sabendo que o prefixo giga (G) vale 10⁹, qual é o valor dessa potência escrito em watts (W) sem prefixo?",
+      "alternativas": [
+        "1.200.000.000 W",
+        "12.000.000.000 W",
+        "0,0000012 W",
+        "1.200.000 W",
+        "1.200 W"
+      ],
+      "correta": "A",
+      "explicacao": "O prefixo giga (G) representa um bilhão (10⁹). Multiplicando 1,2 por 1.000.000.000, deslocamos a vírgula nove casas para a direita, obtendo 1.200.000.000 W (um bilhão e duzentos milhões de watts). Confundir giga com mega leva a 1.200.000 W.",
+      "fonte": "gemini"
+    }
+  ]
+}

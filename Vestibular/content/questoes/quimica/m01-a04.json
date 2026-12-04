@@ -1,8 +1,452 @@
 {
   "aula": "quimica-m01-a04",
   "questoes": [
-    { "dificuldade": "facil", "assunto": "substâncias simples e compostas", "enunciado": "Qual das opções é uma substância **composta**?", "alternativas": ["$\\mathrm{O_2}$", "$\\mathrm{H_2O}$", "$\\mathrm{N_2}$", "$\\mathrm{Fe}$", "$\\mathrm{O_3}$"], "correta": "B", "explicacao": "Substância composta é formada por **mais de um elemento**. A água tem hidrogênio e oxigênio. As outras têm um elemento só (substâncias simples)." },
-    { "dificuldade": "medio", "assunto": "misturas homogêneas e heterogêneas", "enunciado": "Água e óleo formam uma mistura:", "alternativas": ["Homogênea, com 1 fase", "Heterogênea, com 2 fases", "Homogênea, com 2 fases", "Heterogênea, com 1 fase", "Que é uma substância pura"], "correta": "B", "explicacao": "Óleo e água não se misturam: dá para ver duas camadas, ou seja, **duas fases**. Mistura com mais de uma fase é heterogênea." },
-    { "dificuldade": "dificil", "assunto": "misturas homogêneas e heterogêneas", "enunciado": "O concreto fresco (cimento, areia, brita e água) é melhor classificado como:", "alternativas": ["Substância composta", "Mistura homogênea", "Mistura heterogênea", "Substância simples", "Solução verdadeira"], "correta": "C", "explicacao": "Dá para distinguir a brita e os grãos de areia a olho nu: há várias fases. É uma **mistura heterogênea**, por isso precisa ser bem misturado e vibrado para ficar uniforme na obra." }
+    {
+      "dificuldade": "facil",
+      "assunto": "substâncias simples e compostas",
+      "enunciado": "Qual das opções é uma substância **composta**?",
+      "alternativas": [
+        "$\\mathrm{O_2}$",
+        "$\\mathrm{H_2O}$",
+        "$\\mathrm{N_2}$",
+        "$\\mathrm{Fe}$",
+        "$\\mathrm{O_3}$"
+      ],
+      "correta": "B",
+      "explicacao": "Substância composta é formada por **mais de um elemento**. A água tem hidrogênio e oxigênio. As outras têm um elemento só (substâncias simples)."
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "misturas homogêneas e heterogêneas",
+      "enunciado": "Água e óleo formam uma mistura:",
+      "alternativas": [
+        "Homogênea, com 1 fase",
+        "Heterogênea, com 2 fases",
+        "Homogênea, com 2 fases",
+        "Heterogênea, com 1 fase",
+        "Que é uma substância pura"
+      ],
+      "correta": "B",
+      "explicacao": "Óleo e água não se misturam: dá para ver duas camadas, ou seja, **duas fases**. Mistura com mais de uma fase é heterogênea."
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "misturas homogêneas e heterogêneas",
+      "enunciado": "O concreto fresco (cimento, areia, brita e água) é melhor classificado como:",
+      "alternativas": [
+        "Substância composta",
+        "Mistura homogênea",
+        "Mistura heterogênea",
+        "Substância simples",
+        "Solução verdadeira"
+      ],
+      "correta": "C",
+      "explicacao": "Dá para distinguir a brita e os grãos de areia a olho nu: há várias fases. É uma **mistura heterogênea**, por isso precisa ser bem misturado e vibrado para ficar uniforme na obra."
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "substâncias simples e compostas",
+      "enunciado": "Qual das seguintes opções apresenta exclusivamente uma substância simples?",
+      "alternativas": [
+        "Gás oxigênio",
+        "Água destilada",
+        "Glicose",
+        "Sal de cozinha",
+        "Dióxido de carbono"
+      ],
+      "correta": "A",
+      "explicacao": "O gás oxigênio é formado por apenas um tipo de elemento químico, logo é uma substância simples. Água, sal de cozinha, dióxido de carbono e glicose são formados por mais de um elemento químico, sendo substâncias compostas.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "substâncias simples e compostas",
+      "enunciado": "Uma substância pura composta caracteriza-se por:",
+      "alternativas": [
+        "Conter apenas átomos de um único elemento químico",
+        "Ser sempre encontrada no estado gasoso",
+        "Possuir pontos de fusão variáveis",
+        "Apresentar mais de uma fase visível",
+        "Conter átomos de dois ou mais elementos químicos diferentes"
+      ],
+      "correta": "E",
+      "explicacao": "Substâncias compostas são formadas por átomos de dois ou mais elementos químicos diferentes em proporção fixa. A opção que fala em um único elemento define substância simples. Pontos variáveis são típicos de misturas.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "misturas homogêneas e heterogêneas",
+      "enunciado": "Um sistema que apresenta uma única fase visual, sendo considerado uma solução, é classificado como:",
+      "alternativas": [
+        "Substância simples",
+        "Sistema trifásico",
+        "Mistura heterogênea",
+        "Mistura homogênea",
+        "Substância composta"
+      ],
+      "correta": "D",
+      "explicacao": "Uma mistura que apresenta apenas uma fase, com aspecto uniforme, é uma mistura homogênea, também chamada de solução. Misturas heterogêneas possuem duas ou mais fases.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "misturas homogêneas e heterogêneas",
+      "enunciado": "O ar atmosférico livre de impurezas sólidas é um exemplo de:",
+      "alternativas": [
+        "Substância composta",
+        "Sistema trifásico",
+        "Mistura heterogênea",
+        "Substância simples",
+        "Mistura homogênea"
+      ],
+      "correta": "E",
+      "explicacao": "Toda mistura de gases forma sempre uma única fase, sendo classificada como uma mistura homogênea. O ar contém nitrogênio, oxigênio, argônio e outros gases perfeitamente misturados.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "substâncias simples e compostas",
+      "enunciado": "Assinale a alternativa que traz apenas exemplos de substâncias compostas.",
+      "alternativas": [
+        "Água e dióxido de carbono",
+        "Gás ozônio e cobre",
+        "Prata e ouro puro",
+        "Ferro e gás oxigênio",
+        "Nitrogênio gasoso e hélio"
+      ],
+      "correta": "A",
+      "explicacao": "Água e dióxido de carbono são formados por mais de um elemento químico, sendo compostos. As outras alternativas contêm elementos puros que formam substâncias simples.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "misturas homogêneas e heterogêneas",
+      "enunciado": "Qual dos seguintes materiais do dia a dia da construção civil é classificado como uma mistura heterogênea?",
+      "alternativas": [
+        "Água mineral filtrada",
+        "Latão polido",
+        "Barra de aço comum",
+        "Concreto fresco",
+        "Ar atmosférico"
+      ],
+      "correta": "D",
+      "explicacao": "O concreto fresco é formado por cimento, areia, brita e água, apresentando várias partes visíveis e distintas, logo é heterogêneo. Aço, latão e água filtrada são misturas homogêneas.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "substâncias simples e compostas",
+      "enunciado": "O gás ozônio ($O_3$) e o gás oxigênio ($O_2$) são formados unicamente por átomos do elemento oxigênio. Portanto, eles são classificados como:",
+      "alternativas": [
+        "Soluções gasosas",
+        "Misturas homogêneas",
+        "Substâncias simples",
+        "Misturas heterogêneas",
+        "Substâncias compostas"
+      ],
+      "correta": "C",
+      "explicacao": "Como contêm átomos de apenas um elemento químico, são substâncias simples. O fato de terem fórmulas diferentes é o fenômeno da alotropia, mas ambos continuam sendo substâncias simples.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "misturas homogêneas e heterogêneas",
+      "enunciado": "Em um laboratório, um estudante mistura água destilada e sal de cozinha até que todo o sal se dissolva completamente, obtendo um líquido límpido. Esse sistema é:",
+      "alternativas": [
+        "Um sistema heterogêneo trifásico",
+        "Uma mistura homogênea monofásica",
+        "Uma mistura heterogênea bifásica",
+        "Uma substância pura composta",
+        "Uma substância simples"
+      ],
+      "correta": "B",
+      "explicacao": "A dissolução completa do sal na água gera um sistema uniforme com apenas uma fase, que é uma mistura homogênea ou solução. Não é substância pura porque envolve dois componentes diferentes.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "substâncias simples e compostas",
+      "enunciado": "O cloreto de sódio ($NaCl$), conhecido como sal de cozinha, é formado pelos elementos sódio e cloro. Ele é uma:",
+      "alternativas": [
+        "Solução aquosa",
+        "Mistura homogênea",
+        "Substância composta",
+        "Mistura heterogênea",
+        "Substância simples"
+      ],
+      "correta": "C",
+      "explicacao": "Por ser constituído por dois elementos químicos diferentes ($Na$ e $Cl$), o cloreto de sódio é classificado como substância composta.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "misturas homogêneas e heterogêneas",
+      "enunciado": "Um sistema fechado é preparado misturando-se 100 mL de água, cubos de gelo, 50 g de areia e uma pequena porção de sal de cozinha totalmente dissolvido na água líquida. Quantos componentes e quantas fases existem nesse sistema, respectivamente?",
+      "alternativas": [
+        "3 componentes e 4 fases",
+        "4 componentes e 2 fases",
+        "2 componentes e 2 fases",
+        "3 componentes e 3 fases",
+        "4 componentes e 3 fases"
+      ],
+      "correta": "D",
+      "explicacao": "Os componentes são as substâncias puras: água (que engloba a líquida e o gelo), sal e areia (total de 3 componentes). As fases são as partes visíveis: gelo (fase sólida 1), solução aquosa de sal (fase líquida 2) e areia (fase sólida 3), totalizando 3 fases. O erro comum é somar água e gelo como componentes separados.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "misturas homogêneas e heterogêneas",
+      "enunciado": "Um engenheiro civil analisa uma amostra de solo úmido e observa que ela é formada por pedregulhos sólidos, água líquida infiltrada e bolhas de ar retidas entre os grãos. Considerando o solo, a água e o ar, o sistema apresenta quantas fases?",
+      "alternativas": [
+        "3 fases",
+        "5 fases",
+        "4 fases",
+        "2 fases",
+        "1 fase"
+      ],
+      "correta": "A",
+      "explicacao": "O sistema apresenta três fases físicas distintas: a fase sólida (pedregulhos/partículas de solo), a fase líquida (água) e a fase gasosa (ar). Misturas de gases formam uma fase única, e os sólidos formam outra.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "substâncias simples e compostas",
+      "enunciado": "Durante uma aula prática, um estudante aquece uma amostra desconhecida e percebe que ela sofre fusão e ebulição a temperaturas estritamente constantes. Em seguida, ele realiza uma análise elementar e descobre que a amostra é formada por dois elementos químicos diferentes unidos quimicamente. Essa amostra é:",
+      "alternativas": [
+        "Uma substância simples",
+        "Uma mistura homogênea",
+        "Uma mistura heterogênea",
+        "Uma solução gasosa",
+        "Uma substância composta"
+      ],
+      "correta": "E",
+      "explicacao": "O fato de ter temperaturas de mudança de estado constantes indica que é uma substância pura. Como é formada por dois elementos químicos diferentes, trata-se de uma substância composta.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "misturas homogêneas e heterogêneas",
+      "enunciado": "Um recipiente contém uma mistura trifásica formada por água, óleo de soja e cubos de gelo. Sabendo que o gelo é menos denso que a água líquida e mais denso que o óleo, qual é a disposição correta das camadas de cima para baixo?",
+      "alternativas": [
+        "Gelo, água e óleo",
+        "Óleo, água e gelo",
+        "Gelo, óleo e água",
+        "Óleo, gelo e água",
+        "Água, gelo e óleo"
+      ],
+      "correta": "D",
+      "explicacao": "O óleo é o menos denso e flutua sobre tudo (fica na camada superior). O gelo flutua na água, mas afunda no óleo, ficando no meio. A água é a mais densa e fica no fundo. Portanto, de cima para baixo: óleo, gelo e água.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "misturas homogêneas e heterogêneas",
+      "enunciado": "Deseja-se classificar um sistema formado por gasolina comercial, água e sal de cozinha dissolvido apenas na fase aquosa. Sabendo que a gasolina é insolúvel em água, o sistema apresenta:",
+      "alternativas": [
+        "2 fases e 3 componentes",
+        "1 fase e 2 componentes",
+        "3 fases e 3 componentes",
+        "2 fases e 2 componentes",
+        "3 fases e 4 componentes"
+      ],
+      "correta": "A",
+      "explicacao": "Os componentes são três: gasolina, água e sal. As fases são duas: a fase superior de gasolina e a fase inferior de água com sal dissolvido (mistura homogênea). O erro comum é achar que o sal forma uma fase separada no fundo.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "substâncias simples e compostas",
+      "enunciado": "Considere as seguintes espécies químicas: $N_2$ (gás nitrogênio), $H_2O$ (água), $Fe$ (ferro), $CO_2$ (dióxido de carbono) e $O_3$ (ozônio). O número de substâncias simples e o número de substâncias compostas presentes nessa lista são, respectivamente:",
+      "alternativas": [
+        "2 simples e 3 compostas",
+        "1 simples e 4 compostas",
+        "3 simples e 2 compostas",
+        "4 simples e 1 composta",
+        "Todas são compostas"
+      ],
+      "correta": "C",
+      "explicacao": "As substâncias simples formadas por um único elemento são $N_2$, $Fe$ e $O_3$ (total de 3). As substâncias compostas formadas por mais de um elemento são $H_2O$ e $CO_2$ (total de 2).",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "misturas homogêneas e heterogêneas",
+      "enunciado": "Um técnico de laboratório recebe um líquido límpido e incolor para análise. Ao realizar um aquecimento controlado, ele percebe que a temperatura de ebulição começa em $98$ °C e vai subindo gradativamente até $102$ °C. Com base nisso, o técnico conclui corretamente que o material analisado é:",
+      "alternativas": [
+        "Um elemento químico isolado",
+        "Uma mistura homogênea",
+        "Uma mistura heterogênea",
+        "Uma substância pura composta",
+        "Uma substância pura simples"
+      ],
+      "correta": "B",
+      "explicacao": "Como a temperatura de ebulição não é constante (varia em uma faixa), o material não é uma substância pura. Como ele é um líquido límpido de aspecto uniforme (uma solução), trata-se de uma mistura homogênea.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "misturas homogêneas e heterogêneas",
+      "enunciado": "Em um canteiro de obras, um recipiente armazena uma emulsão asfáltica líquida homogênea. Se adicionarmos brita e areia a esse recipiente e agitarmos bem, o sistema final resultante será classificado como:",
+      "alternativas": [
+        "Uma mistura homogênea",
+        "Uma solução líquida",
+        "Uma substância composta",
+        "Um sistema monofásico",
+        "Uma mistura heterogênea"
+      ],
+      "correta": "E",
+      "explicacao": "Ao adicionar brita e areia (sólidos insolúveis) à emulsão, o sistema deixa de ser uniforme e passa a apresentar múltiplas fases visíveis, tornando-se uma mistura heterogênea.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "substâncias simples e compostas",
+      "enunciado": "Assinale a alternativa cuja associação entre a fórmula química e a classificação da substância está incorreta.",
+      "alternativas": [
+        "$O_2$ - Substância simples",
+        "$CO$ - Substância composta",
+        "$NaCl$ - Substância composta",
+        "$H_2SO_4$ - Substância simples",
+        "$Fe$ - Substância simples"
+      ],
+      "correta": "D",
+      "explicacao": "O ácido sulfúrico ($H_2SO_4$) é formado por hidrogênio, enxofre e oxigênio, logo é uma substância composta, e não simples como afirma a alternativa incorreta. As demais associações estão corretas.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "misturas homogêneas e heterogêneas",
+      "enunciado": "Um frasco de vidro hermético contém nitrogênio gasoso, oxigênio gasoso, uma pastilha de sódio metálico sólido, água líquida pura e uma camada de óleo vegetal imiscível na superfície da água. Quantas fases e quantos componentes formam este sistema?",
+      "alternativas": [
+        "3 fases e 5 componentes",
+        "4 fases e 5 componentes",
+        "4 fases e 4 componentes",
+        "5 fases e 5 componentes",
+        "5 fases e 4 componentes"
+      ],
+      "correta": "B",
+      "explicacao": "Componentes (5): Nitrogênio, oxigênio, sódio, água e óleo. Fases (4): Mistura gasosa (nitrogênio + oxigênio formam 1 fase), óleo vegetal (fase líquida 1), água líquida (fase líquida 2) e sódio metálico (fase sólida). Total de 4 fases e 5 componentes.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "substâncias simples e compostas",
+      "enunciado": "Um estudante recolheu três amostras materiais distintas em um canteiro de obras:\n- Amostra 1: Fios de cobre puro usados em instalações elétricas.\n- Amostra 2: Gás carbônico liberado pela queima de combustíveis.\n- Amostra 3: Um frasco contendo uma liga metálica de latão (cobre e zinco) em fase única.\nAssinale a opção que classifica corretamente a natureza de cada amostra na ordem em que aparecem.",
+      "alternativas": [
+        "Composta, Simples, Mistura heterogênea",
+        "Simples, Composta, Mistura heterogênea",
+        "Composta, Composta, Mistura heterogênea",
+        "Simples, Simples, Mistura homogênea",
+        "Simples, Composta, Mistura homogênea"
+      ],
+      "correta": "E",
+      "explicacao": "Fios de cobre ($Cu$) são formados por um único elemento, logo são substância simples. Gás carbônico ($CO_2$) é formado por carbono e oxigênio, sendo substância composta. A liga de latão é uma solução sólida de fase única, classificada como mistura homogênea.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "substâncias simples e compostas",
+      "enunciado": "Analise as seguintes afirmações sobre a classificação da matéria:\nI. O gás hidrogênio ($H_2$) e o diamante (forma cristalina do carbono puro) são exemplos de substâncias simples.\nII. A água oxigenada comercial (solução aquosa de peróxido de hidrogênio) é uma substância pura composta.\nIII. Ligas metálicas como o latão são misturas homogêneas, embora sejam formadas por metais.\nEstão corretas:",
+      "alternativas": [
+        "Apenas I e III",
+        "I, II e III",
+        "Apenas I e II",
+        "Apenas I",
+        "Apenas II e III"
+      ],
+      "correta": "A",
+      "explicacao": "A afirmação I é verdadeira ($H_2$ e diamante são formas de elementos puros). A afirmação II é falsa, pois a água oxigenada comercial é uma solução (mistura homogênea de água e peróxido de hidrogênio). A afirmação III é verdadeira (ligas metálicas são misturas homogêneas ou soluções sólidas).",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "misturas homogêneas e heterogêneas",
+      "enunciado": "Um técnico misturou 200 mL de água destilada, 50 mL de etanol e 10 g de cloreto de sódio em um béquer, agitando até completa dissolução. Em seguida, adicionou 50 mL de benzeno (líquido insolúvel em água e em soluções salinas aquosas). O sistema final obtido apresenta quantas fases e quantos componentes, respectivamente?",
+      "alternativas": [
+        "1 fase e 3 componentes",
+        "3 fases e 4 componentes",
+        "2 fases e 4 componentes",
+        "2 fases e 5 componentes",
+        "2 fases e 3 componentes"
+      ],
+      "correta": "C",
+      "explicacao": "Os componentes são quatro: água, etanol, cloreto de sódio e benzeno. Quanto às fases: a água, o etanol e o sal dissolvido misturam-se totalmente formando uma única fase líquida. O benzeno não se mistura e forma uma segunda fase líquida. Portanto, o sistema tem 2 fases e 4 componentes.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "misturas homogêneas e heterogêneas",
+      "enunciado": "Um sistema heterogêneo é formado por três recipientes interligados contendo, no total: água líquida, cubos de gelo, vapor de água, sal totalmente dissolvido na porção líquida e uma camada de óleo na superfície. Sabendo que o sistema está em equilíbrio térmico, o número total de fases e de componentes químicos distintos é:",
+      "alternativas": [
+        "4 fases e 4 componentes",
+        "5 fases e 4 componentes",
+        "4 fases e 3 componentes",
+        "3 fases e 3 componentes",
+        "5 fases e 3 componentes"
+      ],
+      "correta": "C",
+      "explicacao": "Componentes químicos (3): Água (presente como vapor, líquido e gelo), Sal e Óleo. Fases (4): Vapor de água (gás), Gelo (sólido), Água líquida com sal dissolvido (líquido 1) e Óleo (líquido 2). Portanto, são 4 fases e 3 componentes.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "substâncias simples e compostas",
+      "enunciado": "Uma substância pura X, ao ser submetida a uma decomposição térmica rigorosa em laboratório, gera duas novas substâncias, Y e Z. Sabe-se que Y é formada por átomos de um único elemento químico e Z é formada por dois elementos químicos diferentes. Com base nessas informações, é correto afirmar que:",
+      "alternativas": [
+        "X é uma substância simples",
+        "Y é uma substância composta",
+        "Z é uma substância simples",
+        "X é uma substância composta",
+        "X é uma mistura homogênea"
+      ],
+      "correta": "D",
+      "explicacao": "Como a substância X pôde ser decomposta em outras substâncias por meio de um processo químico, ela é obrigatoriamente uma substância composta. Y é simples (um único elemento) e Z é composta (dois elementos).",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "misturas homogêneas e heterogêneas",
+      "enunciado": "Um pesquisador mistura 100 mL de água, 50 mL de álcool etílico, 20 g de açúcar refinado e uma porção de areia. Após forte agitação e repouso, o sistema estabiliza. O número de fases e o número de componentes químicos presentes no sistema são, respectivamente:",
+      "alternativas": [
+        "2 fases e 4 componentes",
+        "1 fase e 4 componentes",
+        "3 fases e 4 componentes",
+        "3 fases e 3 componentes",
+        "2 fases e 3 componentes"
+      ],
+      "correta": "A",
+      "explicacao": "Componentes (4): Água, álcool, açúcar e areia. Fases (2): Água, álcool e açúcar misturam-se completamente formando uma única fase líquida homogênea. A areia não se dissolve e forma uma segunda fase sólida no fundo. Total de 2 fases e 4 componentes.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "substâncias simples e compostas",
+      "enunciado": "Em um laboratório de engenharia civil, um pesquisador analisa quatro amostras materiais puras para testes de durabilidade: I. Gás nitrogênio ($N_2$); II. Diamante, que é uma forma cristalina do elemento carbono ($C$); III. Óxido de silício ($SiO_2$), principal componente da areia; IV. Gás ozônio ($O_3$). Assinale a alternativa que classifica corretamente cada uma das quatro amostras quanto à sua natureza química.",
+      "alternativas": [
+        "I é substância simples, II é substância composta, III é substância simples e IV é substância composta.",
+        "I é substância simples, II é substância simples, III é substância composta e IV é substância simples.",
+        "I é substância composta, II é substância composta, III é substância simples e IV é substância composta.",
+        "I e II são substâncias compostas, enquanto III e IV são substâncias simples.",
+        "I é substância composta, II é substância simples, III é substância composta e IV é substância simples."
+      ],
+      "correta": "B",
+      "explicacao": "Uma substância simples é formada por átomos de um único elemento químico, enquanto a substância composta é formada por dois ou mais elementos diferentes. Analisando as amostras: o gás nitrogênio ($N_2$) possui apenas átomos do elemento nitrogênio, logo é simples. O diamante é formado exclusivamente por átomos de carbono ($C$), sendo uma substância simples. O óxido de silício ($SiO_2$) contém silício e oxigênio, sendo uma substância composta. O gás ozônio ($O_3$) possui apenas átomos de oxigênio, sendo simples. Erros comuns ocorrem ao confundir o número de átomos na molécula com o número de elementos químicos, achando que qualquer fórmula com subscrito maior que um seria composta.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "misturas homogêneas e heterogêneas",
+      "enunciado": "Para a execução de uma fundação especial, um engenheiro analisa o comportamento térmico de três amostras materiais distintas durante o aquecimento sob pressão atmosférica constante: a Amostra A apresenta ponto de fusão e ponto de ebulição rigorosamente constantes ao longo de toda a mudança de estado; a Amostra B apresenta uma faixa de fusão com temperatura variável, mas é formada por uma única fase líquida límpida em temperatura ambiente; a Amostra C apresenta três fases visíveis distintas e pontos de fusão e ebulição variáveis. Com base nesses dados, assinale a alternativa que classifica corretamente a natureza físico-química de cada amostra.",
+      "alternativas": [
+        "A é mistura homogênea, B é substância pura e C é mistura heterogênea.",
+        "A, B e C são todas classificadas como misturas heterogêneas.",
+        "A é mistura heterogênea, B é substância pura e C é mistura homogênea.",
+        "A é substância pura, B é mistura heterogênea e C é mistura homogênea.",
+        "A é substância pura, B é mistura homogênea e C é mistura heterogênea."
+      ],
+      "correta": "E",
+      "explicacao": "Substâncias puras possuem temperaturas de fusão e ebulição constantes, o que caracteriza a Amostra A. Misturas homogêneas (soluções) apresentam apenas uma fase visual, mas suas temperaturas de mudança de estado variam em faixas, o que corresponde à Amostra B. Misturas heterogêneas apresentam duas ou mais fases e também possuem temperaturas variáveis na fusão e ebulição, o que define a Amostra C. Erros comuns surgem ao inverter os comportamentos térmicos das substâncias puras e das misturas, ou ao achar que uma solução líquida límpida seja uma substância pura sem verificar a constância térmica.",
+      "fonte": "gemini"
+    }
   ]
 }

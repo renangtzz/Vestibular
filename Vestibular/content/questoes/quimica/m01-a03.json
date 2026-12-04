@@ -1,8 +1,452 @@
 {
   "aula": "quimica-m01-a03",
   "questoes": [
-    { "dificuldade": "facil", "assunto": "mudanças de estado", "enunciado": "A passagem do estado sólido para o líquido chama-se:", "alternativas": ["Fusão", "Solidificação", "Vaporização", "Condensação", "Sublimação"], "correta": "A", "explicacao": "Sólido → líquido é **fusão**. O caminho inverso (líquido → sólido) é a solidificação." },
-    { "dificuldade": "medio", "assunto": "pontos de fusão e ebulição", "enunciado": "Uma substância tem ponto de fusão de −20 °C e ponto de ebulição de 80 °C. A 25 °C ela está no estado:", "alternativas": ["Sólido", "Líquido", "Gasoso", "Sólido e líquido ao mesmo tempo", "Líquido e gasoso ao mesmo tempo"], "correta": "B", "explicacao": "25 °C está acima do ponto de fusão (já derreteu) e abaixo do ponto de ebulição (ainda não ferveu). Logo, **líquido**." },
-    { "dificuldade": "dificil", "assunto": "substâncias puras e misturas no aquecimento", "enunciado": "Ao aquecer água com sal até ferver, observa-se que a temperatura continua subindo lentamente durante a ebulição. Isso acontece porque:", "alternativas": ["A água pura também se comporta assim", "É uma mistura, e misturas comuns não têm ponto de ebulição constante", "O sal evapora antes da água", "A pressão dentro da panela aumenta", "O sal é sólido e absorve o calor"], "correta": "B", "explicacao": "Substâncias puras mudam de estado a temperatura constante (patamar no gráfico). Na mistura, conforme a água evapora o sal fica mais concentrado e a temperatura de ebulição sobe aos poucos." }
+    {
+      "dificuldade": "facil",
+      "assunto": "mudanças de estado",
+      "enunciado": "A passagem do estado sólido para o líquido chama-se:",
+      "alternativas": [
+        "Fusão",
+        "Solidificação",
+        "Vaporização",
+        "Condensação",
+        "Sublimação"
+      ],
+      "correta": "A",
+      "explicacao": "Sólido → líquido é **fusão**. O caminho inverso (líquido → sólido) é a solidificação."
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "pontos de fusão e ebulição",
+      "enunciado": "Uma substância tem ponto de fusão de −20 °C e ponto de ebulição de 80 °C. A 25 °C ela está no estado:",
+      "alternativas": [
+        "Sólido",
+        "Líquido",
+        "Gasoso",
+        "Sólido e líquido ao mesmo tempo",
+        "Líquido e gasoso ao mesmo tempo"
+      ],
+      "correta": "B",
+      "explicacao": "25 °C está acima do ponto de fusão (já derreteu) e abaixo do ponto de ebulição (ainda não ferveu). Logo, **líquido**."
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "substâncias puras e misturas no aquecimento",
+      "enunciado": "Ao aquecer água com sal até ferver, observa-se que a temperatura continua subindo lentamente durante a ebulição. Isso acontece porque:",
+      "alternativas": [
+        "A água pura também se comporta assim",
+        "É uma mistura, e misturas comuns não têm ponto de ebulição constante",
+        "O sal evapora antes da água",
+        "A pressão dentro da panela aumenta",
+        "O sal é sólido e absorve o calor"
+      ],
+      "correta": "B",
+      "explicacao": "Substâncias puras mudam de estado a temperatura constante (patamar no gráfico). Na mistura, conforme a água evapora o sal fica mais concentrado e a temperatura de ebulição sobe aos poucos."
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "mudanças de estado",
+      "enunciado": "Qual é o nome dado à mudança do estado físico em que uma substância passa diretamente do estado sólido para o estado gasoso, sem passar pelo estado líquido?",
+      "alternativas": [
+        "Ebulição",
+        "Fusão",
+        "Condensação",
+        "Sublimação",
+        "Solidificação"
+      ],
+      "correta": "D",
+      "explicacao": "A sublimação é a passagem direta do estado sólido para o gasoso, como ocorre com o gelo seco e a naftalina. A fusão é de sólido para líquido, a condensação é de gasoso para líquido, a solidificação é de líquido para sólido e a ebulição é uma forma rápida de vaporização.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "mudanças de estado",
+      "enunciado": "Durante a execução de obras, o asfalto é aquecido para ser aplicado nas vias públicas em estado líquido e, ao esfriar, retorna ao estado sólido. Como se chama a mudança do estado líquido para o sólido?",
+      "alternativas": [
+        "Condensação",
+        "Fusão",
+        "Solidificação",
+        "Sublimação",
+        "Evaporação"
+      ],
+      "correta": "C",
+      "explicacao": "A solidificação é o processo físico em que a matéria passa do estado líquido para o sólido, que ocorre quando o asfalto resfria na pista. Condensação é de gás para líquido, fusão é de sólido para líquido, sublimação é de sólido para gás (ou vice-versa) e evaporação é uma vaporização lenta.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "pontos de fusão e ebulição",
+      "enunciado": "Para uma substância pura sob pressão constante, o que acontece com a temperatura durante a mudança de estado físico, como na fusão?",
+      "alternativas": [
+        "Oscila aleatoriamente",
+        "Diminui continuamente",
+        "Zera instantaneamente",
+        "Aumenta continuamente",
+        "Permanece constante"
+      ],
+      "correta": "E",
+      "explicacao": "Durante a mudança de estado de uma substância pura, a temperatura permanece constante porque todo o calor fornecido (calor latente) é consumido para reorganizar as partículas, e não para elevar a agitação térmica.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "substâncias puras e misturas no aquecimento",
+      "enunciado": "Qual é a principal característica visual em um gráfico de aquecimento que permite identificar se uma amostra material é uma substância pura?",
+      "alternativas": [
+        "Crescimento linear contínuo sem pausas",
+        "Queda acentuada da temperatura",
+        "Ausência total de absorção de calor",
+        "Variação constante em formato de curva parabólica",
+        "Presença de patamares horizontais"
+      ],
+      "correta": "E",
+      "explicacao": "As substâncias puras apresentam patamares (linhas horizontais) nos pontos de fusão e de ebulição em gráficos de aquecimento, indicando temperatura constante. Misturas comuns não possuem esses patamares.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "mudanças de estado",
+      "enunciado": "A formação de gotículas de água na parte externa de um copo contendo um líquido muito gelado ocorre devido a qual processo físico?",
+      "alternativas": [
+        "Solidificação",
+        "Sublimação",
+        "Fusão",
+        "Condensação",
+        "Ebulição"
+      ],
+      "correta": "D",
+      "explicacao": "A condensação (ou liquefação) é a passagem do estado gasoso para o líquido, ocorrendo quando o vapor de água presente no ar entra em contato com a superfície fria do copo.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "mudanças de estado",
+      "enunciado": "Em relação às características dos três estados físicos clássicos da matéria, qual deles apresenta forma variável e volume fixo?",
+      "alternativas": [
+        "Estado sólido",
+        "Plasma",
+        "Estado líquido",
+        "Substância pura",
+        "Estado gasoso"
+      ],
+      "correta": "C",
+      "explicacao": "O estado líquido possui volume fixo, mas sua forma é variável, adaptando-se ao recipiente que o contém. O sólido tem forma e volume fixos, enquanto o gás tem forma e volume variáveis.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "pontos de fusão e ebulição",
+      "enunciado": "Ao nível do mar, a água pura possui ponto de ebulição de $100$ °C. O que significa esse valor?",
+      "alternativas": [
+        "A temperatura em que a água passa do estado líquido para o gasoso",
+        "A pressão exercida pelo vapor de água",
+        "O ponto em que a água se decompõe em hidrogênio e oxigênio",
+        "A temperatura máxima que a água pode atingir",
+        "A temperatura na qual a água congela"
+      ],
+      "correta": "A",
+      "explicacao": "O ponto de ebulição é exatamente a temperatura em que a substância realiza a transição do estado líquido para o gasoso sob uma dada pressão. O congelamento ocorre no ponto de fusão ($0$ °C).",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "substâncias puras e misturas no aquecimento",
+      "enunciado": "Uma mistura que apresenta ponto de fusão constante, mas comportamento de ebulição com temperatura variável ao longo da mudança de fase, é classificada como:",
+      "alternativas": [
+        "Sistema heterogêneo",
+        "Substância pura composta",
+        "Substância pura simples",
+        "Mistura eutética",
+        "Mistura azeotrópica"
+      ],
+      "correta": "D",
+      "explicacao": "A mistura eutética é aquela que se comporta como substância pura estritamente na fusão (ponto de fusão constante), mas sua ebulição varia. A azeotrópica é o oposto (ebulição constante e fusão variável).",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "mudanças de estado",
+      "enunciado": "Dentre os processos de vaporização, aquele que ocorre de forma lenta, apenas na superfície do líquido e à temperatura ambiente, é chamado de:",
+      "alternativas": [
+        "Ebulição",
+        "Evaporação",
+        "Calefação",
+        "Condensação",
+        "Sublimação"
+      ],
+      "correta": "B",
+      "explicacao": "A evaporação é a vaporização lenta e superficial. A ebulição é rápida e em todo o volume, e a calefação é instantânea por contato com superfícies muito quentes.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "pontos de fusão e ebulição",
+      "enunciado": "Um metal tem ponto de fusão de $650$ °C e ponto de ebulição de $1100$ °C. Se uma amostra desse metal é mantida em um forno a $800$ °C, em qual estado físico ela se encontrará?",
+      "alternativas": [
+        "Líquido",
+        "Plasma",
+        "Mistura heterogênea",
+        "Gasoso",
+        "Sólido"
+      ],
+      "correta": "A",
+      "explicacao": "Como a temperatura de $800$ °C está acima do ponto de fusão ($650$ °C) e abaixo do ponto de ebulição ($1100$ °C), o metal já derreteu completamente, mas ainda não ferveu, encontrando-se no estado líquido.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "substâncias puras e misturas no aquecimento",
+      "enunciado": "Durante a análise térmica de uma solda metálica utilizada na engenharia, constituída de estanho e chumbo, percebe-se que ela funde integralmente a uma temperatura fixa de $183$ °C, mas sua ebulição ocorre em faixa variável. Esse comportamento define a solda como:",
+      "alternativas": [
+        "Substância pura",
+        "Solução insaturada",
+        "Mistura azeotrópica",
+        "Sistema monofásico gasoso",
+        "Mistura eutética"
+      ],
+      "correta": "E",
+      "explicacao": "A mistura eutética possui ponto de fusão constante (como uma substância pura), mas seu ponto de ebulição varia. O exemplo clássico citado no estudo é exatamente a liga de solda metálica.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "mudanças de estado",
+      "enunciado": "Na engenharia civil, o controle da cura do concreto é vital. Se a água presente na mistura mudar rapidamente do estado líquido para o gasoso, o concreto pode fissurar. O nome correto dessa transição rápida em todo o volume do líquido é:",
+      "alternativas": [
+        "Evaporação",
+        "Sublimação",
+        "Ebulição",
+        "Fusão",
+        "Condensação"
+      ],
+      "correta": "C",
+      "explicacao": "A ebulição é a vaporização rápida que ocorre em todo o volume do líquido quando este atinge seu ponto de ebulição. A evaporação é lenta e superficial.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "pontos de fusão e ebulição",
+      "enunciado": "Considere uma substância pura que tem ponto de fusão igual a $-40$ °C e ponto de ebulição igual a $120$ °C. Qual é o estado físico dessa substância a uma temperatura de $-10$ °C?",
+      "alternativas": [
+        "Sólido",
+        "Gasoso",
+        "Gasoso e líquido simultaneamente",
+        "Líquido",
+        "Sólido e líquido em equilíbrio"
+      ],
+      "correta": "D",
+      "explicacao": "Como $-10$ °C é maior que o ponto de fusão ($-40$ °C) e menor que o ponto de ebulição ($120$ °C), a substância passou da fusão e está no estado líquido.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "substâncias puras e misturas no aquecimento",
+      "enunciado": "Ao analisar o gráfico de aquecimento de um líquido desconhecido, um técnico observa que a temperatura de ebulição aumenta gradativamente de $85$ °C até $98$ °C enquanto o líquido se transforma em gás. Com base nisso, conclui-se que o material analisado é:",
+      "alternativas": [
+        "Um elemento químico isolado",
+        "Uma mistura comum",
+        "Uma mistura azeotrópica",
+        "Uma mistura eutética",
+        "Uma substância pura"
+      ],
+      "correta": "B",
+      "explicacao": "O fato de a temperatura variar (subir) durante a mudança de fase (ebulição) demonstra a ausência de patamar horizontal, o que caracteriza uma mistura comum.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "mudanças de estado",
+      "enunciado": "Um estudante esqueceu naftalina em um armário e, meses depois, percebeu que as pastilhas haviam diminuído de tamanho sem deixar nenhum resíduo líquido. O fenômeno responsável por isso é:",
+      "alternativas": [
+        "Sublimação",
+        "Evaporação",
+        "Fusão",
+        "Solidificação",
+        "Condensação"
+      ],
+      "correta": "A",
+      "explicacao": "A naftalina passa diretamente do estado sólido para o gasoso (sublimação), volatilizando-se no ambiente sem passar pela fase líquida.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "pontos de fusão e ebulição",
+      "enunciado": "Dentro de uma panela de pressão, a água ferve a temperaturas superiores a $100$ °C (por volta de $120$ °C). Isso ocorre porque a pressão interna elevada:",
+      "alternativas": [
+        "Facilita a fuga das moléculas para o ar",
+        "Elimina o calor latente do sistema",
+        "Transforma a água em uma mistura azeotrópica",
+        "Faz a água congelar em vez de evaporar",
+        "Dificulta a passagem das moléculas para o estado gasoso, exigindo mais energia"
+      ],
+      "correta": "E",
+      "explicacao": "O aumento da pressão externa atua como uma barreira que dificulta a saída das moléculas para o estado gasoso, fazendo com que o líquido precise de uma temperatura mais alta para ferver.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "substâncias puras e misturas no aquecimento",
+      "enunciado": "Uma solução de álcool hidratado comercial utilizada em limpeza apresenta comportamento especial no aquecimento: entra em ebulição a uma temperatura constante de $78{,}1$ °C, mas seu ponto de fusão varia. Esse tipo de mistura é chamado de:",
+      "alternativas": [
+        "Elemento químico",
+        "Mistura eutética",
+        "Mistura azeotrópica",
+        "Solução heterogênea",
+        "Substância pura composta"
+      ],
+      "correta": "C",
+      "explicacao": "A mistura azeotrópica possui ponto de ebulição constante, mas ponto de fusão variável. O álcool a $96\\%$ é o exemplo clássico abordado no estudo.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "mudanças de estado",
+      "enunciado": "Qual das alternativas abaixo descreve corretamente a balança entre energia cinética e forças de atração no estado sólido?",
+      "alternativas": [
+        "Energia cinética moderada e atração intermediária",
+        "Energia cinética muito baixa e forças de atração muito fortes",
+        "Energia cinética igual à força de atração",
+        "Energia cinética alta e atração quase nula",
+        "Ausência total de partículas"
+      ],
+      "correta": "B",
+      "explicacao": "No estado sólido, as partículas possuem baixa energia cinética (apenas vibram) e as forças de atração entre elas são muito fortes, mantendo-as em posições fixas.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "substâncias puras e misturas no aquecimento",
+      "enunciado": "Um engenheiro civil analisa o comportamento térmico de três amostras desconhecidas ($X$, $Y$ e $Z$) submetidas a aquecimento contínuo. Os dados obtidos indicam que: $X$ apresenta temperatura constante tanto na fusão quanto na ebulição; $Y$ apresenta temperatura constante apenas na fusão, com ebulição em faixa variável; $Z$ apresenta variação de temperatura tanto na fusão quanto na ebulição. Pode-se afirmar corretamente que:",
+      "alternativas": [
+        "$X$ é substância pura, $Y$ é mistura azeotrópica e $Z$ é mistura comum",
+        "$X$ é mistura azeotrópica, $Y$ é mistura eutética e $Z$ é substância pura",
+        "$X$ é substância pura, $Y$ é mistura comum e $Z$ é mistura azeotrópica",
+        "$X$ é substância pura, $Y$ é mistura eutética e $Z$ é mistura comum",
+        "$X$ é mistura eutética, $Y$ é substância pura e $Z$ é mistura comum"
+      ],
+      "correta": "D",
+      "explicacao": "Substâncias puras possuem patamares tanto na fusão quanto na ebulição ($X$). Misturas eutéticas possuem patamar apenas na fusão ($Y$). Misturas comuns não possuem patamar em nenhuma das duas mudanças de fase ($Z$).",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "pontos de fusão e ebulição",
+      "enunciado": "Considere uma substância cuja curva de resfriamento mostra que ela começa a liberar calor na fase gasosa, condensa a uma temperatura constante de $150$ °C, passa para o estado líquido, continua resfriando e solidifica a $-20$ °C de forma constante. Se essa substância for aquecida desde $-50$ °C até $200$ °C ao nível do mar, em qual intervalo de temperatura ela coexistirá integralmente como líquido e gás ao mesmo tempo?",
+      "alternativas": [
+        "Abaixo de $-20$ °C",
+        "Entre $-20$ °C e $150$ °C",
+        "Entre $-50$ °C e $-20$ °C",
+        "Acima de $150$ °C",
+        "Exatamente a $150$ °C"
+      ],
+      "correta": "E",
+      "explicacao": "A coexistência dos estados líquido e gasoso ocorre exclusivamente durante a mudança de fase de ebulição (ou condensação), que para esta substância pura acontece de forma constante no patamar de $150$ °C.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "mudanças de estado",
+      "enunciado": "Na especificação de materiais de construção, estuda-se o comportamento de ligas metálicas especiais. Uma liga metálica $M$ passa do estado sólido para o líquido absorvendo energia térmica, mas sem que sua temperatura varie durante o processo. No entanto, ao passar do estado líquido para o gasoso, sua temperatura eleva-se continuamente. Esta liga comporta-se termicamente como:",
+      "alternativas": [
+        "Uma substância pura",
+        "Uma mistura azeotrópica",
+        "Uma mistura eutética",
+        "Uma mistura comum",
+        "Um gás ideal"
+      ],
+      "correta": "C",
+      "explicacao": "Uma mistura eutética caracteriza-se por fundir a temperatura constante (como substância pura), mas ferver em temperatura variável. Se o enunciado dissesse ebulição constante e fusão variável, seria azeotrópica.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "pontos de fusão e ebulição",
+      "enunciado": "Um laboratório realiza o aquecimento de duas amostras idênticas de água pura, sendo que a Amostra 1 está ao nível do mar (pressão de $1$ atm) e a Amostra 2 está em uma câmara selada onde a pressão foi reduzida para $0{,}5$ atm. Analisando o ponto de ebulição das duas amostras, conclui-se que:",
+      "alternativas": [
+        "A Amostra 2 ferve a uma temperatura menor que a Amostra 1",
+        "A Amostra 1 ferve instantaneamente por calefação",
+        "A Amostra 2 não ferve, pois a pressão baixa impede a vaporização",
+        "Ambas fervem exatamente na mesma temperatura, pois a água tem ponto fixo",
+        "A Amostra 1 ferve a uma temperatura menor que a Amostra 2"
+      ],
+      "correta": "A",
+      "explicacao": "Menor pressão externa reduz a barreira para as moléculas escaparem, fazendo com que o líquido precise de menos energia (menor temperatura) para entrar em ebulição. Logo, a Amostra 2 ferve a uma temperatura inferior à Amostra 1.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "substâncias puras e misturas no aquecimento",
+      "enunciado": "Deseja-se purificar um lote de álcool comercial ($96\\%$). Durante o aquecimento da mistura líquida em uma aparelhagem de destilação, observa-se que a temperatura de ebulição permanece inicialmente constante em $78{,}1$ °C até que parte do líquido vaporize totalmente, após o qual a temperatura volta a subir. Esse comportamento atípico para misturas indica que o álcool comercial comporta-se como:",
+      "alternativas": [
+        "Uma mistura eutética",
+        "Uma liga metálica",
+        "Uma mistura azeotrópica",
+        "Uma substância pura elementar",
+        "Um sistema heterogêneo bifásico"
+      ],
+      "correta": "C",
+      "explicacao": "O álcool $96\\%$ é o exemplo clássico de mistura azeotrópica, caracterizada por manter o ponto de ebulição constante (comportando-se como substância pura nessa etapa específica), embora sua fusão seja variável.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "mudanças de estado",
+      "enunciado": "Se o balanço entre a energia cinética das partículas e as forças de atração intermoleculares for alterado de modo que as partículas ganhem total independência, passando a ocupar desordenadamente todo o volume disponível de um grande reservatório de obra, a matéria terá passado para qual estado e por qual processo provável?",
+      "alternativas": [
+        "Estado líquido por condensação",
+        "Estado sólido por ressublimação",
+        "Estado líquido por fusão",
+        "Estado gasoso por vaporização ou sublimação",
+        "Estado sólido por solidificação"
+      ],
+      "correta": "D",
+      "explicacao": "O ganho de alta energia cinética com perda de atração intermolecular caracteriza a formação do estado gasoso, o qual pode ser atingido a partir do líquido (vaporização) ou diretamente do sólido (sublimação).",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "pontos de fusão e ebulição",
+      "enunciado": "Uma substância desconhecida $W$ foi submetida a um teste de laboratório. Verificou-se que seu ponto de fusão é $55$ °C e seu ponto de ebulição é $280$ °C. Um engenheiro precisa armazenar essa substância em estado líquido em um galpão cuja temperatura interna varia rigorosamente entre $20$ °C e $60$ °C. O que acontecerá com a substância nas condições térmicas mais extremas desse galpão?",
+      "alternativas": [
+        "Vai ferver e escapar para o estado gasoso no limite máximo de $60$ °C",
+        "Permanecerá sempre totalmente líquida sem alterações",
+        "Tornar-se-á um gás ideal em $20$ °C",
+        "Irá sublimar instantaneamente em $20$ °C",
+        "Solidificar-se-á parcialmente quando a temperatura aproximar-se de $55$ °C"
+      ],
+      "correta": "E",
+      "explicacao": "Como o ponto de fusão é $55$ °C, qualquer queda de temperatura abaixo de $55$ °C (como nos $20$ °C) fará o material atingir o estado sólido. Como o limite superior é $60$ °C, a substância não alcança o ponto de ebulição ($280$ °C).",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "substâncias puras e misturas no aquecimento",
+      "enunciado": "Analise as afirmações sobre gráficos de mudança de fase: I. Toda substância pura apresenta exatamente um patamar horizontal de aquecimento; II. Misturas comuns apresentam variação contínua de temperatura durante a fusão e a ebulição; III. Misturas azeotrópicas possuem ponto de ebulição constante. Quais estão corretas?",
+      "alternativas": [
+        "Apenas I e III",
+        "Apenas II e III",
+        "I, II e III",
+        "Apenas II",
+        "Apenas I"
+      ],
+      "correta": "B",
+      "explicacao": "A afirmação I é falsa porque substâncias puras apresentam dois patamares (fusão e ebulição). A afirmação II é verdadeira (misturas comuns não têm patamares). A afirmação III é verdadeira (misturas azeotrópicas fervem a temperatura constante).",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "mudanças de estado",
+      "enunciado": "Em um canteiro de obras, o gelo seco ($CO_2$ sólido) é utilizado em testes de retração térmica de componentes mecânicos. Ao ser exposto ao ar livre, ele desaparece sem molhar a superfície onde estava apoiada. O nome da mudança de estado e o sinal da variação de energia envolvida no processo são, respectivamente:",
+      "alternativas": [
+        "Sublimação e absorção de calor",
+        "Condensação e liberação de calor",
+        "Solidificação e absorção de calor",
+        "Evaporação e liberação de calor",
+        "Fusão e liberação de calor"
+      ],
+      "correta": "A",
+      "explicacao": "A passagem direta de sólido para gasoso é a sublimação. Para que as partículas rompam a rede cristalina e ganhem liberdade, o sistema precisa absorver calor do ambiente.",
+      "fonte": "gemini"
+    }
   ]
 }

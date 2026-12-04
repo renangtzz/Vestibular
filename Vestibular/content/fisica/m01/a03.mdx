@@ -1,0 +1,223 @@
+export const meta = {
+  objetivos: [
+    "Entender por que existe um padrão mundial de unidades de medida",
+    "Identificar as sete grandezas de base do Sistema Internacional (SI) e seus símbolos",
+    "Reconhecer grandezas derivadas formadas a partir das unidades de base",
+    "Interpretar os principais prefixos do SI, como quilo, centi e mili",
+  ],
+  duracaoMin: 25,
+  assuntos: [
+    "sistema internacional de unidades",
+    "grandezas de base",
+    "grandezas derivadas",
+    "prefixos do si",
+  ],
+  preRequisitos: ["fisica-m01-a02"],
+};
+
+## Para que serve
+
+Na aula anterior, você viu que medir é comparar uma grandeza física com uma unidade padrão. Agora imagine o caos se cada cidade ou país usasse um padrão diferente: o que para um fornecedor mede "três palmos", para outro mede "dois pés". Sem um idioma comum para as medidas, a ciência não avança e os projetos não saem do papel.
+
+Para resolver isso, criou-se o **Sistema Internacional de Unidades**, conhecido pela sigla **SI** (que vem do francês *Système International d'Unités*). Ele funciona como o idioma oficial das medições no mundo inteiro.
+
+<Destaque tipo="engenharia">
+Na Engenharia Civil, uma obra pode usar aço fabricado na Europa, equipamentos dos Estados Unidos e concreto produzido no Brasil. Se a planta estrutural, os cálculos de carga e os manuais usam o Sistema Internacional — metros para comprimento, quilogramas para massa e segundos para tempo —, toda a equipe entende os números sem risco de erro na construção.
+</Destaque>
+
+## As sete grandezas de base do SI
+
+Em vez de inventar uma unidade isolada para cada fenômeno da natureza, os cientistas escolheram **sete grandezas fundamentais**, chamadas de **grandezas de base**. A partir delas, é possível construir todas as outras.
+
+Veja na tabela as sete grandezas de base do SI, suas unidades e seus símbolos oficiais:
+
+| Grandeza de base | Nome da unidade | Símbolo |
+| --- | --- | --- |
+| Comprimento | metro | m |
+| Massa | quilograma | kg |
+| Tempo | segundo | s |
+| Corrente elétrica | ampère | A |
+| Temperatura termodinâmica | kelvin | K |
+| Quantidade de substância | mol | mol |
+| Intensidade luminosa | candela | cd |
+
+No início dos seus estudos de Física, você vai usar principalmente as três primeiras: **metro (m)**, **quilograma (kg)** e **segundo (s)**. As outras quatro aparecerão quando você estudar eletricidade, calor, química e óptica.
+
+Além de escolher as unidades, o SI define regras rígidas para escrever os símbolos corretamente em qualquer lugar do mundo:
+
+- **Símbolo não é abreviação:** nunca coloque ponto final depois de um símbolo (escreva `5 m`, e não `5 m.`, a menos que a frase termine ali).
+- **Símbolo não tem plural:** escreva `10 kg`, e nunca `10 kgs`. O plural vale apenas quando você escreve a palavra por extenso (`10 quilogramas`).
+- **Espaço obrigatório:** deixe sempre um espaço entre o número e o símbolo (`20 s`, e não `20s`).
+- **Letras maiúsculas e minúsculas:** o nome da unidade por extenso começa com letra minúscula (`metro`, `kelvin`, `ampère`). Já o símbolo só começa com letra maiúscula quando homenageia o sobrenome de um cientista, como `A` (de André-Marie Ampère) e `K` (de Lord Kelvin).
+
+<Destaque tipo="atencao">
+Fique atento à escrita no dia a dia! Em feiras e placas de trânsito, é comum ver "5 kgs" ou "120 Km". No SI e nas provas de Física e Engenharia, o único jeito correto é `5 kg` (sem "s") e `120 km` (com "k" minúsculo).
+</Destaque>
+
+<MiniQuiz
+  pergunta="Qual das opções abaixo segue corretamente todas as regras de escrita do Sistema Internacional (SI)?"
+  alternativas={["25 kgs", "25 kg.", "25 Kg", "25 kg"]}
+  correta={3}
+  explicacao="No SI, os símbolos não recebem plural ('s'), não levam ponto final e usam letra minúscula quando não vêm de nome próprio. Além disso, há um espaço entre o número e o símbolo: 25 kg."
+/>
+
+## Grandezas derivadas
+
+E como medimos grandezas como área, volume, velocidade ou força? Não precisamos inventar unidades soltas: basta **combinar as unidades de base** por meio de multiplicações e divisões. Essas combinações são chamadas de **grandezas derivadas**.
+
+Veja alguns exemplos comuns na Física e na Engenharia Civil:
+
+- **Área:** multiplicamos dois comprimentos. A unidade no SI é o metro quadrado ($\text{m} \times \text{m} = \text{m}^2$).
+- **Volume:** multiplicamos três comprimentos. A unidade no SI é o metro cúbico ($\text{m} \times \text{m} \times \text{m} = \text{m}^3$).
+- **Velocidade:** dividimos o deslocamento pelo tempo. A unidade no SI é o metro por segundo ($\text{m/s}$).
+- **Massa específica (densidade):** dividimos a massa pelo volume. A unidade no SI é o quilograma por metro cúbico ($\text{kg/m}^3$).
+
+Algumas combinações são tão usadas que ganham um nome próprio para facilitar a escrita. É o caso da **força**, medida em **newton** (símbolo $\text{N}$), que na verdade é um apelido para $\text{kg} \cdot \text{m/s}^2$.
+
+Explore o sólido interativo abaixo. Troque entre cubo, paralelepípedo e cilindro, altere as medidas em metros ($\text{m}$) e observe como a área aparece em $\text{m}^2$ e o volume em $\text{m}^3$.
+
+<Solido3D
+  titulo="Do metro (m) à área (m²) e ao volume (m³)"
+  legenda="Modifique as dimensões em metros (m) e veja como as unidades derivadas de área (m²) e volume (m³) acompanham o formato do sólido."
+  forma="cubo"
+  aresta={2}
+  largura={3}
+  altura={2}
+  raio={1}
+  unidade="m"
+  trocar={["cubo", "paralelepipedo", "cilindro"]}
+/>
+
+<Exemplo titulo="Calculando a área e o volume de uma viga em unidades do SI">
+Uma viga retangular de concreto tem comprimento de $4\text{ m}$, largura de $0{,}2\text{ m}$ e altura de $0{,}5\text{ m}$. Quais são a área da sua base e o seu volume no Sistema Internacional?
+
+**Passo 1: Calcular a área da base**
+
+Multiplicamos o comprimento pela largura, mantendo as unidades em metros:
+
+$$
+A = 4\text{ m} \times 0{,}2\text{ m} = 0{,}8\text{ m}^2
+$$
+
+**Passo 2: Calcular o volume**
+
+Multiplicamos a área da base pela altura (ou as três dimensões juntas):
+
+$$
+V = 4\text{ m} \times 0{,}2\text{ m} \times 0{,}5\text{ m} = 0{,}4\text{ m}^3
+$$
+
+**Resposta:** A área da base é $0{,}8\text{ m}^2$ e o volume da viga é $0{,}4\text{ m}^3$.
+</Exemplo>
+
+## Prefixos do SI: múltiplos e submúltiplos
+
+Às vezes, a unidade padrão do SI é grande demais ou pequena demais para o que queremos medir. Imagine anotar a espessura de uma folha de vidro como $0{,}006\text{ m}$ ou a distância de uma rodovia como $150.000\text{ m}$. Trabalhar com tantos zeros cansa e facilita erros de leitura.
+
+Para evitar esse problema, o SI cria **múltiplos** (maiores que a unidade) e **submúltiplos** (menores que a unidade) usando **prefixos**. Um prefixo é uma pequena palavra colocada antes do nome da unidade para multiplicar ou dividir seu valor por potências de $10$.
+
+Conheça os prefixos mais importantes que você vai encontrar nos seus estudos:
+
+| Prefixo | Símbolo | Fator multiplicador | Significado prático |
+| --- | --- | --- | --- |
+| giga | G | $10^9$ | $1.000.000.000$ (um bilhão de vezes) |
+| mega | M | $10^6$ | $1.000.000$ (um milhão de vezes) |
+| quilo | k | $10^3$ | $1.000$ (mil vezes) |
+| centi | c | $10^{-2}$ | $0{,}01$ (um centésimo) |
+| mili | m | $10^{-3}$ | $0{,}001$ (um milésimo) |
+| micro | $\mu$ | $10^{-6}$ | $0{,}000001$ (um milionésimo) |
+
+Repare em duas curiosidades muito úteis:
+
+1. O **quilograma ($\text{kg}$)** é a única unidade de base do SI que já traz um prefixo no próprio nome ("quilo", que vale $1.000$). Ou seja, $1\text{ kg}$ equivale a $1.000\text{ g}$ (mil gramas).
+2. A letra usada no símbolo faz toda a diferença. Um **`M` maiúsculo** significa *mega* (um milhão), enquanto um **`m` minúsculo** significa *mili* (um milésimo). Um erro de maiúscula ou minúscula muda a medida em um bilhão de vezes!
+
+<Destaque tipo="conceito">
+Não confunda o `m` sozinho com o prefixo `m`: quando vem sozinho (como em $5\text{ m}$), o `m` é a unidade **metro**. Quando aparece na frente de outra unidade (como em $5\text{ mm}$ ou $5\text{ mg}$), o primeiro `m` é o prefixo **mili** (um milésimo). Assim, $5\text{ mm}$ se lê "cinco milímetros".
+</Destaque>
+
+<Exemplo titulo="Interpretando medidas com prefixos em uma obra">
+Em uma ficha técnica de obra aparecem duas informações: a estrada de acesso tem extensão de $3{,}5\text{ km}$ e a barra de aço tem diâmetro de $12\text{ mm}$. O que significam essas medidas em metros?
+
+**Passo 1: Interpretar $3{,}5\text{ km}$**
+
+O prefixo **quilo (`k`)** significa multiplicar por $1.000$:
+
+$$
+3{,}5\text{ km} = 3{,}5 \times 1.000\text{ m} = 3.500\text{ m}
+$$
+
+**Passo 2: Interpretar $12\text{ mm}$**
+
+O prefixo **mili (`m`)** significa multiplicar por $0{,}001$ (ou dividir por $1.000$):
+
+$$
+12\text{ mm} = 12 \times 0{,}001\text{ m} = 0{,}012\text{ m}
+$$
+
+**Resposta:** A estrada tem $3.500\text{ m}$ de extensão e a barra de aço tem $0{,}012\text{ m}$ de diâmetro.
+</Exemplo>
+
+Na próxima aula, você vai aprender um método completo para converter qualquer unidade de medida com segurança. Por enquanto, o mais importante é bater o olho em um prefixo e saber imediatamente se ele aumenta ou diminui a unidade e por quanto multiplica.
+
+<MiniQuiz
+  pergunta="Um engenheiro lê no catálogo de um equipamento a medida 4 MW (quatro megawatts). O que o prefixo 'M' (mega) indica?"
+  alternativas={[
+    "Que a unidade foi multiplicada por 1.000",
+    "Que a unidade foi multiplicada por 1.000.000",
+    "Que a unidade foi dividida por 1.000",
+    "Que a unidade foi multiplicada por 0,01",
+  ]}
+  correta={1}
+  explicacao="O prefixo mega (M maiúsculo) representa 10⁶, ou seja, 1.000.000 (um milhão de vezes a unidade). Portanto, 4 MW equivalem a 4.000.000 W."
+/>
+
+## Unidades do dia a dia que não são do SI
+
+Mesmo com o Sistema Internacional adotado no mundo todo, algumas unidades tradicionais continuam muito presentes no cotidiano e nos canteiros de obra por pura praticidade. Vale a pena reconhecer as principais para não confundi-las com as unidades oficiais do SI:
+
+- **Tempo:** o SI usa o segundo (`s`), mas no dia a dia usamos muito o **minuto (`min`)** e a **hora (`h`)**.
+- **Volume:** a unidade do SI é o metro cúbico ($\text{m}^3$), mas para líquidos e caixas d'água também usamos o **litro (`L`)**.
+- **Massa:** o SI usa o quilograma (`kg`), mas grandes cargas de areia, pedra ou aço costumam ser compradas em **toneladas (`t`)**, em que $1\text{ t} = 1.000\text{ kg}$.
+- **Temperatura:** o SI adota o kelvin (`K`), enquanto os termômetros no Brasil marcam em **graus Celsius ($^\circ\text{C}$)**.
+
+Sempre que você for aplicar uma fórmula da Física, verifique antes se todas as medidas estão no Sistema Internacional. Quando não estiverem, você fará a conversão antes de calcular — exatamente o assunto da nossa próxima aula!
+
+<Resumo>
+- O **Sistema Internacional de Unidades (SI)** padroniza as medições no mundo todo para evitar erros entre países, laboratórios e obras.
+- O SI possui **sete grandezas de base**: comprimento (`m`), massa (`kg`), tempo (`s`), corrente elétrica (`A`), temperatura (`K`), quantidade de substância (`mol`) e intensidade luminosa (`cd`).
+- Regras de escrita do SI: símbolos não levam ponto final, não têm plural e ficam separados do número por um espaço.
+- **Grandezas derivadas** surgem da combinação das unidades de base, como área ($\text{m}^2$), volume ($\text{m}^3$) e velocidade ($\text{m/s}$).
+- **Prefixos** como giga (`G`), mega (`M`), quilo (`k`), centi (`c`), mili (`m`) e micro ($\mu$) formam múltiplos e submúltiplos sem precisar escrever longas fileiras de zeros.
+</Resumo>
+
+<Cartoes itens={[
+  {
+    frente: "Quais são as três grandezas de base do SI mais usadas na mecânica?",
+    verso: "Comprimento em metro (m), massa em quilograma (kg) e tempo em segundo (s).",
+  },
+  {
+    frente: "Qual é o erro em escrever '10 kgs' ou '10 m.'?",
+    verso: "Símbolos do SI nunca recebem 's' no plural e nunca levam ponto final. O correto é '10 kg' e '10 m'.",
+  },
+  {
+    frente: "Quando um símbolo do SI começa com letra maiúscula?",
+    verso: "Quando deriva do sobrenome de um cientista, como A (ampère), K (kelvin) e N (newton).",
+  },
+  {
+    frente: "O que são grandezas derivadas no SI?",
+    verso: "São grandezas formadas pela multiplicação ou divisão das unidades de base, como área (m²), volume (m³) e velocidade (m/s).",
+  },
+  {
+    frente: "Qual é a única unidade de base do SI que já possui um prefixo no nome?",
+    verso: "O quilograma (kg), que traz o prefixo 'quilo' (1.000 gramas).",
+  },
+  {
+    frente: "Qual é a diferença entre os prefixos 'M' (mega) e 'm' (mili)?",
+    verso: "Mega (M maiúsculo) multiplica por 1.000.000 (um milhão); mili (m minúsculo) multiplica por 0,001 (um milésimo).",
+  },
+  {
+    frente: "Quanto vale o prefixo quilo (k) e quanto vale o prefixo centi (c)?",
+    verso: "Quilo (k) vale 1.000 (mil vezes); centi (c) vale 0,01 (um centésimo).",
+  },
+]} />

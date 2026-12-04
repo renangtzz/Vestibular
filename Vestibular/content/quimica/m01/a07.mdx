@@ -1,0 +1,156 @@
+export const meta = {
+  objetivos: [
+    "Compreender a estrutura da notação científica composta por mantissa e potência de dez",
+    "Converter números decimais muito grandes ou muito pequenos para a forma de notação científica",
+    "Realizar operações matemáticas básicas utilizando as propriedades das potências de dez",
+    "Aplicar a notação científica em problemas práticos de Engenharia Civil e Química"
+  ],
+  duracaoMin: 25,
+  assuntos: ["potência de dez", "mantissa", "expoente", "ordem de grandeza"],
+  preRequisitos: ["quimica-m01-a06"]
+};
+
+## Para que serve
+
+Na Química e na Engenharia, trabalhamos com escalas extremas. Um engenheiro civil precisa calcular a resistência de uma viga de aço que suporta pressões de $210.000.000.000$ Pascal. Já um químico lida com o raio de um átomo, que pode ser $0,0000000001$ metros. Escrever todos esses zeros é demorado e facilita erros de digitação que podem derrubar um prédio ou estragar uma reação química.
+
+<Destaque tipo="engenharia">
+Na Engenharia Civil, a notação científica é essencial para calcular tensões e deformações. O Módulo de Elasticidade do aço, por exemplo, é frequentemente escrito como $2{,}1 \times 10^{11}$ Pa. Sem a notação, os cálculos estruturais seriam visualmente caóticos e propensos a erros de escala.
+</Destaque>
+
+## O que é a Notação Científica?
+
+A notação científica é uma forma de escrever números usando potências de base 10. Todo número em notação científica segue este formato:
+
+$$m \cdot 10^{n}$$
+
+Onde:
+- **$m$ é a Mantissa:** Um número real que deve ser maior ou igual a 1 e menor que 10 ($1 \leq m < 10$).
+- **$10$ é a Base:** Sempre utilizaremos a base decimal.
+- **$n$ é o Expoente:** Um número inteiro que indica quantas casas a vírgula "andou".
+
+Se o número original é grande (maior que 1), o expoente será positivo. Se o número original é pequeno (entre 0 e 1), o expoente será negativo.
+
+## Transformando números grandes
+
+Para transformar um número grande em notação científica, imaginamos a vírgula no final do número e a deslocamos para a esquerda até que reste apenas um algarismo diferente de zero antes dela.
+
+1. Identifique onde está a vírgula (se não aparecer, ela está no final).
+2. Desloque a vírgula para a esquerda até obter um número entre 1 e 10.
+3. Conte quantas casas você pulou. Esse será o seu expoente **positivo**.
+
+<Exemplo titulo="Converter 450.000 para notação científica">
+O número é 450.000 (a vírgula está após o último zero).
+- Pulamos 1 casa: 45.000,0
+- Pulamos 2 casas: 4.500,00
+- Pulamos 3 casas: 450,000
+- Pulamos 4 casas: 45,0000
+- Pulamos 5 casas: 4,5 (Paramos aqui, pois 4,5 está entre 1 e 10).
+
+Resultado: **$4{,}5 \cdot 10^{5}$**
+</Exemplo>
+
+## Transformando números pequenos
+
+Para números menores que 1, deslocamos a vírgula para a direita.
+
+1. Desloque a vírgula para a direita até que ela fique após o primeiro algarismo diferente de zero.
+2. Conte quantas casas você pulou.
+3. O expoente será o número de casas, mas com sinal **negativo**.
+
+<Exemplo titulo="Converter 0,000082 para notação científica">
+- Pulamos 1 casa: 0,00082
+- Pulamos 2 casas: 0,0082
+- Pulamos 3 casas: 0,082
+- Pulamos 4 casas: 0,82
+- Pulamos 5 casas: 8,2 (Paramos aqui).
+
+Como andamos 5 casas para a direita, o expoente é $-5$.
+Resultado: **$8{,}2 \cdot 10^{-5}$**
+</Exemplo>
+
+<MiniQuiz
+  pergunta="Qual é a forma correta de escrever 0,0003 em notação científica?"
+  alternativas={["3 × 10³", "3 × 10⁻³", "3 × 10⁻⁴", "0,3 × 10⁻³"]}
+  correta={2}
+  explicacao="A vírgula deve andar 4 casas para a direita para que o número se torne 3. Por isso, o expoente é -4."
+/>
+
+## A escala das potências
+
+O expoente na base 10 determina a "ordem de grandeza" do número. Mudar o expoente em apenas uma unidade significa aumentar ou diminuir o número em 10 vezes. No gráfico abaixo, veja como a função cresce rapidamente conforme aumentamos o expoente.
+
+<Grafico
+  titulo="Crescimento da Potência de 10"
+  funcoes={[{ expr: "10^x", rotulo: "10^x", cor: "var(--marca)" }]}
+  x={[0, 5]}
+  y={[0, 100000]}
+  rotuloX="Expoente (n)"
+  rotuloY="Valor final"
+/>
+
+## Operações com Notação Científica
+
+Para facilitar sua vida na faculdade de Engenharia, você precisará fazer contas rápidas com esses números.
+
+### Multiplicação
+Multiplicamos as mantissas e **somamos** os expoentes.
+$$(a \cdot 10^{x}) \cdot (b \cdot 10^{y}) = (a \cdot b) \cdot 10^{x+y}$$
+
+### Divisão
+Dividimos as mantissas e **subtraímos** os expoentes.
+$$(a \cdot 10^{x}) \div (b \cdot 10^{y}) = (a \div b) \cdot 10^{x-y}$$
+
+<Destaque tipo="atencao">
+Após a operação, verifique se a mantissa ainda está entre 1 e 10. Se o resultado for $15 \cdot 10^{3}$, você deve ajustar para $1{,}5 \cdot 10^{4}$.
+</Destaque>
+
+<Exemplo titulo="Multiplicação na prática">
+Calcule $(2 \cdot 10^{4}) \cdot (3 \cdot 10^{2})$:
+1. Multiplique as mantissas: $2 \cdot 3 = 6$.
+2. Some os expoentes: $4 + 2 = 6$.
+3. Resultado: **$6 \cdot 10^{6}$**.
+</Exemplo>
+
+## Por que a mantissa não pode ser 10 ou 0,5?
+
+A convenção da notação científica exige que a mantissa tenha apenas um dígito antes da vírgula (e que esse dígito não seja zero). Isso padroniza a leitura. Se você encontrar $0{,}5 \cdot 10^{2}$, isso é uma "potência de dez", mas não está na forma padrão de "notação científica". O correto seria $5 \cdot 10^{1}$.
+
+<MiniQuiz
+  pergunta="O número 12,5 × 10² está em notação científica correta?"
+  alternativas={["Sim, pois usa potência de 10.", "Não, pois a mantissa (12,5) é maior que 10.", "Não, pois o expoente deve ser negativo.", "Sim, pois 12,5 é um número real."]}
+  correta={1}
+  explicacao="Para estar em notação científica, a mantissa deve ser menor que 10. O correto seria 1,25 × 10³."
+/>
+
+## Aplicação na Química: O Número de Avogadro
+
+Na Química, usamos uma constante fundamental chamada Número de Avogadro, que representa a quantidade de partículas em um "mol" de substância. Escrever esse número por extenso seria impossível no dia a dia:
+
+$602.200.000.000.000.000.000.000$
+
+Em notação científica, ele se torna elegante e fácil de usar:
+**$6{,}022 \cdot 10^{23}$**
+
+Da mesma forma, a massa de um próton é aproximadamente:
+**$1{,}67 \cdot 10^{-27}$ kg**
+
+Imagine tentar fazer uma divisão com esses números sem usar notação científica! O risco de esquecer um zero pelo caminho é enorme.
+
+<Resumo>
+- A notação científica tem o formato $m \cdot 10^n$.
+- A **mantissa ($m$)** deve estar entre 1 e 10 (incluindo o 1, mas excluindo o 10).
+- **Expoente positivo:** indica números grandes (vírgula andou para a esquerda).
+- **Expoente negativo:** indica números pequenos (vírgula andou para a direita).
+- Na **multiplicação**, somamos os expoentes. Na **divisão**, subtraímos.
+- Essencial para evitar erros de escala em cálculos de Engenharia e Química.
+</Resumo>
+
+<Cartoes itens={[
+  { frente: "Qual o intervalo permitido para a mantissa?", verso: "Maior ou igual a 1 e menor que 10." },
+  { frente: "Se a vírgula anda para a direita, o expoente aumenta ou diminui?", verso: "Diminui (torna-se negativo ou menos positivo)." },
+  { frente: "Como multiplicar números em notação científica?", verso: "Multiplica as mantissas e soma os expoentes." },
+  { frente: "Como dividir números em notação científica?", verso: "Divide as mantissas e subtrai os expoentes." },
+  { frente: "O que representa o expoente negativo?", verso: "Um número entre 0 e 1 (muito pequeno)." },
+  { frente: "Converta 1.000 para notação científica.", verso: "1 × 10³" }
+]} />

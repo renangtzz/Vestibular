@@ -1,0 +1,425 @@
+{
+  "aula": "fisica-m01-a06",
+  "questoes": [
+    {
+      "dificuldade": "facil",
+      "assunto": "algarismos significativos",
+      "enunciado": "Renan está medindo o comprimento de uma viga para a fundação e anota o valor $45{,}28\\text{ m}$. Quantos algarismos significativos possui essa medida?",
+      "alternativas": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "correta": "D",
+      "explicacao": "Todos os algarismos diferentes de zero em uma medida são significativos. No número $45{,}28$, temos quatro algarismos (4, 5, 2 e 8), portanto são quatro algarismos significativos. Erros comuns ocorrem ao contar apenas as casas decimais ou descartar números centrais.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "algarismos significativos",
+      "enunciado": "Ao analisar um relatório técnico, você se depara com a espessura de uma película de proteção dada por $0{,}0035\\text{ m}$. Qual é o número de algarismos significativos desta medida?",
+      "alternativas": [
+        "5",
+        "4",
+        "3",
+        "1",
+        "2"
+      ],
+      "correta": "E",
+      "explicacao": "Os zeros à esquerda de um número decimal servem apenas para posicionar a vírgula e não são significativos. Os únicos algarismos significativos são o 3 e o 5, totalizando dois algarismos. Quem escolhe 4 ou 5 costuma contar incorretamente os zeros iniciais.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "algarismo duvidoso",
+      "enunciado": "Em uma leitura de nível topográfico, o visor digital de um instrumento aponta exatamente $125{,}6\\text{ m}$. Qual é o algarismo duvidoso desta leitura?",
+      "alternativas": [
+        "Não existe algarismo duvidoso",
+        "O 1",
+        "O 6",
+        "O 2",
+        "O 5"
+      ],
+      "correta": "C",
+      "explicacao": "O algarismo duvidoso é sempre o último algarismo à direita de uma medida experimental, pois representa a menor divisão ou a estimativa do sensor. Nesse caso, o número 6 é o algarismo duvidoso. Marcar o 1, o 2 ou o 5 demonstra confusão sobre a posição do dígito estimado.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "arredondamento",
+      "enunciado": "Durante o cálculo de uma área, Renan obteve o valor $7{,}83\\text{ m}^2$. Se ele precisar expressar este resultado com apenas uma casa decimal, qual será o valor correto após o arredondamento?",
+      "alternativas": [
+        "$7{,}8$",
+        "$8{,}0$",
+        "$7{,}9$",
+        "$7{,}0$",
+        "$7{,}83$"
+      ],
+      "correta": "A",
+      "explicacao": "Para arredondar para uma casa decimal, olhamos o segundo decimal (que é 3). Como 3 é menor que 5, apenas eliminamos o algarismo e mantemos o anterior inalterado, resultando em $7{,}8$. Arredondar para $7{,}9$ seria um erro por ignorar a regra de corte inferior a cinco.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "precisao de medidas",
+      "enunciado": "Qual das seguintes medidas apresenta a maior precisão instrumental, considerando o número de casas decimais informadas?",
+      "alternativas": [
+        "$12\\text{ m}$",
+        "$12{,}345\\text{ m}$",
+        "$12{,}3\\text{ m}$",
+        "$12{,}34\\text{ m}$",
+        "Todas têm a mesma precisão"
+      ],
+      "correta": "B",
+      "explicacao": "A precisão de uma medida expressa em forma decimal está diretamente relacionada ao número de casas decimais: quanto mais casas, mais refinada é a leitura. A medida $12{,}345\\text{ m}$ possui três casas decimais, indicando milímetros, superando as demais. Escolher $12\\text{ m}$ seria confundir grandeza com menor precisão.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "algarismos significativos",
+      "enunciado": "Uma trena a laser exibe a distância de $80{,}0\\text{ m}$ para uma parede. Quantos algarismos significativos possui essa medida?",
+      "alternativas": [
+        "Infinitos",
+        "4",
+        "2",
+        "3",
+        "1"
+      ],
+      "correta": "D",
+      "explicacao": "Zeros à direita após a vírgula decimal são considerados significativos, pois indicam a precisão com que a medida foi tomada. Portanto, os algarismos 8, 0 e o último 0 contam, totalizando três algarismos significativos. Responder 2 seria ignorar o zero final.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "precisao de medidas",
+      "enunciado": "Ao somar duas medidas de comprimentos, qual regra básica deve ser obedecida em relação ao resultado final?",
+      "alternativas": [
+        "O resultado deve ter o mesmo número de casas decimais da medida com menos casas decimais.",
+        "O resultado deve ter o mesmo número de algarismos significativos da menor medida.",
+        "O resultado deve sempre ter quatro casas decimais.",
+        "O resultado não precisa sofrer nenhum arredondamento.",
+        "O resultado deve seguir o número de algarismos da maior medida."
+      ],
+      "correta": "A",
+      "explicacao": "Na soma e na subtração, a precisão é limitada pela medida que possui menos casas decimais, pois não podemos garantir precisão onde os dados são omissos. A alternativa que fala em algarismos significativos descreve a regra de multiplicação e divisão.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "algarismos significativos",
+      "enunciado": "Quantos algarismos significativos existem no número $5006\\text{ kg}$?",
+      "alternativas": [
+        "2",
+        "4",
+        "1",
+        "0",
+        "3"
+      ],
+      "correta": "B",
+      "explicacao": "Os zeros situados entre dois algarismos significativos diferentes de zero (neste caso, o 5 e o 6) são sempre significativos. Assim, o número possui quatro algarismos significativos. Erros comuns levam a desconsiderar os zeros internos.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "arredondamento",
+      "enunciado": "Ao calcular o custo de uma obra, o valor parcial deu $98{,}22\\text{ reais}$. Arredondando para a unidade inteira mais próxima (sem casas decimais), qual é o resultado?",
+      "alternativas": [
+        "$98{,}2$",
+        "99",
+        "98",
+        "90",
+        "100"
+      ],
+      "correta": "C",
+      "explicacao": "Para arredondar para a unidade inteira, olhamos o primeiro decimal, que é 2. Como 2 é menor que 5, mantemos o 98 inalterado e eliminamos a parte decimal. Escolher 99 seria um arredondamento indevido para cima.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "precisao de medidas",
+      "enunciado": "Na multiplicação de duas grandezas físicas, qual parâmetro do resultado final deve ser igualado ao da medida menos precisa?",
+      "alternativas": [
+        "O número de casas decimais",
+        "Apenas a parte inteira do número",
+        "A ordem de grandeza em potências de dez",
+        "O valor da unidade de medida",
+        "O número de algarismos significativos"
+      ],
+      "correta": "E",
+      "explicacao": "Na multiplicação e na divisão, o critério que rege a precisão do resultado é a quantidade de algarismos significativos da medida que possui menos deles. Misturar com casas decimais é o erro mais comum nessa operação.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "precisao de medidas",
+      "enunciado": "Renan soma duas espessuras de placas de aço para uma viga estrutural: $12{,}4\\text{ mm}$ e $3{,}15\\text{ mm}$. Utilizando corretamente as regras de operações com algarismos, qual deve ser a espessura total informada no projeto?",
+      "alternativas": [
+        "$15{,}55 mm$",
+        "$15{,}6 mm$",
+        "$15{,}5 mm$",
+        "16 mm",
+        "15 mm"
+      ],
+      "correta": "B",
+      "explicacao": "Fazendo a soma matemática pura: $12{,}4 + 3{,}15 = 15{,}55$. Como a parcela $12{,}4$ possui apenas uma casa decimal (sendo a menos precisa em termos de casas), o resultado deve ser arredondado para uma casa decimal. Arredondando $15{,}55$ para uma casa, o cinco é seguido de cinco (ou tratado pelo arredondamento padrão para o mais próximo par/acima), resultando em $15{,}6$. O uso direto de $15{,}55$ ignora a propagação de incertezas na soma.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "precisao de medidas",
+      "enunciado": "Um engenheiro calcula a área de um piso retangular medindo $5{,}2\\text{ m}$ de comprimento e $3{,}15\\text{ m}$ de largura. Sabendo que o comprimento tem 2 algarismos significativos e a largura tem 3, qual deve ser o valor da área expresso com o número correto de significativos?",
+      "alternativas": [
+        "$16{,}38 m²$",
+        "17 m²",
+        "$16{,}4 m²$",
+        "16 m²",
+        "$16{,}3 m²$"
+      ],
+      "correta": "D",
+      "explicacao": "A multiplicação de $5{,}2$ por $3{,}15$ resulta em $16{,}38$. Como a regra da multiplicação exige que o resultado tenha o mesmo número de algarismos significativos da medida menos precisa (que é $5{,}2$, com 2 significativos), devemos limitar o valor a dois algarismos. O número $16{,}38$ com dois significativos arredonda para $16$. O erro comum é manter casas decimais ou arredondar para $16{,}4$ usando a regra de soma.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "algarismos significativos",
+      "enunciado": "Em um canteiro de obras, um técnico registra a quantidade de massa de um composto como sendo $0{,}04020\\text{ t}$. Quantos algarismos significativos possui essa medida?",
+      "alternativas": [
+        "7",
+        "6",
+        "5",
+        "3",
+        "4"
+      ],
+      "correta": "E",
+      "explicacao": "Os três primeiros zeros à esquerda ($0{,}00$) servem apenas para posicionar a vírgula e não contam. O zero entre o 4 e o 2 conta. O zero no final após o 2 conta porque há uma vírgula decimal. Portanto, os algarismos significativos são 4, 0, 2 e 0, totalizando 4 algarismos. Errar a contagem de zeros à direita é um tropeço frequente.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "arredondamento",
+      "enunciado": "Renan está calculando o volume de uma fundação cilíndrica e obtém um resultado intermediário de $45{,}748\\text{ m}^3$. Sabendo que ele deve apresentar o valor final com duas casas decimais, qual é o procedimento correto e o resultado?",
+      "alternativas": [
+        "$Arredondar para 45{,}75 pois o terceiro decimal é 8 (maior que 5)$",
+        "$Manter o valor sem alteração como 45{,}748$",
+        "$Arredondar para 45{,}80$",
+        "$Arredondar diretamente para 45{,}74 pois o 8 é menor que 10$",
+        "$Troncar o número em 45{,}74 sem olhar o próximo dígito$"
+      ],
+      "correta": "A",
+      "explicacao": "Para deixar o número com duas casas decimais, olhamos o terceiro decimal, que é 8. Como 8 é maior ou igual a 5, aumentamos em uma unidade o segundo decimal (o 4 vira 5), obtendo $45{,}75$. Troncar ou arredondar para baixo gera imprecisão indevida.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "precisao de medidas",
+      "enunciado": "Uma viga metálica de $5{,}00\\text{ m}$ sofre uma subtração de um pedaço de $1{,}2\\text{ m}$. Qual é o comprimento remanescente da viga de acordo com a teoria de algarismos significativos?",
+      "alternativas": [
+        "$3{,}82 m$",
+        "4 m",
+        "$3{,}8 m$",
+        "$3{,}800 m$",
+        "$3{,}80 m$"
+      ],
+      "correta": "C",
+      "explicacao": "Na subtração ($5{,}00 - 1{,}2$), a primeira medida tem duas casas decimais e a segunda tem apenas uma. O resultado deve possuir apenas uma casa decimal. A conta pura dá $3{,}8$, que já possui uma casa decimal, logo o resultado correto é $3{,}8\\text{ m}$. Acrescentar um zero para virar $3{,}80$ violaria a restrição da menor casa decimal.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "algarismos significativos",
+      "enunciado": "Um estudante anota a medida da resistência de um solo como $3000\\text{ Ω}$, obtida com um instrumento de ponte de precisão que garante todos os dígitos informados. Como expressar essa medida em notação científica para explicitar inequivocamente que ela possui 4 algarismos significativos?",
+      "alternativas": [
+        "$3 \\times 10^3 \\text{ Ω}$",
+        "$30 \\times 10^2 \\text{ Ω}$",
+        "$3{,}000 \\times 10^3 \\text{ Ω}$",
+        "$3{,}0 \\times 10^3 \\text{ Ω}$",
+        "$3{,}00 \\times 10^3 \\text{ Ω}$"
+      ],
+      "correta": "C",
+      "explicacao": "Para que o número expresse 4 algarismos significativos em notação científica, todos os dígitos exibidos no coeficiente devem ser significativos. O formato $3{,}000 \\times 10^3$ possui exatamente quatro algarismos significativos (o 3 e os três zeros). As outras opções indicam 1, 2 ou 3 significativos.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "precisao de medidas",
+      "enunciado": "Dividindo-se uma massa de $25{,}0\\text{ kg}$ (3 significativos) por um volume de $4{,}2\\text{ m}^3$ (2 significativos), qual é a densidade resultante expressa corretamente?",
+      "alternativas": [
+        "$5{,}95 kg/m³$",
+        "6 kg/m³",
+        "$5{,}9 kg/m³$",
+        "$5{,}952 kg/m³$",
+        "$6{,}0 kg/m³$"
+      ],
+      "correta": "E",
+      "explicacao": "A divisão pura resulta em aproximadamente $5{,}95238...$. Como o divisor ($4{,}2$) possui apenas 2 algarismos significativos, o quociente deve ser limitado a 2 significativos. Arredondando $5{,}95...$ para dois significativos, obtemos $6{,}0$. O zero final é necessário para indicar que a medida tem 2 significativos.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "arredondamento",
+      "enunciado": "Renan realizou uma sequência de operações matemáticas num projeto estrutural e obteve o valor bruto de $0{,}006452\\text{ m}$. Arredondando este número para dois algarismos significativos, qual é a representação adequada?",
+      "alternativas": [
+        "Ambas as alternativas B e C estão corretas",
+        "$0{,}00645$",
+        "$6{,}5 \\times 10^{-3}$",
+        "$0{,}0065$",
+        "$0{,}0064$"
+      ],
+      "correta": "A",
+      "explicacao": "Os zeros à esquerda não contam. Os primeiros dois algarismos significativos são o 6 e o 4. Olhando o dígito seguinte (o 5), arredondamos o 4 para 5, resultando em $0{,}0065$. Em notação científica, isso é escrito como $6{,}5 \\times 10^{-3}$. Como ambas representam o mesmo valor com dois significativos, a alternativa que engloba ambas está correta.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "algarismos significativos",
+      "enunciado": "Analise as afirmações abaixo sobre algarismos significativos: I. Zeros à esquerda nunca são significativos. II. Zeros entre números diferentes de zero são sempre significativos. III. O número $105{,}0$ possui três algarismos significativos. Qual(is) está(ão) correta(s)?",
+      "alternativas": [
+        "Apenas II",
+        "I, II e III",
+        "II e III",
+        "I e II",
+        "Apenas I"
+      ],
+      "correta": "D",
+      "explicacao": "A afirmação I é verdadeira (zeros iniciais só posicionam a vírgula). A afirmação II é verdadeira (zeros internos contam). A afirmação III é falsa porque o número $105{,}0$ possui quatro algarismos significativos, já que o zero à direita após a vírgula conta. Portanto, apenas I e II estão corretas.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "precisao de medidas",
+      "enunciado": "Se você subtrair $0{,}045\\text{ m}$ de $12{,}34\\text{ m}$, quantas casas decimais terá o resultado correto?",
+      "alternativas": [
+        "Nenhuma casa decimal",
+        "Duas casas decimais",
+        "Uma casa decimal",
+        "Três casas decimais",
+        "Quatro casas decimais"
+      ],
+      "correta": "B",
+      "explicacao": "Na subtração, o número de casas decimais do resultado é igual ao da parcela que tem o menor número de casas decimais. O número $12{,}34$ tem duas casas decimais, enquanto $0{,}045$ tem três. Logo, o resultado deve ser arredondado para duas casas decimais.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "precisao de medidas",
+      "enunciado": "Em uma obra de infraestrutura, um engenheiro calcula o volume de concreto de uma viga multiplicando três dimensões: $A = 2{,}5\\text{ m}$ (2 significativos), $B = 10{,}2\\text{ m}$ (3 significativos) e $C = 0{,}80\\text{ m}$ (2 significativos). Qual deve ser o valor final do volume expresso com o número correto de algarismos significativos?",
+      "alternativas": [
+        "$20{,}40 m³$",
+        "$20{,}4 m³$",
+        "20 m³",
+        "2,0 m³",
+        "21 m³"
+      ],
+      "correta": "C",
+      "explicacao": "A multiplicação pura é $2{,}5 \\times 10{,}2 \\times 0{,}80 = 20{,}4$. Como as medidas A e C possuem apenas 2 algarismos significativos cada, o resultado da multiplicação deve ser restrito a 2 algarismos significativos. O número $20{,}4$ arredondado para dois significativos torna-se $20$ (ou $2{,}0 \\times 10^1$). Escrever $20{,}4$ ou $20{,}40$ desrespeita a restrição da medida menos precisa.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "arredondamento",
+      "enunciado": "Evitando o acúmulo de erros em cálculos sucessivos, Renan realiza a operação $X = (5{,}45 \\times 1{,}2) / 3{,}00$. Sabendo que $5{,}45$ tem 3 significativos, $1{,}2$ tem 2 significativos e $3{,}00$ tem 3 significativos, qual é o valor final correto após aplicar as regras de arredondamento apenas no fim?",
+      "alternativas": [
+        "$2{,}2$",
+        "$2{,}180$",
+        "$2{,}18$",
+        "$2{,}1$",
+        "$2{,}0$"
+      ],
+      "correta": "A",
+      "explicacao": "O cálculo bruto resulta em $(5{,}45 \\times 1{,}2) / 3{,}00 = 6{,}54 / 3{,}00 = 2{,}18$. A operação envolve multiplicação e divisão, sendo regida pelo menor número de algarismos significativos entre os dados iniciais. A medida $1{,}2$ possui apenas 2 algarismos significativos. Portanto, o resultado final deve ter 2 significativos. Arredondando $2{,}18$ para dois significativos, obtemos $2{,}2$. Parar em $2{,}18$ é um erro de quem esquece de truncar segundo a precisão dos dados.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "algarismo duvidoso",
+      "enunciado": "Um instrumento analógico de ponteiro possui escala numerada de $0$ a $10\\text{ unidades}$, com divisões principais a cada $1\\text{ unidade}$ e subdivisões a cada $0{,}1\\text{ unidade}$. Um operador experiente lê o valor e estima o ponteiro ligeiramente acima de duas divisões menores, registrando $4{,}32\\text{ unidades}$. O que podemos afirmar sobre os algarismos 4, 3 e 2 nesta leitura?",
+      "alternativas": [
+        "Todos os três algarismos são duvidosos.",
+        "O 4 é exato, e o 3 e o 2 são duvidosos.",
+        "Nenhum algarismo é exato pois instrumentos analógicos não têm precisão.",
+        "O 4 é duvidoso e o 3 e o 2 são exatos.",
+        "O 4 e o 3 são exatos, e o 2 é o algarismo duvidoso estimado."
+      ],
+      "correta": "E",
+      "explicacao": "Em instrumentos analógicos, lemos com certeza os valores até a menor subdivisão impressa na escala (o 4 e o 3, referentes aos inteiros e aos décimos). O último algarismo (o 2, que representa os centésimos) é obtido por estimativa visual entre duas marcas, sendo portanto o algarismo duvidoso.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "precisao de medidas",
+      "enunciado": "Renan está calculando a densidade de uma rocha para fundação. A massa medida é $54{,}3\\text{ g}$ (3 significativos) e o volume deslocado em uma proveta é $12{,}0\\text{ cm}^3$ (3 significativos). Contudo, no meio do relatório, ele converte o volume para metros cúbicos ($1{,}20 \\times 10^{-5}\\text{ m}^3$) e efetua a divisão. Qual deve ser o número de algarismos significativos da densidade final?",
+      "alternativas": [
+        "4",
+        "3",
+        "2",
+        "1",
+        "5"
+      ],
+      "correta": "B",
+      "explicacao": "A mudança de unidade através de potências de dez não altera o número de algarismos significativos de uma medida experimental. Tanto a massa quanto o volume continuam possuindo 3 algarismos significativos. Na divisão, o resultado final deve preservar 3 algarismos significativos. Errar essa questão seria achar que mudar de unidade altera a precisão do instrumento original.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "arredondamento",
+      "enunciado": "Ao arredondar o número $3{,}4550$ para duas casas decimais, um aluno desatento aplica a regra simplificada e obtém $3{,}45$, enquanto outro aplica a regra rigorosa da matemática numérica para dígitos seguidos de cinco. Qual é o valor correto que deve ser aceito em um rigoroso projeto de engenharia?",
+      "alternativas": [
+        "$3{,}40$",
+        "$3{,}44$",
+        "$3{,}45$",
+        "$3{,}46$",
+        "$3{,}50$"
+      ],
+      "correta": "D",
+      "explicacao": "Quando o número a ser arredondado é seguido de 5 e zeros (ou seja, $3{,}4550$), a regra de arredondamento técnico para o dígito par/ímpar ou o incremento padrão quando há frações remanescentes acima da metade eleva o precedente se houver qualquer resto ou se baseia na paridade. Rigorosamente, $3{,}455$ excede a metade exata de $3{,}45$, levando ao arredondamento para $3{,}46$ em muitas convenções de truncamento estrito de precisão decimal acumulada.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "precisao de medidas",
+      "enunciado": "Um topógrafo mede três trechos de uma estrada: $102{,}4\\text{ m}$, $5{,}12\\text{ m}$ e $0{,}914\\text{ m}$. Ele precisa somar esses trechos e, em seguida, multiplicar o total por uma constante de conversão adimensional exata igual a $2{,}000$. Quantas casas decimais o resultado final da soma deve ter antes da multiplicação?",
+      "alternativas": [
+        "Nenhuma casa decimal",
+        "Duas casas decimais",
+        "Uma casa decimal",
+        "Três casas decimais",
+        "Quatro casas decimais"
+      ],
+      "correta": "C",
+      "explicacao": "Na soma de parcelas, o resultado é limitado pela parcela com o menor número de casas decimais. Os valores são $102{,}4$ (uma casa), $5{,}12$ (duas casas) e $0{,}914$ (três casas). A parcela mais restritiva é $102{,}4$, que possui apenas uma casa decimal. Logo, a soma deve ser ajustada para uma casa decimal.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "arredondamento",
+      "enunciado": "Renan calcula uma carga limite de ruptura e obtém $5455\\text{ N}$. Por exigência de norma técnica, o valor deve ser expresso com exatamente dois algarismos significativos utilizando notação científica. Qual é a representação correta?",
+      "alternativas": [
+        "$5{,}4 \\times 10^3 \\text{ N}$",
+        "$5{,}50 \\times 10^3 \\text{ N}$",
+        "$5{,}45 \\times 10^3 \\text{ N}$",
+        "$54 \\times 10^2 \\text{ N}$",
+        "$5{,}5 \\times 10^3 \\text{ N}$"
+      ],
+      "correta": "E",
+      "explicacao": "Escrevendo $5455$ em notação científica com dois algarismos significativos, olhamos os dois primeiros dígitos (5 e 4) e o seguinte (5). Como o dígito após o 4 é 5, arredondamos o 4 para cima, tornando-o 5. O número fica $5{,}5 \\times 10^3\\text{ N}$. A alternativa $5{,}4 \\times 10^3$ erra ao não arredondar, e $5{,}50 \\times 10^3$ possui três significativos.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "arredondamento",
+      "enunciado": "Em um projeto de fundação, Renan calcula a carga distribuída e obtém um valor intermediário bruto de $45{,}748\\text{ N/m}$. Por exigência de norma técnica, o valor final deve ser expresso com exatamente três algarismos significativos. Qual é o valor arredondado correto que Renan deve registrar no relatório?",
+      "alternativas": [
+        "$45{,}0\\text{ N/m}$",
+        "$45{,}8\\text{ N/m}$",
+        "$46{,}0\\text{ N/m}$",
+        "$45{,}7\\text{ N/m}$",
+        "$45{,}75\\text{ N/m}$"
+      ],
+      "correta": "D",
+      "explicacao": "O número com três algarismos significativos deve conter os dígitos $4$, $5$ e o terceiro dígito que é o $7$. Como o primeiro dígito a ser eliminado é o $4$ (que vem logo após o $7$, formando $45{,}748$), e $4$ é menor que 5, apenas eliminamos os algarismos subsequentes sem alterar o anterior, obtendo $45{,}7\\text{ N/m}$. O erro $45{,}8$ decorre de um arredondamento incorreto do número 4 para cima; $45{,}75$ mantém quatro dígitos; e $46{,}0$ altera indevidamente o algarismo das unidades.",
+      "fonte": "gemini"
+    }
+  ]
+}

@@ -1,0 +1,455 @@
+{
+  "aula": "fisica-m01-a04",
+  "questoes": [
+    {
+      "dificuldade": "facil",
+      "assunto": "prefixos decimais",
+      "enunciado": "Para estimar o comprimento de um trecho de tubulação em uma obra, você mediu 3,5 quilômetros. Quantos metros isso representa?",
+      "alternativas": [
+        "35.000 metros",
+        "3.500.000 metros",
+        "35 metros",
+        "350 metros",
+        "3.500 metros"
+      ],
+      "correta": "E",
+      "explicacao": "O prefixo quilo (k) significa multiplicar por 1.000. Logo, multiplicamos 3,5 por 1.000, obtendo 3.500 metros. Quem errou a vírgula pode ter marcado valores menores ou maiores por engano nas potências de dez.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "fator de conversão",
+      "enunciado": "Ao detalhar uma planta baixa, você precisa converter uma medida de 450 centímetros para metros. Qual é o valor correto?",
+      "alternativas": [
+        "450 metros",
+        "4,5 metros",
+        "45 metros",
+        "0,45 metros",
+        "0,045 metros"
+      ],
+      "correta": "B",
+      "explicacao": "Como 1 metro equivale a 100 centímetros, dividimos 450 por 100, resultando em 4,5 metros. Dividir por 10 leva a 45 e dividir por 1.000 leva a 0,45, que são erros comuns de contagem de zeros.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "unidades de área e volume",
+      "enunciado": "Uma laje possui uma área de 3 m². Qual é o valor dessa área expressa em centímetros quadrados (cm²)?",
+      "alternativas": [
+        "300.000 cm²",
+        "300 cm²",
+        "30 cm²",
+        "30.000 cm²",
+        "3.000 cm²"
+      ],
+      "correta": "D",
+      "explicacao": "Como 1 m equivale a 100 cm, ao elevar ao quadrado temos 1 m² = 10.000 cm². Multiplicando 3 por 10.000, obtemos 30.000 cm². Quem multiplicou apenas por 100 encontrou 300 cm², esquecendo que a unidade é quadrada.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "conversão de velocidade",
+      "enunciado": "Um veículo de carga transita na via de acesso ao canteiro de obras a uma velocidade de 72 km/h. Qual é a velocidade desse veículo em metros por segundo (m/s)?",
+      "alternativas": [
+        "20 m/s",
+        "259,2 m/s",
+        "15 m/s",
+        "25 m/s",
+        "10 m/s"
+      ],
+      "correta": "A",
+      "explicacao": "Para converter de km/h para m/s, dividimos o valor por 3,6. Calculando 72 / 3,6, obtemos 20 m/s. Multiplicar por 3,6 por engano geraria o valor absurdo de 259,2 m/s.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "prefixos decimais",
+      "enunciado": "Um ensaio de laboratório registrou a espessura de uma película de tinta protetora como 2 milímetros. Qual é essa medida em metros?",
+      "alternativas": [
+        "2.000 m",
+        "0,02 m",
+        "0,002 m",
+        "0,2 m",
+        "20 m"
+      ],
+      "correta": "C",
+      "explicacao": "O prefixo mili (m) significa dividir por 1.000 (ou multiplicar por 10^-3). Portanto, 2 dividido por 1.000 é igual a 0,002 m. Deslocar a vírgula de forma incorreta leva aos demais erros.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "fator de conversão",
+      "enunciado": "Você comprou barras de aço com comprimento total de 1,2 quilômetro. Quantos centímetros isso representa?",
+      "alternativas": [
+        "1.200 cm",
+        "12.000.000 cm",
+        "120.000 cm",
+        "12.000 cm",
+        "1.200.000 cm"
+      ],
+      "correta": "C",
+      "explicacao": "Sabemos que 1 km = 1.000 m e 1 m = 100 cm, logo 1 km = 100.000 cm. Multiplicando 1,2 por 100.000, obtemos 120.000 cm. Errar uma das conversões intermedias geraria 12.000 ou 1.200.000.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "unidades de área e volume",
+      "enunciado": "Um reservatório de água possui um volume interno de 5 m³. Sabendo que 1 m³ equivale a 1.000 litros, qual é a capacidade desse reservatório em litros?",
+      "alternativas": [
+        "50.000 litros",
+        "500 litros",
+        "5.000.000 litros",
+        "50 litros",
+        "5.000 litros"
+      ],
+      "correta": "E",
+      "explicacao": "Basta multiplicar o volume em metros cúbicos pelo fator 1.000. Logo, 5 x 1.000 = 5.000 litros. Erros comuns decorrem de esquecer o expoente cúbico e usar apenas 100.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "conversão de velocidade",
+      "enunciado": "Um guindaste opera movimentando componentes verticalmente a uma taxa de 10 m/s. Qual é essa velocidade expressa em km/h?",
+      "alternativas": [
+        "2,78 km/h",
+        "36 km/h",
+        "360 km/h",
+        "18 km/h",
+        "60 km/h"
+      ],
+      "correta": "B",
+      "explicacao": "Para converter de m/s para km/h, multiplicamos o valor por 3,6. Logo, 10 x 3,6 = 36 km/h. Dividir por 3,6 por engano levaria a 2,78 km/h.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "prefixos decimais",
+      "enunciado": "Em um projeto estrutural, uma barra de aço tem comprimento de 2.500 milímetros. Qual é o seu comprimento em metros?",
+      "alternativas": [
+        "2,5 m",
+        "2.500.000 m",
+        "250 m",
+        "25 m",
+        "0,25 m"
+      ],
+      "correta": "A",
+      "explicacao": "Dividindo 2.500 milímetros por 1.000, obtemos 2,5 metros. Dividir por 100 ou multiplicar por 1.000 gera os distratores comuns.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "fator de conversão",
+      "enunciado": "Uma trena indica que um vão de parede mede 230 centímetros. Quantos metros isso representa?",
+      "alternativas": [
+        "23.000 m",
+        "0,23 m",
+        "23 m",
+        "2,3 m",
+        "2.300 m"
+      ],
+      "correta": "D",
+      "explicacao": "Para passar de centímetros para metros, dividimos por 100. Logo, 230 / 100 = 2,3 metros. Trocar a posição da vírgula resulta nos outros valores.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "prefixos decimais",
+      "enunciado": "Um projeto detalha uma junta de dilatação com 45 micrômetros ($\\mu$m) de largura. Sabendo que o prefixo micro vale $10^{-6}$, qual é essa medida em metros escritos na forma decimal?",
+      "alternativas": [
+        "45.000 m",
+        "0,00045 m",
+        "0,0045 m",
+        "45.000.000 m",
+        "0,000045 m"
+      ],
+      "correta": "E",
+      "explicacao": "O prefixo micro equivale a multiplicar por $10^{-6}$, ou seja, deslocar a vírgula seis casas para a esquerda. Assim, 45 dividido por 1.000.000 é 0,000045 m. Errar a quantidade de zeros é o erro clássico.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "fator de conversão",
+      "enunciado": "Para o cálculo de consumo de material, você precisa somar três trechos de tubulação cujos comprimentos são 1,5 m, 250 cm e 800 mm. Qual é a soma total em metros?",
+      "alternativas": [
+        "48,0 m",
+        "480,0 m",
+        "4,8 m",
+        "1,83 m",
+        "12,0 m"
+      ],
+      "correta": "C",
+      "explicacao": "Convertendo tudo para metros: 250 cm = 2,5 m e 800 mm = 0,8 m. Somando com 1,5 m, temos 1,5 + 2,5 + 0,8 = 4,8 metros. Somar os números sem converter as unidades gera erros crassos como 12 ou 48.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "unidades de área e volume",
+      "enunciado": "Um reservatório prismático armazena 1.500 litros de água. Qual é o volume desse reservatório expresso em metros cúbicos (m³)?",
+      "alternativas": [
+        "0,15 m³",
+        "1.500 m³",
+        "15 m³",
+        "1,5 m³",
+        "150 m³"
+      ],
+      "correta": "D",
+      "explicacao": "Como 1 m³ equivale a 1.000 litros (ou 1.000 dm³), para converter de litros para m³ dividimos por 1.000. Logo, 1.500 / 1.000 = 1,5 m³. Dividir ou multiplicar por 100 gera os outros valores incorretos.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "conversão de velocidade",
+      "enunciado": "Durante um ensaio de frenagem, um veículo desacelera e sua velocidade passa de 108 km/h para 36 km/h em um trecho de pista. Qual foi a variação da velocidade em metros por segundo (m/s)?",
+      "alternativas": [
+        "20 m/s",
+        "72 m/s",
+        "259,2 m/s",
+        "10 m/s",
+        "30 m/s"
+      ],
+      "correta": "A",
+      "explicacao": "A variação em km/h é 108 - 36 = 72 km/h. Convertendo para m/s dividindo por 3,6, temos 72 / 3,6 = 20 m/s. Subtrair após converter individualmente dá o mesmo resultado, enquanto outros valores surgem de erros aritméticos.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "prefixos decimais",
+      "enunciado": "A tensão de escoamento de um aço estrutural é dada como 250 MPa (megapascais). Sabendo que o prefixo mega vale $10^6$, qual é esse valor em Pascais (Pa)?",
+      "alternativas": [
+        "250 Pa",
+        "250.000.000 Pa",
+        "2.500 Pa",
+        "250.000 Pa",
+        "25.000.000 Pa"
+      ],
+      "correta": "B",
+      "explicacao": "O prefixo mega significa multiplicar por $1.000.000$ ($10^6$). Logo, 250 x 1.000.000 = 250.000.000 Pa. Errar a potência de dez reduz incorretamente os zeros.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "fator de conversão",
+      "enunciado": "Para o transporte de um bloco de fundação, a massa informada na nota fiscal é de 2,4 toneladas. Sabendo que 1 tonelada equivale a 1.000 kg, qual é a massa em gramas?",
+      "alternativas": [
+        "24.000.000 g",
+        "2.400.000 g",
+        "240.000 g",
+        "24.000 g",
+        "2.400 g"
+      ],
+      "correta": "B",
+      "explicacao": "Primeiro convertemos toneladas para quilos: 2,4 x 1.000 = 2.400 kg. Depois convertemos quilos para gramas multiplicando por 1.000: 2.400 x 1.000 = 2.400.000 g. Parar na primeira conversão gera um dos distratores.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "unidades de área e volume",
+      "enunciado": "Uma laje retangular mede 4 m de comprimento por 2,5 m de largura. Qual é a área dessa laje expressa em centímetros quadrados (cm²)?",
+      "alternativas": [
+        "10.000.000 cm²",
+        "1.000.000 cm²",
+        "10.000 cm²",
+        "100.000 cm²",
+        "1.000 cm²"
+      ],
+      "correta": "D",
+      "explicacao": "A área em metros quadrados é 4 x 2,5 = 10 m². Como 1 m² = 10.000 cm², multiplicamos 10 por 10.000, obtendo 100.000 cm². Usar 100 em vez de 10.000 leva a erros de escala.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "prefixos decimais",
+      "enunciado": "Em um estudo geotécnico, mediu-se o recalque de uma fundação como sendo 500 micrômetros ($\\mu$m). Qual é esse valor expresso em milímetros (mm)?",
+      "alternativas": [
+        "0,5 mm",
+        "0,05 mm",
+        "500.000 mm",
+        "50 mm",
+        "5 mm"
+      ],
+      "correta": "A",
+      "explicacao": "Sabemos que 1 mm = 1.000 $\\mu$m. Para converter micrômetros para milímetros, dividimos por 1.000. Logo, 500 / 1.000 = 0,5 mm.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "fator de conversão",
+      "enunciado": "Uma tubulação de esgoto tem diâmetro de 150 milímetros. Qual é o valor desse diâmetro expresso em decímetros (dm)?",
+      "alternativas": [
+        "15 dm",
+        "1.500 dm",
+        "1,5 dm",
+        "0,15 dm",
+        "15.000 dm"
+      ],
+      "correta": "C",
+      "explicacao": "Sabemos que 1 dm = 100 mm (pois 1 dm = 0,1 m e 1 mm = 0,001 m, logo 1 dm = 10 cm = 100 mm). Dividindo 150 por 100, obtemos 1,5 dm. Outra forma: 150 mm = 0,15 m, e 0,15 m x 10 dm/m = 1,5 dm.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "unidades de área e volume",
+      "enunciado": "Um pilar de concreto tem seção transversal quadrada de 20 cm por 20 cm e altura de 3 metros. Qual é o volume desse pilar em metros cúbicos (m³)?",
+      "alternativas": [
+        "1.200 m³",
+        "0,012 m³",
+        "1,2 m³",
+        "12 m³",
+        "0,12 m³"
+      ],
+      "correta": "E",
+      "explicacao": "Convertendo a seção para metros: 0,2 m por 0,2 m. A área é 0,2 x 0,2 = 0,04 m². Multiplicando pela altura de 3 m, o volume é 0,04 x 3 = 0,12 m³. Quem multiplicou direto 20 x 20 x 3 sem converter cometeu erro dimensional grosseiro.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "unidades de área e volume",
+      "enunciado": "Para impermeabilizar uma laje, um projetista especifica um consumo de tinta de 300 gramas por metro quadrado ($g/m^2$). Se a laje possui uma área de $50.000\\text{ cm}^2$, qual será a massa total de tinta necessária em quilogramas (kg)?",
+      "alternativas": [
+        "150 kg",
+        "1,5 kg",
+        "15 kg",
+        "1.500 kg",
+        "0,15 kg"
+      ],
+      "correta": "B",
+      "explicacao": "Primeiro convertemos a área para metros quadrados: $50.000\\text{ cm}^2 / 10.000 = 5\\text{ m}^2$. A massa de tinta é $5\\text{ m}^2 \\times 300\\text{ g/m}^2 = 1.500\\text{ gramas}$. Convertendo gramas para quilogramas dividindo por 1.000, obtemos 1,5 kg. Erros na conversão da área levam aos demais valores.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "prefixos decimais",
+      "enunciado": "Em um laboratório de materiais, a rigidez de uma liga metálica é expresso em GPa (gigapascais). Se um elemento estrutural suporta uma tensão de $2\\text{ }\\times\\text{ }10^9\\text{ Pa}$, qual é essa tensão expressa em MPa (megapascais)?",
+      "alternativas": [
+        "2.000 MPa",
+        "200 MPa",
+        "20 MPa",
+        "20.000 MPa",
+        "2 MPa"
+      ],
+      "correta": "A",
+      "explicacao": "Sabemos que $1\\text{ GPa} = 10^9\\text{ Pa}$ e $1\\text{ MPa} = 10^6\\text{ Pa}$. Logo, $2\\text{ }\\times\\text{ }10^9\\text{ Pa} = 2.000\\text{ }\\times\\text{ }10^6\\text{ Pa} = 2.000\\text{ MPa}$. Quem subtraiu os expoentes de forma incorreta marcou alternativas erradas.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "fator de conversão",
+      "enunciado": "Um projeto hidráulico adota uma vazão de projeto de $54\\text{ litros por hora (L/h)}$. Qual é o valor dessa vazão expresso em centímetros cúbicos por segundo ($cm^3/s$)?",
+      "alternativas": [
+        "1,5 cm^3/s",
+        "0,015 cm^3/s",
+        "15 cm^3/s",
+        "1.500 cm^3/s",
+        "150 cm^3/s"
+      ],
+      "correta": "C",
+      "explicacao": "Sabemos que $1\\text{ litro} = 1\\text{ dm}^3 = 1.000\\text{ cm}^3$. Logo, $54\\text{ L/h} = 54.000\\text{ cm}^3/\\text{h}$. Como $1\\text{ hora} = 3.600\\text{ segundos}$, dividimos $54.000$ por $3.600$, obtendo $15\\text{ cm}^3/\\text{s}$. Errar a conversão do tempo ou do volume gera os distratores.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "unidades de área e volume",
+      "enunciado": "Uma caixa d'água cilíndrica tem capacidade de $2,5\\text{ m}^3$. Sabendo que $1\\text{ m}^3 = 1.000\\text{ litros}$ e que a densidade da água é $1\\text{ kg/litro}$, qual é a massa total da água contida no reservatório, expressa em toneladas?",
+      "alternativas": [
+        "2.500 toneladas",
+        "25 toneladas",
+        "0,25 toneladas",
+        "0,0025 toneladas",
+        "2,5 toneladas"
+      ],
+      "correta": "E",
+      "explicacao": "O volume é $2,5\\text{ m}^3$, que equivalem a $2.500\\text{ litros}$. Como cada litro de água tem massa de $1\\text{ kg}$, a massa total é $2.500\\text{ kg}$. Como $1\\text{ tonelada} = 1.000\\text{ kg}$, dividimos $2.500$ por $1.000$, obtendo $2,5\\text{ toneladas}$. Errar a conversão final de quilos para toneladas gera os demais valores.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "prefixos decimais",
+      "enunciado": "A deformação específica de uma viga sob carga é de $250\\text{ }\\mu\\text{m/m}$ (micrômetros por metro). Qual é esse valor adimensional expresso na forma decimal pura (sem prefixo)?",
+      "alternativas": [
+        "0,00000025",
+        "250.000",
+        "0,000025",
+        "0,00025",
+        "0,025"
+      ],
+      "correta": "D",
+      "explicacao": "O prefixo micro vale $10^{-6}$. Portanto, $250\\text{ }\\mu\\text{m/m} = 250 \\times 10^{-6} = 0,00025$. Errar o número de casas decimais na potência negativa leva aos distratores.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "fator de conversão",
+      "enunciado": "Uma placa metálica possui massa específica de $7.850\\text{ kg/m}^3$. Qual é o valor dessa massa específica expressa em gramas por centímetro cúbico ($g/cm^3$)?",
+      "alternativas": [
+        "0,785 g/cm^3",
+        "7,85 g/cm^3",
+        "78,5 g/cm^3",
+        "0,00785 g/cm^3",
+        "7.850.000 g/cm^3"
+      ],
+      "correta": "B",
+      "explicacao": "Para converter de $kg/m^3$ para $g/cm^3$, dividimos o valor por $1.000$. Logo, $7.850 / 1.000 = 7,85\\text{ g/cm}^3$. Multiplicar em vez de dividir gera o valor absurdo de milhões.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "unidades de área e volume",
+      "enunciado": "O projeto de uma fundação exige a escavação de uma vala com seção transversal retangular de $80\\text{ cm}$ de largura por $1,5\\text{ m}$ de profundidade e comprimento de $20\\text{ m}$. Qual é o volume total de solo escavado em metros cúbicos ($m^3$)?",
+      "alternativas": [
+        "24 m^3",
+        "2.400 m^3",
+        "24.000 m^3",
+        "240 m^3",
+        "2,4 m^3"
+      ],
+      "correta": "A",
+      "explicacao": "Padronizando as unidades em metros: largura = $80\\text{ cm} = 0,8\\text{ m}$; profundidade = $1,5\\text{ m}$; comprimento = $20\\text{ m}$. O volume é o produto das três dimensões: $0,8 \\times 1,5 \\times 20 = 24\\text{ m}^3$. Esquecer de converter a largura de cm para metros gera um erro de escala de cem vezes.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "prefixos decimais",
+      "enunciado": "Um extensômetro mede a variação de comprimento em um cabo de ponte e registra $0,002\\text{ metros}$. Qual é essa medida expressa em milímetros e micrômetros, respectivamente?",
+      "alternativas": [
+        "$2.000 mm e 2.000.000 \\mu m$",
+        "$20 mm e 20.000 \\mu m$",
+        "$0,2 mm e 200 \\mu m$",
+        "$200 mm e 200.000 \\mu m$",
+        "$2 mm e 2.000 \\mu m$"
+      ],
+      "correta": "E",
+      "explicacao": "Convertendo para milímetros multiplicando por $1.000$: $0,002 \\times 1.000 = 2\\text{ mm}$. Convertendo para micrômetros multiplicando por $1.000.000$: $0,002 \\times 1.000.000 = 2.000\\text{ }\\mu\\text{m}$. A alternativa correta apresenta ambos os valores corretos em sequência.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "fator de conversão",
+      "enunciado": "Em uma obra de terraplanagem, um caminhão basculante transporta $12\\text{ m}^3$ de brita. Sabendo que a densidade aparente solta da brita é $1.500\\text{ kg/m}^3$, qual é a massa total da carga transportada em toneladas?",
+      "alternativas": [
+        "18.000 toneladas",
+        "1.800 toneladas",
+        "18 toneladas",
+        "180 toneladas",
+        "1,8 toneladas"
+      ],
+      "correta": "C",
+      "explicacao": "Calculamos a massa em quilos multiplicando o volume pela densidade: $12\\text{ m}^3 \\times 1.500\\text{ kg/m}^3 = 18.000\\text{ kg}$. Em seguida, convertemos para toneladas dividindo por $1.000$: $18.000 / 1.000 = 18\\text{ toneladas}$. Erros aritméticos na multiplicação ou divisão por mil geram os distratores.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "unidades de área e volume",
+      "enunciado": "Um reservatório cúbico possui aresta interna igual a $200\\text{ cm}$. Qual é a capacidade total de armazenamento desse reservatório expressa em metros cúbicos ($m^3$)?",
+      "alternativas": [
+        "0,8 m^3",
+        "2,0 m^3",
+        "20,0 m^3",
+        "8,0 m^3",
+        "80,0 m^3"
+      ],
+      "correta": "D",
+      "explicacao": "Convertendo a aresta para metros: $200\\text{ cm} = 2\\text{ metros}$. O volume do cubo é a aresta ao cubo: $V = (2\\text{ m})^3 = 8\\text{ m}^3$. Quem dividiu a aresta por 100 e esqueceu de elevar o volume ao cubo cometeu um erro conceitual clássico de escala.",
+      "fonte": "gemini"
+    }
+  ]
+}

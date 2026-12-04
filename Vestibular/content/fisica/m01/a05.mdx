@@ -1,0 +1,173 @@
+export const meta = {
+  objetivos: [
+    "Compreender a utilidade da notação científica para representar números muito grandes ou muito pequenos",
+    "Aprender a converter números decimais comuns para o formato de notação científica",
+    "Identificar a mantissa e o expoente em uma expressão de potência de dez",
+    "Realizar conversões inversas da notação científica para a forma decimal expandida",
+  ],
+  duracaoMin: 25,
+  assuntos: ["notação científica", "potências de dez", "mantissa", "ordem de grandeza"],
+  preRequisitos: ["fisica-m01-a04"],
+};
+
+## Para que serve
+
+Na Engenharia Civil, você vai lidar com valores extremos. Imagine calcular a resistência de uma ponte: a carga que ela suporta pode chegar a milhões de Newtons ($10^6$ N). Por outro lado, ao estudar a dilatação térmica de uma viga de aço, você verá deformações minúsculas, na casa dos milionésimos de metro ($10^{-6}$ m).
+
+Escrever todos esses zeros é trabalhoso e facilita erros de digitação. A notação científica resolve isso, "encolhendo" o número para um formato padrão.
+
+<Destaque tipo="engenharia">
+O Módulo de Elasticidade do aço, que mede sua rigidez, é de aproximadamente $210.000.000.000$ Pa (Pascals). Em notação científica, escrevemos apenas $2{,}1 \times 10^{11}$ Pa. É muito mais limpo e prático para cálculos estruturais.
+</Destaque>
+
+## O conceito fundamental
+
+A notação científica é uma forma de escrever números usando potências de base 10. Todo número escrito nesse formato segue esta estrutura:
+
+$$m \times 10^n$$
+
+Onde:
+- **$m$ (Mantissa ou Coeficiente):** Deve ser um número real maior ou igual a 1 e menor que 10 ($1 \leq m < 10$).
+- **$10$:** É a base decimal.
+- **$n$ (Expoente):** É um número inteiro que indica quantas casas a vírgula "andou".
+
+Se o número original é grande (maior que 1), o expoente $n$ será positivo. Se o número original é pequeno (entre 0 e 1), o expoente $n$ será negativo.
+
+## Transformando números grandes
+
+Para transformar um número grande em notação científica, você deve deslocar a vírgula para a esquerda até que reste apenas um algarismo diferente de zero antes dela. O número de casas que a vírgula andou será o seu expoente positivo.
+
+Vamos ver o passo a passo com o número $45.000$:
+
+1. Identifique a vírgula. Em números inteiros, ela está escondida no final: $45000{,}0$.
+2. Desloque a vírgula para a esquerda:
+   - Uma casa: $4500,0$
+   - Duas casas: $450,00$
+   - Três casas: $45,000$
+   - Quatro casas: $4,5000$ (Paramos aqui, pois $4{,}5$ está entre 1 e 10).
+3. O resultado é $4{,}5 \times 10^4$.
+
+<MiniQuiz
+  pergunta="Como representamos a distância da Terra ao Sol, de aproximadamente 150.000.000 km, em notação científica?"
+  alternativas={[
+    "15 × 10⁷ km",
+    "1,5 × 10⁸ km",
+    "1,5 × 10⁷ km",
+    "0,15 × 10⁹ km"
+  ]}
+  correta={1}
+  explicacao="A vírgula anda 8 casas para a esquerda até chegar entre o 1 e o 5, resultando em 1,5. Logo, o expoente é 8."
+/>
+
+## Transformando números pequenos
+
+Para números menores que 1 (como $0,000025$), a lógica é a mesma, mas a vírgula anda para a direita e o expoente será negativo.
+
+Exemplo com $0,00082$:
+
+1. Desloque a vírgula para a direita:
+   - Uma casa: $0,0082$
+   - Duas casas: $0,082$
+   - Três casas: $0,82$
+   - Quatro casas: $8,2$ (Paramos aqui, pois $8{,}2$ está entre 1 e 10).
+2. Como andamos 4 casas para a direita, o expoente é $-4$.
+3. O resultado é $8{,}2 \times 10^{-4}$.
+
+<Destaque tipo="atencao">
+Um erro comum é esquecer o sinal negativo em números pequenos. Lembre-se: expoente negativo significa que o número real é uma fração minúscula, menor que 1.
+</Destaque>
+
+## Visualizando as potências de dez
+
+Para entender por que usamos a base 10, veja como o valor cresce ou diminui rapidamente conforme o expoente muda. No gráfico abaixo, você pode ver a função $y = 10^x$. Note como, para valores positivos de $x$, o gráfico sobe muito rápido.
+
+<Grafico
+  titulo="Crescimento das Potências de 10"
+  funcoes={[{ expr: "10^x", rotulo: "10^x", cor: "var(--marca)" }]}
+  x={[-2, 2]}
+  y={[0, 100]}
+  rotuloX="Expoente (n)"
+  rotuloY="Valor"
+/>
+
+Observe que:
+- Quando $n = 1$, o valor é $10$.
+- Quando $n = 2$, o valor é $100$.
+- Quando $n = -1$, o valor é $0,1$.
+- Quando $n = -2$, o valor é $0,01$.
+
+## Exemplos Resolvidos
+
+Vamos praticar com situações que você encontrará nos livros de Física da UFRGS.
+
+<Exemplo titulo="Exemplo 1: Diâmetro de um grão de areia">
+Um grão de areia fina tem cerca de $0,00006$ metros de diâmetro. Escreva esse valor em notação científica.
+
+**Passo a passo:**
+1. A vírgula deve ficar depois do $6$.
+2. Contamos as casas: $0,00006 \rightarrow 0,0006 \rightarrow 0,006 \rightarrow 0,06 \rightarrow 0,6 \rightarrow 6$.
+3. Foram 5 casas para a direita.
+4. Resultado: $6 \times 10^{-5}$ m.
+</Exemplo>
+
+<Exemplo titulo="Exemplo 2: Velocidade da luz">
+A velocidade da luz no vácuo é de $299.792.458$ m/s. Arredonde para $300.000.000$ m/s e escreva em notação científica.
+
+**Passo a passo:**
+1. A vírgula está no final. Ela deve ir para depois do primeiro $3$.
+2. Contamos as casas para a esquerda: $300.000.000 \rightarrow 30.000.000 \rightarrow 3.000.000 \rightarrow 300.000 \rightarrow 30.000 \rightarrow 3.000 \rightarrow 300 \rightarrow 30 \rightarrow 3$.
+3. Foram 8 casas para a esquerda.
+4. Resultado: $3 \times 10^8$ m/s.
+</Exemplo>
+
+## Voltando para a forma decimal
+
+Às vezes, você recebe um dado em notação científica e precisa "abri-lo" para entender melhor sua magnitude.
+
+- Se o expoente é **positivo**, mova a vírgula para a **direita**, preenchendo com zeros se necessário.
+- Se o expoente é **negativo**, mova a vírgula para a **esquerda**, preenchendo com zeros.
+
+**Exemplo:** $5{,}27 \times 10^3$
+O expoente é 3. Movemos a vírgula 3 casas para a direita:
+$5{,}27 \rightarrow 52{,}7 \rightarrow 527 \rightarrow 5270$.
+Resposta: $5.270$.
+
+**Exemplo:** $1{,}8 \times 10^{-2}$
+O expoente é -2. Movemos a vírgula 2 casas para a esquerda:
+$1{,}8 \rightarrow 0{,}18 \rightarrow 0{,}018$.
+Resposta: $0,018$.
+
+<MiniQuiz
+  pergunta="Qual é a forma decimal do número 4,02 × 10⁻³?"
+  alternativas={[
+    "4020",
+    "0,402",
+    "0,0402",
+    "0,00402"
+  ]}
+  correta={3}
+  explicacao="O expoente -3 indica que devemos mover a vírgula 3 casas para a esquerda: 4,02 -> 0,402 -> 0,0402 -> 0,00402."
+/>
+
+## Por que a mantissa deve ser entre 1 e 10?
+
+Você pode encontrar números como $45 \times 10^2$. Embora o valor matemático esteja correto ($4.500$), isso **não** é considerado notação científica padrão. O padrão exige que haja apenas um dígito diferente de zero antes da vírgula.
+
+Isso é importante para a **Ordem de Magnitude**, um conceito que veremos mais adiante, e para facilitar a comparação rápida entre dois números. Ao olhar para $2 \times 10^5$ e $8 \times 10^7$, você sabe instantaneamente que o segundo é cerca de 100 vezes maior que o primeiro apenas olhando para os expoentes.
+
+<Resumo>
+- A notação científica tem o formato $m \times 10^n$, onde $1 \leq m < 10$.
+- **Números grandes:** vírgula para a esquerda, expoente positivo.
+- **Números pequenos:** vírgula para a direita, expoente negativo.
+- O expoente indica o número de casas decimais que a vírgula se deslocou.
+- É essencial na engenharia para evitar erros com muitos zeros e facilitar cálculos de escala.
+</Resumo>
+
+<Cartoes itens={[
+  { frente: "Qual a regra para a mantissa (m) na notação científica?", verso: "Ela deve ser maior ou igual a 1 e menor que 10 (1 ≤ m < 10)." },
+  { frente: "Se a vírgula anda para a esquerda, o expoente é positivo ou negativo?", verso: "O expoente é positivo." },
+  { frente: "O que representa um expoente negativo?", verso: "Representa um número pequeno, entre 0 e 1." },
+  { frente: "Como escrever 0,001 em notação científica?", verso: "1 × 10⁻³" },
+  { frente: "Como escrever 1.000.000 em notação científica?", verso: "1 × 10⁶" },
+  { frente: "Para que serve a notação científica na engenharia?", verso: "Para simplificar a leitura e o cálculo com números muito grandes ou muito pequenos." },
+]} />

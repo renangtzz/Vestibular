@@ -1,0 +1,455 @@
+{
+  "aula": "fisica-m01-a02",
+  "questoes": [
+    {
+      "dificuldade": "facil",
+      "assunto": "grandeza física",
+      "enunciado": "No contexto da Física e da Engenharia Civil, para que uma propriedade seja considerada uma grandeza física, é necessário que ela:",
+      "alternativas": [
+        "Possa ser medida objetivamente, sendo expressa por um valor numérico e uma unidade.",
+        "Consista apenas em um número inteiro isolado, sem qualquer símbolo adicional.",
+        "Represente sentimentos como cansaço ou satisfação com o ambiente de trabalho.",
+        "Seja sempre medida em quilômetros por hora, independentemente do fenômeno.",
+        "Seja totalmente subjetiva e dependa da percepção visual do observador."
+      ],
+      "correta": "A",
+      "explicacao": "Uma grandeza física exige medição objetiva com instrumento adequado e deve ser registrada obrigatoriamente por um valor numérico seguido de uma unidade de medida. Características subjetivas como sentimentos ou beleza não constituem grandezas físicas.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "medição e unidade padrão",
+      "enunciado": "Ao registrar o resultado de uma medição de comprimento no canteiro de obras como $12\\text{ m}$, o símbolo $\\text{m}$ representa:",
+      "alternativas": [
+        "Uma grandeza puramente subjetiva.",
+        "O valor numérico duplicado da viga.",
+        "O erro máximo tolerado pelo instrumento de medição.",
+        "A unidade de medida padrão utilizada na comparação.",
+        "A grandeza física chamada tempo."
+      ],
+      "correta": "D",
+      "explicacao": "Na expressão de uma medida, a letra ou símbolo que acompanha o número indica a unidade de medida utilizada como referência de comparação. O 'm' refere-se especificamente ao metro, unidade de comprimento.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "grandezas fundamentais e derivadas",
+      "enunciado": "Entre as opções abaixo, indique qual apresenta exclusivamente grandezas físicas fundamentais:",
+      "alternativas": [
+        "Força, densidade e velocidade",
+        "Velocidade, área e volume",
+        "Comprimento, massa e tempo",
+        "Temperatura, volume e massa",
+        "Área, tempo e comprimento"
+      ],
+      "correta": "C",
+      "explicacao": "Comprimento, massa e tempo formam o trio clássico de grandezas fundamentais, pois são medidos diretamente e servem de base para as demais. Área, volume, velocidade e densidade são grandezas derivadas.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "escolha da unidade adequada",
+      "enunciado": "Para medir a espessura de uma placa de vidro a ser instalada em uma janela, a unidade mais prática e adequada entre as opções abaixo é:",
+      "alternativas": [
+        "Quilômetro",
+        "Milímetro",
+        "Metro",
+        "Hora",
+        "Newton"
+      ],
+      "correta": "B",
+      "explicacao": "Como a espessura de um vidro é muito pequena, usar quilômetros ou metros geraria números excessivamente fracionados e difíceis de ler. O milímetro oferece a escala ideal para essa dimensão.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "grandeza física",
+      "enunciado": "Analise as características de um projeto arquitetônico: a altura de um pé-direito, o peso de uma viga de aço e a duração da concretagem de uma laje. Todas essas características são consideradas:",
+      "alternativas": [
+        "Unidades de medida padronizadas pelo Sistema Internacional.",
+        "Apenas conceitos subjetivos da arquitetura.",
+        "Apenas estimativas visuais sem necessidade de unidades.",
+        "Grandezas fundamentais que não possuem valor numérico.",
+        "Grandezas físicas que podem ser medidas objetivamente."
+      ],
+      "correta": "E",
+      "explicacao": "Altura, peso (massa) e duração (tempo) são propriedades que admitem medição instrumental direta e rigorosa, caracterizando perfeitamente grandezas físicas.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "medição e unidade padrão",
+      "enunciado": "O ato físico de medir uma grandeza consiste basicamente em:",
+      "alternativas": [
+        "Estimar visualmente o tamanho de um objeto sem usar ferramentas.",
+        "Inventar um número aleatório que pareça adequado ao projeto.",
+        "Desconsiderar a unidade de medida para simplificar os cálculos.",
+        "Comparar a grandeza observada com um padrão de referência adotado.",
+        "Converter automaticamente qualquer valor em quilômetros."
+      ],
+      "correta": "D",
+      "explicacao": "Medir significa comparar uma quantidade desconhecida com uma unidade padrão pré-estabelecida para saber quantas vezes esse padrão cabe na quantidade avaliada.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "grandezas fundamentais e derivadas",
+      "enunciado": "A área de uma laje retangular é obtida multiplicando-se o comprimento pela largura. Sabendo que cada uma dessas dimensões é um comprimento, a área é classificada como:",
+      "alternativas": [
+        "Uma grandeza fundamental.",
+        "Uma grandeza subjetiva.",
+        "Uma unidade de tempo.",
+        "Uma grandeza adimensional.",
+        "Uma grandeza derivada."
+      ],
+      "correta": "E",
+      "explicacao": "Grandezas como a área, que nascem da combinação matemática de grandezas fundamentais por meio de multiplicações ou divisões, são chamadas de grandezas derivadas.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "escolha da unidade adequada",
+      "enunciado": "Para expressar a distância rodoviária entre duas cidades vizinhas no estado do Rio Grande do Sul, a unidade mais adequada no dia a dia é o:",
+      "alternativas": [
+        "Quilômetro",
+        "Segundo",
+        "Metro",
+        "Centímetro",
+        "Milímetro"
+      ],
+      "correta": "A",
+      "explicacao": "Grandes extensões geográficas exigem múltiplos do metro para evitar números com muitos zeros. O quilômetro é a unidade prática recomendada para distâncias entre cidades.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "grandeza física",
+      "enunciado": "Em um relatório técnico de engenharia, um engenheiro anotou a temperatura ambiente de um galpão. Essa temperatura é:",
+      "alternativas": [
+        "Uma grandeza derivada de tempo.",
+        "Uma grandeza física mensurável.",
+        "Um número adimensional sem significado.",
+        "Uma característica puramente subjetiva.",
+        "Uma unidade de medida de volume."
+      ],
+      "correta": "B",
+      "explicacao": "A temperatura é uma grandeza física que pode ser medida de forma objetiva utilizando instrumentos específicos, como os termômetros.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "medição e unidade padrão",
+      "enunciado": "Qual dos seguintes registros de medida está completo e correto quanto à sua estrutura básica na Física?",
+      "alternativas": [
+        "15",
+        "m 15",
+        "15 m",
+        "metros",
+        "15 / m"
+      ],
+      "correta": "C",
+      "explicacao": "Uma medida completa exige obrigatoriamente o valor numérico seguido imediatamente pela unidade correspondente, como ocorre em 15 m.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "grandezas fundamentais e derivadas",
+      "enunciado": "Uma viga prismática possui seção transversal quadrada de lado igual a $0{,}5\\text{ m}$ e comprimento de $4{,}0\\text{ m}$. O volume de material dessa viga é de:",
+      "alternativas": [
+        "$2{,}0 m³$",
+        "$1{,}0 m³$",
+        "$0{,}5 m³$",
+        "$8{,}0 m³$",
+        "$0{,}25 m³$"
+      ],
+      "correta": "B",
+      "explicacao": "O volume de um prisma é a área da base multiplicada pelo comprimento. A área da base é $0{,}5 \\times 0{,}5 = 0{,}25\\text{ m}^2$. Multiplicando pelo comprimento de $4{,}0\\text{ m}$, temos $0{,}25 \\times 4{,}0 = 1{,}0\\text{ m}^3$.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "escolha da unidade adequada",
+      "enunciado": "Um caminhão carrega $12.000\\text{ kg}$ de brita para uma obra. Para facilitar a comunicação técnica e a leitura em documentos de fornecimento, essa massa é frequentemente reescrita em:",
+      "alternativas": [
+        "12 g",
+        "1.200 t",
+        "120 t",
+        "12 t",
+        "$0{,}012 mg$"
+      ],
+      "correta": "D",
+      "explicacao": "Como $1\\text{ tonelada (t)}$ equivale a $1.000\\text{ kg}$, basta dividir $12.000$ por $1.000$ para obter $12\\text{ t}$, que é a unidade mais prática para grandes massas na construção civil.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "grandeza física",
+      "enunciado": "Um estudante lista quatro itens medidos em laboratório: (I) A cor de uma tinta; (II) O volume de água em um recipiente; (III) O conforto de uma cadeira; (IV) O intervalo de tempo de escoamento. Quais itens representam grandezas físicas?",
+      "alternativas": [
+        "Apenas II e IV.",
+        "Apenas I e III.",
+        "Apenas I e II.",
+        "I, II, III e IV.",
+        "Apenas II, III e IV."
+      ],
+      "correta": "A",
+      "explicacao": "Volume (II) e tempo (IV) são propriedades mensuráveis objetivamente, logo são grandezas físicas. Cor (I) e conforto (III) dependem de percepções sensoriais e subjetivas, não sendo grandezas físicas.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "medição e unidade padrão",
+      "enunciado": "Ao medir o comprimento de uma tubulação, dois técnicos usam padrões diferentes: o primeiro mede em metros e o segundo em centímetros. Se o primeiro encontra $3{,}5\\text{ m}$, o segundo deve encontrar:",
+      "alternativas": [
+        "$0{,}35 cm$",
+        "35 cm",
+        "3.500 cm",
+        "35 cm²",
+        "350 cm"
+      ],
+      "correta": "E",
+      "explicacao": "Como cada metro possui $100\\text{ centímetros}$, basta multiplicar o valor em metros por $100$: $3{,}5 \\times 100 = 350\\text{ cm}$. A alternativa de 35 cm confunde a posição da vírgula.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "grandezas fundamentais e derivadas",
+      "enunciado": "A velocidade média de um veículo de obra é calculada pela razão entre a distância percorrida e o tempo gasto. Se a distância for medida em quilômetros ($\\text{km}$) e o tempo em horas ($\\text{h}$), a unidade da velocidade derivada será:",
+      "alternativas": [
+        "km / h²",
+        "km × h",
+        "km/h",
+        "h / km",
+        "km² / h"
+      ],
+      "correta": "C",
+      "explicacao": "A fórmula da velocidade divide a unidade de comprimento ($\\text{km}$) pela unidade de tempo ($\\text{h}$), resultando na unidade derivada quilômetro por hora ($\\text{km/h}$).",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "escolha da unidade adequada",
+      "enunciado": "Um engenheiro precisa registrar o diâmetro de um pequeno vergalhão de aço e a extensão total de uma rodovia em projeto. As unidades mais adequadas, respectivamente, são:",
+      "alternativas": [
+        "Quilômetro e milímetro",
+        "Milímetro e segundo",
+        "Metro e metro",
+        "Centímetro e grama",
+        "Milímetro e quilômetro"
+      ],
+      "correta": "E",
+      "explicacao": "Vergalhões finos exigem submúltiplos pequenos como o milímetro, enquanto rodovias exigem múltiplos grandes como o quilômetro para manter os números práticos.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "grandeza física",
+      "enunciado": "Se um enunciado de Física afirma que o comprimento de uma viga é $d = 6$, o estudante mais atento percebe imediatamente que o dado está incompleto porque:",
+      "alternativas": [
+        "O número 6 nunca pode representar distâncias.",
+        "Falta a unidade de medida que dá significado físico ao número.",
+        "Falta informar a cor da viga de concreto.",
+        "Falta o nome do fabricante do material.",
+        "A grandeza passou a ser considerada subjetiva."
+      ],
+      "correta": "B",
+      "explicacao": "Um número isolado sem unidade não comunica informação física útil, pois $6\\text{ mm}$ difere drasticamente de $6\\text{ m}$ ou $6\\text{ km}$.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "medição e unidade padrão",
+      "enunciado": "Historicamente, o uso de partes do corpo como o pé ou o palmo para medições oficiais gerava divergências porque:",
+      "alternativas": [
+        "O corpo humano mede apenas grandezas de tempo.",
+        "O uso do corpo humano só se aplica a grandezas derivadas.",
+        "Eram unidades padrão invariáveis em qualquer lugar do planeta.",
+        "As dimensões corporais variam de uma pessoa para outra, impedindo a universalidade.",
+        "Essas unidades mudavam de acordo com o padrão universal fixo."
+      ],
+      "correta": "D",
+      "explicacao": "Como o tamanho do palmo ou do pé varia entre indivíduos, medidas baseadas neles não formam um padrão universal confiável para a engenharia e o comércio.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "grandezas fundamentais e derivadas",
+      "enunciado": "Uma piscina retangular tem $10\\text{ m}$ de comprimento, $5\\text{ m}$ de largura e $2\\text{ m}$ de profundidade. O volume de água necessário para enchê-la completamente é de:",
+      "alternativas": [
+        "100 m³",
+        "50 m³",
+        "200 m³",
+        "20 m³",
+        "17 m³"
+      ],
+      "correta": "A",
+      "explicacao": "Multiplicando as três dimensões fundamentais ($10 \\times 5 \\times 2$), obtemos $100\\text{ m}^3$. A alternativa 50 resulta de esquecer de multiplicar pela profundidade.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "escolha da unidade adequada",
+      "enunciado": "Para quantificar o tempo de cura do concreto em uma laje, medido em dias, a grandeza física envolvida e sua classificação fundamental/derivada correta são:",
+      "alternativas": [
+        "Comprimento e grandeza derivada",
+        "Massa e grandeza derivada",
+        "Tempo e grandeza fundamental",
+        "Velocidade e grandeza fundamental",
+        "Volume e grandeza fundamental"
+      ],
+      "correta": "C",
+      "explicacao": "O tempo é uma grandeza física fundamental. O fato de ser medido em dias, segundos ou horas representa apenas a escolha da unidade adequada para a escala do evento.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "grandezas fundamentais e derivadas",
+      "enunciado": "Um engenheiro calcula a massa de uma viga de concreto sabendo que seu volume é de $2{,}5\\text{ m}^3$ e que a densidade do concreto armado é de $2.500\\text{ kg/m}^3$. A massa da viga é:",
+      "alternativas": [
+        "12.500 kg",
+        "6.250 kg",
+        "5.000 kg",
+        "1.000 kg",
+        "625 kg"
+      ],
+      "correta": "B",
+      "explicacao": "A densidade é uma grandeza derivada dada pela razão entre massa e volume ($\\text{densidade} = \\text{massa} / \\text{volume}$). Logo, a massa é o produto da densidade pelo volume: $2.500\\text{ kg/m}^3 \\times 2{,}5\\text{ m}^3 = 6.250\\text{ kg}$. Multiplicações incorretas levam aos demais valores.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "escolha da unidade adequada",
+      "enunciado": "Durante a elaboração de um orçamento, um projetista soma acidentalmente uma medida de comprimento em metros com uma medida de área em metros quadrados ($5\\text{ m} + 5\\text{ m}^2$). Do ponto de vista dimensional e conceitual da Física, essa operação resulta em:",
+      "alternativas": [
+        "10 m",
+        "10 m²",
+        "10 m³",
+        "50 m/s",
+        "Uma operação fisicamente sem sentido, pois grandezas de naturezas dimensionais diferentes não podem ser somadas diretamente."
+      ],
+      "correta": "E",
+      "explicacao": "Na Física, apenas grandezas de mesma espécie e mesma dimensão podem ser somadas ou subtraídas. Somar comprimento ($\\text{m}$) com área ($\\text{m}^2$) viola as regras básicas de análise dimensional.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "grandeza física",
+      "enunciado": "Um estudante desatento anota a velocidade de um canteiro de obras como $15\\text{ m}^2\\text{/s}$. Analisando a unidade fornecida, conclui-se que o registro está incorreto porque:",
+      "alternativas": [
+        "Faltou multiplicar o valor por mil para virar quilômetros.",
+        "A unidade de tempo deveria estar no numerador.",
+        "A unidade de área ($\\text{m}^2$) não faz parte da composição de uma velocidade, que deve relacionar um único comprimento com o tempo.",
+        "A velocidade é uma grandeza fundamental e não pode ter unidades combinadas.",
+        "A unidade de segundos foi substituída por quilogramas."
+      ],
+      "correta": "C",
+      "explicacao": "A velocidade é a razão entre uma distância (comprimento, em metros) e um tempo (em segundos). A presença de $\\text{m}^2$ indicaria uma taxa de variação de área por tempo, tornando a unidade inadequada para velocidade linear.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "medição e unidade padrão",
+      "enunciado": "Em um canteiro, três operários medem a mesma viga de aço com trenas diferentes. O operário A encontra $1.500\\text{ mm}$, o operário B encontra $150\\text{ cm}$ e o operário C encontra $1{,}5\\text{ m}$. Analisando os três resultados, pode-se afirmar que:",
+      "alternativas": [
+        "Os três operários mediram valores diferentes, sendo o operário A o mais preciso.",
+        "O operário B mediu a área da viga em vez do comprimento.",
+        "Há um erro grave de medição, pois unidades diferentes nunca podem descrever o mesmo objeto.",
+        "Os três resultados representam exatamente o mesmo comprimento físico, expressos em unidades e múltiplos diferentes.",
+        "Apenas o operário C obteve a medida correta."
+      ],
+      "correta": "D",
+      "explicacao": "Como $1.500\\text{ mm} = 150\\text{ cm} = 1{,}5\\text{ m}$, as três leituras são equivalentes. Elas utilizam submúltiplos e múltiplos adequados para expressar a mesma grandeza física.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "grandezas fundamentais e derivadas",
+      "enunciado": "Uma caixa d'água cilíndrica possui raio da base igual a $1\\text{ m}$ e altura de $3\\text{ m}$. Sabendo que o volume de um cilindro é dado por $V = \\text{(pi)} \\times r^2 \\times h$ (considere $\\text{(pi)} \\to 3{,}14$), qual é a unidade e o valor numérico corretos do volume armazenado?",
+      "alternativas": [
+        "9,42 m³",
+        "6,28 m³",
+        "9,42 m",
+        "9,42 m²",
+        "3,14 m³"
+      ],
+      "correta": "A",
+      "explicacao": "Substituindo os valores: $V = 3{,}14 \\times (1\\text{ m})^2 \\times 3\\text{ m} = 3{,}14 \\times 1 \\times 3 = 9{,}42\\text{ m}^3$. A unidade $\\text{m}^3$ confirma o cálculo de volume através do produto de três comprimentos.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "escolha da unidade adequada",
+      "enunciado": "Um pesquisador deseja registrar o tempo de queda de um pequeno grão de areia em um ensaio de laboratório, estimado em $0{,}0003\\text{ h}$. Para evitar números excessivamente fracionados e facilitar a leitura, a escolha de unidade mais adequada para esse registro seria:",
+      "alternativas": [
+        "Metros por segundo",
+        "Segundos",
+        "Anos",
+        "Dias",
+        "Quilômetros"
+      ],
+      "correta": "B",
+      "explicacao": "Horas e dias são grandes demais para eventos instantâneos de laboratório. Converter ou expressar eventos de curta duração em segundos gera números inteiros ou decimais mais fáceis de manusear.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "grandeza física",
+      "enunciado": "Dentre as alternativas a seguir, assinale a única que descreve corretamente uma situação onde ocorre uma grandeza derivada e sua respectiva unidade composta:",
+      "alternativas": [
+        "A medição do intervalo de tempo de uma viagem em horas (h).",
+        "A medição da massa de um saco de cimento em quilogramas (kg).",
+        "O cálculo da densidade de um material obtido pela divisão da massa pelo volume, expresso em $\\text{kg/m}^3$.",
+        "A contagem do número de pavimentos de um edifício sem unidade.",
+        "A medição direta do comprimento de uma trena em metros (m)."
+      ],
+      "correta": "C",
+      "explicacao": "A densidade resulta da divisão de uma grandeza fundamental (massa) por uma grandeza derivada (volume), gerando a unidade composta $\\text{kg/m}^3$. As demais alternativas referem-se a grandezas fundamentais ou números adimensionais.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "medição e unidade padrão",
+      "enunciado": "Em um projeto estrutural, um engenheiro se depara com a seguinte anotação de cálculo de uma viga: $P = 120\\text{ kg} \\times 4\\text{ m}$. Analisando dimensionalmente a expressão, o resultado dessa operação gera:",
+      "alternativas": [
+        "Uma velocidade em quilômetros por hora.",
+        "Uma grandeza fundamental de comprimento.",
+        "Uma grandeza derivada de volume em metros cúbicos.",
+        "Uma grandeza física sem sentido prático convencional para o produto entre massa e comprimento nesta análise.",
+        "Uma área em metros quadrados."
+      ],
+      "correta": "D",
+      "explicacao": "Multiplicar massa ($\\text{kg}$) por comprimento ($\\text{m}$) resulta em $\\text{kg}\\times\\text{m}$, uma unidade que não representa grandezas comuns como área, volume ou velocidade, mostrando que a operação algébrica foi feita sem contexto físico adequado.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "grandezas fundamentais e derivadas",
+      "enunciado": "Um galpão industrial tem formato de paralelepípedo com $20\\text{ m}$ de comprimento, $10\\text{ m}$ de largura e $5\\text{ m}$ de altura. Se quisermos calcular a área total do piso que receberá pintura, a grandeza e a unidade corretas são:",
+      "alternativas": [
+        "Área igual a $200\\text{ m}^2$",
+        "Comprimento igual a $35\\text{ m}$",
+        "Velocidade igual a $2\\text{ m/s}$",
+        "Volume igual a $1.000\\text{ m}^3$",
+        "Área igual a $1.000\\text{ m}^2$"
+      ],
+      "correta": "A",
+      "explicacao": "A área do piso é o produto do comprimento pela largura: $20\\text{ m} \\times 10\\text{ m} = 200\\text{ m}^2$. O volume seria $1.000\\text{ m}^3$, mas a questão pede especificamente a área do piso.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "escolha da unidade adequada",
+      "enunciado": "Um motorista de caminhão viaja por $2\\text{ h}$ a uma velocidade constante de $60\\text{ km/h}$. Ao calcular a distância percorrida multiplicando velocidade por tempo, o resultado numérico e a unidade correta são:",
+      "alternativas": [
+        "30 km",
+        "120 km/h",
+        "120 m³",
+        "30 h/km",
+        "120 km"
+      ],
+      "correta": "E",
+      "explicacao": "Multiplicando $60\\text{ km/h}$ por $2\\text{ h}$, as unidades de tempo ($h$) no numerador e no denominador se cancelam, restando apenas $120\\text{ km}$, que é a unidade correta de distância.",
+      "fonte": "gemini"
+    }
+  ]
+}
