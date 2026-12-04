@@ -1,0 +1,223 @@
+export const meta = {
+  objetivos: [
+    "Compreender o significado da adição e armar contas pelo algoritmo tradicional",
+    "Aplicar as propriedades da adição para simplificar cálculos",
+    "Analisar como a soma varia ao alterar uma ou mais parcelas",
+    "Calcular a soma de sequências numéricas e resolver problemas do cotidiano",
+  ],
+  duracaoMin: 30,
+  assuntos: [
+    "propriedades da adição",
+    "algoritmo da adição",
+    "problemas de adição",
+    "soma de sequências",
+    "variação da soma",
+  ],
+  preRequisitos: ["matematica-m01-a01"],
+};
+
+## Para que serve
+
+Adicionar é a operação matemática que usamos para **juntar** quantidades ou **acrescentar** um valor a outro que já existia. É a primeira ferramenta que você usa para controlar números no dia a dia: somar compras no mercado, juntar distâncias de uma viagem ou conferir a lista de gastos do mês.
+
+<Destaque tipo="engenharia">
+No canteiro de obras, a adição aparece antes mesmo de o primeiro tijolo ser assentado. Para fazer o orçamento de uma casa, o engenheiro soma a área de todos os cômodos, soma os comprimentos de todas as paredes para calcular quantos metros de rodapé ou de fio elétrico serão comprados e soma o peso de cada pavimento para saber a carga total que a fundação precisa suportar.
+</Destaque>
+
+## O algoritmo da adição
+
+Na operação de adição, os números que estamos somando recebem o nome de **parcelas**, e o resultado final é chamado de **soma** ou **total**. Na expressão $12 + 7 = 19$, os números $12$ e $7$ são as parcelas e $19$ é a soma.
+
+Quando os números são grandes, usamos o **algoritmo da adição** (a conta armada). Na aula anterior, você relembrou que cada algarismo ocupa uma posição: unidade, dezena, centena, unidade de milhar. A regra de ouro da conta armada é alinhar **unidade embaixo de unidade**, **dezena embaixo de dezena**, **centena embaixo de centena**, e assim por diante.
+
+Começamos sempre da direita para a esquerda, pela casa das unidades. Se a soma de uma coluna chegar a $10$ ou passar de $10$, escrevemos apenas o algarismo da unidade desse resultado e levamos a dezena para a coluna imediatamente à esquerda. É o famoso **"vai um"**, porque $10$ unidades formam $1$ dezena, e $10$ dezenas formam $1$ centena.
+
+<Exemplo titulo="Somar 378 + 245 usando o algoritmo da adição">
+Primeiro, alinhamos os números pelas ordens: centena com centena, dezena com dezena, unidade com unidade.
+
+| Vai um | Centenas | Dezenas | Unidades |
+| --- | --- | --- | --- |
+| | 1 | 1 | |
+| | 3 | 7 | 8 |
+| + | 2 | 4 | 5 |
+| **Total** | **6** | **2** | **3** |
+
+Acompanhe cada coluna da direita para a esquerda:
+
+1. **Unidades:** $8 + 5 = 13$. Como $13$ equivale a $1$ dezena e $3$ unidades, deixamos o $3$ na coluna das unidades e levamos $1$ para a coluna das dezenas.
+2. **Dezenas:** $1 + 7 + 4 = 12$. Isso representa $12$ dezenas, ou seja, $1$ centena e $2$ dezenas. Deixamos o $2$ nas dezenas e levamos $1$ para as centenas.
+3. **Centenas:** $1 + 3 + 2 = 6$.
+
+Portanto, $378 + 245 = 623$.
+</Exemplo>
+
+<Destaque tipo="atencao">
+Um erro muito comum é alinhar os números pela esquerda. Se você for somar $1.420 + 35$, o $5$ precisa ficar exatamente abaixo do $0$ (ambos são unidades), e o $3$ abaixo do $2$ (ambos são dezenas).
+</Destaque>
+
+## Propriedades da adição
+
+Conhecer as propriedades da adição não serve apenas para decorar nomes. Elas mostram o que você pode fazer livremente para tornar uma conta mais fácil, especialmente de cabeça. Nos números naturais, a adição possui quatro propriedades fundamentais.
+
+- **Propriedade comutativa:** a ordem das parcelas não altera a soma. Para quaisquer números naturais $a$ e $b$, vale:
+
+$$
+a + b = b + a
+$$
+
+Por exemplo, $18 + 5$ dá exatamente o mesmo resultado que $5 + 18$, que é $23$.
+
+- **Propriedade associativa:** ao somar três ou mais números, você pode agrupá-los como preferir sem alterar o resultado. Para quaisquer $a$, $b$ e $c$:
+
+$$
+(a + b) + c = a + (b + c)
+$$
+
+Por exemplo, em $27 + 14 + 6$, fica mais rápido somar primeiro $(14 + 6) = 20$ e depois fazer $27 + 20 = 47$.
+
+- **Elemento neutro:** o número $0$ é o elemento neutro da adição, pois somar zero a qualquer número não muda o seu valor:
+
+$$
+a + 0 = a \quad\text{e}\quad 0 + a = a
+$$
+
+- **Fechamento:** a soma de dois números naturais é sempre outro número natural. Nunca faltará um número natural para responder a uma adição entre eles.
+
+Combinando a propriedade comutativa e a associativa, podemos reorganizar contas longas buscando pares que fechem dezenas ou centenas exatas. Veja: em $35 + 19 + 65 + 1$, trocamos a ordem para $(35 + 65) + (19 + 1) = 100 + 20 = 120$.
+
+<MiniQuiz
+  pergunta="Para calcular 14 + 28 + 86 + 12 mais rápido, um aluno reescreveu a conta como (14 + 86) + (28 + 12). Quais propriedades da adição garantem que o resultado será o mesmo?"
+  alternativas={[
+    "Elemento neutro e fechamento",
+    "Comutativa e associativa",
+    "Apenas elemento neutro",
+    "Apenas fechamento"
+  ]}
+  correta={1}
+  explicacao="A propriedade comutativa permitiu trocar a ordem das parcelas (trazendo o 86 para perto do 14), e a associativa permitiu agrupar os pares com parênteses sem alterar a soma."
+/>
+
+## Variação da soma
+
+O que acontece com o resultado de uma adição se mudarmos o valor de uma das parcelas? Essa análise é muito útil para conferir contas e fazer estimativas rápidas.
+
+- Se **aumentarmos** uma parcela em um valor $k$, a soma total também **aumenta** em $k$. Exemplo: sabemos que $40 + 25 = 65$. Se aumentarmos a primeira parcela em $3$ unidades, passando para $43 + 25$, a nova soma será $65 + 3 = 68$.
+- Se **diminuirmos** uma parcela em um valor $k$, a soma total também **diminui** em $k$.
+- **Compensação:** se aumentarmos uma parcela em $k$ e diminuirmos a outra parcela nesse mesmo valor $k$, as mudanças se anulam e a **soma não muda**. Exemplo: em $39 + 26$, podemos somar $1$ ao $39$ (vira $40$) e tirar $1$ do $26$ (vira $25$). Assim, $39 + 26 = 40 + 25 = 65$.
+
+Observe no gráfico abaixo como a soma total varia de forma constante quando você altera a primeira parcela ($x$) ou desliza o valor da segunda parcela ($b$).
+
+<Grafico
+  titulo="Como a soma muda ao variar as parcelas"
+  funcoes={[{ expr: "x + b", rotulo: "soma = x + b" }]}
+  parametros={[{ nome: "b", rotulo: "Segunda parcela (b)", min: 0, max: 10, passo: 1, valor: 4 }]}
+  pontos={[{ x: 3, y: "3 + b", rotulo: "x = 3" }]}
+  x={[0, 10]}
+  y={[0, 20]}
+  rotuloX="Primeira parcela (x)"
+  rotuloY="Soma total"
+/>
+
+Experimente mover o controle deslizante de $b$: cada vez que você aumenta $b$ em $1$ unidade, toda a linha sobe $1$ unidade no eixo vertical, aumentando o resultado na mesma medida.
+
+## Soma de sequências
+
+Imagine que você precisa somar todos os números naturais de $1$ até $10$:
+
+$$
+1 + 2 + 3 + 4 + 5 + 6 + 7 + 8 + 9 + 10
+$$
+
+Somar um por um funciona, mas dá trabalho e aumenta a chance de erro. Usando as propriedades comutativa e associativa, existe um caminho muito mais inteligente: juntar o primeiro número com o último, o segundo com o penúltimo, e assim por diante.
+
+Observe os pares formados pelas pontas da sequência:
+
+- $1 + 10 = 11$
+- $2 + 9 = 11$
+- $3 + 8 = 11$
+- $4 + 7 = 11$
+- $5 + 6 = 11$
+
+Todos os cinco pares dão exatamente o mesmo resultado: $11$. Logo, a soma total equivale a juntar cinco vezes o número $11$:
+
+$$
+11 + 11 + 11 + 11 + 11 = 55
+$$
+
+Esse método (conhecido historicamente por ter sido usado ainda criança pelo matemático Carl Friedrich Gauss) funciona para qualquer sequência em que a diferença entre números vizinhos é sempre a mesma. Você vai ver na aula de multiplicação como escrever essa contagem de pares de forma ainda mais curta.
+
+<Exemplo titulo="Calcular a soma 2 + 4 + 6 + 8 + 10 + 12 + 14 + 16">
+Temos $8$ números pares em sequência. Vamos agrupar as extremidades formando pares:
+
+- $2 + 16 = 18$
+- $4 + 14 = 18$
+- $6 + 12 = 18$
+- $8 + 10 = 18$
+
+Formamos $4$ pares, e todos somam $18$. Agora basta somar os resultados dos quatro pares:
+
+$$
+18 + 18 + 18 + 18 = 36 + 36 = 72
+$$
+
+Portanto, a soma dessa sequência é $72$.
+</Exemplo>
+
+<MiniQuiz
+  pergunta="Qual é o valor da soma de todos os números naturais de 1 até 6 (ou seja, 1 + 2 + 3 + 4 + 5 + 6)?"
+  alternativas={[
+    "18",
+    "21",
+    "24",
+    "28"
+  ]}
+  correta={1}
+  explicacao="Formando pares das pontas para o meio: (1 + 6) + (2 + 5) + (3 + 4) = 7 + 7 + 7 = 21."
+/>
+
+## Problemas de adição
+
+Na prática da escola, do vestibular e da engenharia, a conta não vem armada. Você recebe um texto e precisa extrair os dados corretos. Para não errar problemas de adição, siga três passos simples:
+
+1. **Leia identificando a ação:** procure situações em que quantidades estão sendo reunidas, acumuladas ou acrescidas.
+2. **Confira as unidades:** só podemos somar valores da mesma natureza e na mesma unidade (metros com metros, reais com reais, quilogramas com quilogramas).
+3. **Arme e confira:** faça o algoritmo alinhando as ordens e use uma estimativa mental para ver se o resultado faz sentido.
+
+<Exemplo titulo="Em uma obra, foram entregues 1.450 tijolos na segunda-feira, 2.380 na terça-feira e 975 na quarta-feira. Quantos tijolos foram entregues ao todo?">
+Queremos juntar as três entregas, todas medidas em unidades de tijolos. Vamos armar a adição alinhando unidades, dezenas, centenas e unidades de milhar:
+
+| Vai um | U. Milhar | Centenas | Dezenas | Unidades |
+| --- | --- | --- | --- | --- |
+| | 1 | 2 | 1 | |
+| | 1 | 4 | 5 | 0 |
+| | 2 | 3 | 8 | 0 |
+| + | | 9 | 7 | 5 |
+| **Total** | **4** | **8** | **0** | **5** |
+
+Passo a passo:
+
+1. **Unidades:** $0 + 0 + 5 = 5$.
+2. **Dezenas:** $5 + 8 + 7 = 20$. Fica $0$ e vão $2$ para as centenas.
+3. **Centenas:** $2 + 4 + 3 + 9 = 18$. Fica $8$ e vai $1$ para a unidade de milhar.
+4. **Unidades de milhar:** $1 + 1 + 2 = 4$.
+
+Foram entregues **4.805 tijolos** ao todo. Fazendo uma estimativa rápida para conferir: $1.450$ é quase $1.500$, $2.380$ é quase $2.400$ e $975$ é quase $1.000$. Somando $1.500 + 2.400 + 1.000 = 4.900$, valor muito próximo do $4.805$ encontrado. A conta está coerente!
+</Exemplo>
+
+<Resumo>
+- Na adição, os termos somados são as **parcelas** e o resultado é a **soma** ou **total**.
+- No **algoritmo da adição**, alinhe unidade abaixo de unidade e comece da direita para a esquerda, usando o "vai um" sempre que uma coluna passar de $9$.
+- As propriedades **comutativa** (trocar a ordem) e **associativa** (reagrupar) permitem facilitar cálculos mentais. O número **$0$** é o elemento neutro.
+- Aumentar ou diminuir uma parcela altera a soma na mesma quantidade. Se você soma um valor a uma parcela e tira o mesmo valor da outra, a soma não muda.
+- Em **sequências regulares**, agrupar os números das extremidades forma pares com a mesma soma.
+</Resumo>
+
+<Cartoes itens={[
+  { frente: "Como se chamam os termos e o resultado de uma adição?", verso: "Os termos somados são as parcelas e o resultado é a soma (ou total)." },
+  { frente: "Qual é a regra de alinhamento no algoritmo da adição?", verso: "Alinhar unidade abaixo de unidade, dezena abaixo de dezena, centena abaixo de centena, começando da direita para a esquerda." },
+  { frente: "O que diz a propriedade comutativa da adição?", verso: "A ordem das parcelas não altera a soma: a + b = b + a." },
+  { frente: "O que diz a propriedade associativa da adição?", verso: "O agrupamento das parcelas não altera a soma: (a + b) + c = a + (b + c)." },
+  { frente: "Qual é o elemento neutro da adição?", verso: "O número 0, pois somar zero a qualquer número não altera o seu valor." },
+  { frente: "O que acontece com a soma se aumentarmos uma parcela em 5 e diminuirmos a outra em 5?", verso: "A soma permanece exatamente a mesma (compensação)." },
+  { frente: "Qual é o truque para somar sequências como 1 + 2 + 3 + ... + 10?", verso: "Agrupar os extremos em pares (1 + 10, 2 + 9, etc.), pois todos os pares têm a mesma soma." },
+]} />

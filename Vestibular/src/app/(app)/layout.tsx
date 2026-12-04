@@ -7,9 +7,9 @@ export default function LayoutApp({ children }: { children: React.ReactNode }) {
     <div className="flex min-h-dvh">
       <BarraLateral />
       <div className="flex min-w-0 flex-1 flex-col">
-        <div className="flex items-center border-b border-borda bg-superficie/80 px-4 py-3 backdrop-blur md:hidden">
+        <header className="flex items-center border-b border-borda bg-superficie/80 px-4 py-3 backdrop-blur md:hidden">
           <Logo />
-        </div>
+        </header>
         {!supabaseConfigurado && (
           <p role="status" className="border-b border-borda bg-superficie-2 px-4 py-2 text-sm text-aviso">
             Modo de visualização: o banco não está configurado, então nada é salvo. Veja o README.

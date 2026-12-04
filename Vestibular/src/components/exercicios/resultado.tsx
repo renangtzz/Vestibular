@@ -59,7 +59,7 @@ export function Resultado({ sessao, correcao }: { sessao: Sessao; correcao: Map<
         <div className="flex flex-col gap-4">
           <p className="text-texto-suave">
             {ROTULO_MODO[sessao.modo]}
-            {origem ? <> · <Link href={origem.href} className="text-marca hover:underline">{origem.aula.titulo}</Link> ({origem.materia.nome}, módulo {origem.modulo.numero})</> : null}
+            {origem ? <> · <Link href={origem.href} className="text-marca underline underline-offset-2">{origem.aula.titulo}</Link> ({origem.materia.nome}, módulo {origem.modulo.numero})</> : null}
             {duracao(sessao.iniciadaEm, sessao.finalizadaEm) ? ` · ${duracao(sessao.iniciadaEm, sessao.finalizadaEm)}` : ""}
             {emBranco ? ` · ${emBranco} sem resposta` : ""}
           </p>

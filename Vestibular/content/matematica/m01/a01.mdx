@@ -1,0 +1,223 @@
+export const meta = {
+  objetivos: [
+    "Identificar os números naturais e aplicar os conceitos de sucessor e antecessor",
+    "Compreender o princípio posicional e a decomposição decimal de um número",
+    "Calcular a quantidade de números naturais em um intervalo fechado",
+    "Determinar a quantidade de algarismos usados para escrever uma sequência numérica",
+  ],
+  duracaoMin: 25,
+  assuntos: [
+    "valor posicional",
+    "sucessor e antecessor",
+    "contagem de naturais",
+    "forma decomposta",
+    "contagem de algarismos",
+  ],
+  preRequisitos: [],
+};
+
+## Para que serve
+
+Toda grande obra de engenharia começa com a contagem exata dos seus elementos. Seja ao quantificar as estacas de fundação de um prédio, organizar o estaqueamento de uma rodovia ou checar os vergalhões de aço de uma viga, você precisa saber contar sem margem para erro.
+
+<Destaque tipo="engenharia">
+No projeto de uma estrada, o traçado é dividido em estacas numeradas a cada 20 metros (estaca 0, estaca 1, estaca 2...). Se um trecho começa na estaca 45 e termina na estaca 120, errar a contagem de elementos significa encomendar caminhões a mais ou a menos de asfalto e brita.
+</Destaque>
+
+## O conjunto dos números naturais
+
+Os números naturais surgiram da necessidade de contar objetos inteiros. Representamos esse conjunto pela letra $\mathbb{N}$:
+
+$$
+\mathbb{N} = \{0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, \dots\}
+$$
+
+O conjunto começa no zero e não tem fim: ele é infinito. Quando queremos nos referir apenas aos naturais positivos (sem o zero), usamos um asterisco:
+
+$$
+\mathbb{N}^* = \{1, 2, 3, 4, 5, \dots\}
+$$
+
+### Sucessor e antecessor
+
+Para qualquer número natural $n$, definimos:
+
+- **Sucessor:** é o número que vem imediatamente depois dele. Obtemos somando uma unidade: $n + 1$.
+- **Antecessor:** é o número que vem imediatamente antes dele. Obtemos subtraindo uma unidade: $n - 1$.
+
+Por exemplo:
+- O sucessor de 15 é $15 + 1 = 16$.
+- O antecessor de 15 é $15 - 1 = 14$.
+
+Dois ou mais números são chamados de **consecutivos** quando vêm em sequência, um após o outro, como 7, 8 e 9.
+
+<Destaque tipo="atencao">
+No conjunto dos números naturais, o número 0 tem sucessor (que é 1), mas **não tem antecessor natural**, pois não existe número natural menor que zero. Números negativos pertencem a outro conjunto (os inteiros), que veremos mais adiante.
+</Destaque>
+
+<MiniQuiz
+  pergunta="Qual é a soma entre o antecessor de 40 e o sucessor de 19?"
+  alternativas={["58", "59", "60", "61"]}
+  correta={1}
+  explicacao="O antecessor de 40 é 39 (40 - 1). O sucessor de 19 é 20 (19 + 1). Somando os dois: 39 + 20 = 59."
+/>
+
+## O sistema de numeração decimal e o valor posicional
+
+O sistema que usamos no dia a dia é o **sistema decimal** (ou indo-arábico). Ele possui duas características fundamentais:
+
+1. **Base 10:** usamos exatamente dez símbolos, chamados de **algarismos** ou dígitos: $0, 1, 2, 3, 4, 5, 6, 7, 8$ e $9$. Agrupamos as quantidades de 10 em 10:
+   - 10 unidades formam 1 dezena ($10$).
+   - 10 dezenas formam 1 centena ($100$).
+   - 10 centenas formam 1 unidade de milhar ($1.000$).
+
+2. **Princípio posicional:** o valor de um algarismo depende da casa (posição) que ele ocupa no número.
+
+Diferenciamos dois tipos de valor para cada algarismo:
+- **Valor absoluto:** o valor próprio do símbolo, isolado (o algarismo 7 sempre vale 7).
+- **Valor relativo (ou posicional):** quanto ele representa de acordo com a sua posição.
+
+Observe o número $4.742$:
+- O algarismo 4 aparece duas vezes.
+- O 4 da direita está na casa das dezenas: seu valor posicional é $4 \times 10 = 40$.
+- O 4 da esquerda está na casa das unidades de milhar: seu valor posicional é $4 \times 1.000 = 4.000$.
+
+| Classe dos milhares | | | Classe das unidades simples | | |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| Centena de milhar | Dezena de milhar | Unidade de milhar | Centena | Dezena | Unidade |
+| - | - | 4 | 7 | 4 | 2 |
+
+## Forma decomposta de um número
+
+Escrever um número na forma decomposta significa expressá-lo como a soma dos valores posicionais de cada um dos seus algarismos.
+
+Veja a decomposição do número $3.582$:
+
+$$
+3.582 = 3.000 + 500 + 80 + 2
+$$
+
+Ou, destacando a multiplicação pela base 10:
+
+$$
+3.582 = 3 \times 1.000 + 5 \times 100 + 8 \times 10 + 2 \times 1
+$$
+
+Na álgebra, essa ideia é valiosa. Se dissermos que um número de dois algarismos tem dezena $d$ e unidade $u$, o valor desse número não é $d \cdot u$, e sim:
+
+$$
+N = 10 \cdot d + u
+$$
+
+Mude o valor do algarismo das dezenas no gráfico abaixo e observe como o valor total do número varia em função do algarismo das unidades.
+
+<Grafico
+  titulo="Valor do número de dois algarismos: N = 10d + u"
+  funcoes={[{ expr: "10*d + x", rotulo: "Valor do número N" }]}
+  parametros={[{ nome: "d", rotulo: "Dezena (d)", min: 1, max: 9, passo: 1, valor: 3 }]}
+  pontos={[{ x: 5, y: "10*d + 5", rotulo: "u = 5" }]}
+  x={[0, 9]}
+  y={[0, 100]}
+  rotuloX="Algarismo da unidade (u)"
+  rotuloY="Valor total (N)"
+/>
+
+## Contagem de números naturais em um intervalo
+
+Imagine que você precisa verificar as armaduras de concreto instaladas em pilares numerados consecutivamente de 12 até 37. Quantos pilares existem ao todo?
+
+O erro mais comum é fazer a subtração direta: $37 - 12 = 25$. Mas essa resposta está errada!
+
+Pense em um exemplo menor: quantos números existem de 3 até 5?
+Eles são: 3, 4 e 5. Ao todo, são **3 números**.
+Se fizermos apenas $5 - 3$, o resultado é 2. Isso acontece porque a subtração simples $b - a$ mede a distância entre os pontos, deixando o primeiro elemento de fora da contagem.
+
+Para contar todos os números naturais de $a$ até $b$, incluindo os dois extremos, usamos a regra:
+
+$$
+\text{Quantidade} = b - a + 1
+$$
+
+<Exemplo titulo="Contando elementos consecutivos em uma obra">
+Em um canteiro de obras, as estacas de fundação foram marcadas do número 14 ao número 48, inclusive. Quantas estacas foram cravadas no solo?
+
+Aplicando a relação com $a = 14$ e $b = 48$:
+
+$$
+\text{Quantidade} = 48 - 14 + 1 = 34 + 1 = 35
+$$
+
+Foram cravadas **35 estacas**.
+</Exemplo>
+
+Se o problema pedir os números estritamente **entre** $a$ e $b$ (sem incluir nem $a$ nem $b$), devemos subtrair 1 em vez de somar:
+
+$$
+\text{Quantidade entre } a \text{ e } b = b - a - 1
+$$
+
+<MiniQuiz
+  pergunta="Quantos números naturais existem de 23 até 87, incluindo ambos?"
+  alternativas={["64", "65", "66", "63"]}
+  correta={1}
+  explicacao="Usamos a relação b - a + 1: fazemos 87 - 23 + 1 = 64 + 1 = 65 números."
+/>
+
+## Contagem de algarismos
+
+Outro problema clássico de contagem consiste em descobrir quantos algarismos (dígitos) são necessários para escrever uma sequência de números naturais.
+
+Para resolver esse tipo de problema sem confusão, dividimos os números em blocos de acordo com a quantidade de algarismos:
+
+1. **Números de 1 algarismo (de 1 a 9):**
+   - Quantidade de números: $9 - 1 + 1 = 9$ números.
+   - Total de algarismos: $9 \times 1 = 9$ algarismos.
+
+2. **Números de 2 algarismos (de 10 a 99):**
+   - Quantidade de números: $99 - 10 + 1 = 90$ números.
+   - Total de algarismos: $90 \times 2 = 180$ algarismos.
+
+3. **Números de 3 algarismos (de 100 a 999):**
+   - Quantidade de números: $999 - 100 + 1 = 900$ números.
+   - Total de algarismos: $900 \times 3 = 2.700$ algarismos.
+
+<Exemplo titulo="Numerando as páginas de um relatório técnico">
+Um relatório de sondagem do solo tem suas páginas numeradas de 1 até 142. Quantos algarismos foram digitados no total para numerar todas as páginas?
+
+Separamos a contagem pelas ordens de grandeza:
+
+1. Páginas de 1 algarismo (de 1 a 9):
+$$9 - 1 + 1 = 9 \text{ números} \quad\Rightarrow\quad 9 \times 1 = 9 \text{ algarismos}$$
+
+2. Páginas de 2 algarismos (de 10 a 99):
+$$99 - 10 + 1 = 90 \text{ números} \quad\Rightarrow\quad 90 \times 2 = 180 \text{ algarismos}$$
+
+3. Páginas de 3 algarismos (de 100 a 142):
+$$142 - 100 + 1 = 43 \text{ números} \quad\Rightarrow\quad 43 \times 3 = 129 \text{ algarismos}$$
+
+Somamos os totais parciais:
+
+$$
+\text{Total} = 9 + 180 + 129 = 318
+$$
+
+Foram digitados **318 algarismos**.
+</Exemplo>
+
+<Resumo>
+- O conjunto dos naturais é $\mathbb{N} = \{0, 1, 2, 3, \dots\}$. O zero é o menor natural e não possui antecessor em $\mathbb{N}$.
+- O sucessor de $n$ é $n + 1$; o antecessor de $n$ é $n - 1$.
+- O sistema decimal é posicional: a posição de cada algarismo determina seu valor multiplicativo por potências de 10.
+- Na forma decomposta, explicitamos o valor de cada ordem: $100c + 10d + u$.
+- De $a$ até $b$ (com ambos inclusos), existem $b - a + 1$ números naturais.
+- Para contar algarismos em sequências, agrupe os números pela quantidade de dígitos (1 dígito, 2 dígitos, 3 dígitos...).
+</Resumo>
+
+<Cartoes itens={[
+  { frente: "O zero tem antecessor no conjunto dos números naturais?", verso: "Não. O zero é o menor elemento de N; ele só possui antecessor no conjunto dos números inteiros." },
+  { frente: "Qual a diferença entre valor absoluto e valor posicional?", verso: "Valor absoluto é o próprio valor do algarismo isolado. Valor posicional depende da ordem (casa decimal) que ele ocupa." },
+  { frente: "Como se escreve algebricamente um número de dois algarismos d (dezena) e u (unidade)?", verso: "10d + u." },
+  { frente: "Quantos números naturais existem de a até b, incluindo ambos?", verso: "b - a + 1." },
+  { frente: "Quantos números naturais de 2 algarismos existem?", verso: "Existem 90 números (de 10 a 99, calculados por 99 - 10 + 1)." },
+  { frente: "Por que não podemos apenas fazer b - a para contar os elementos de um intervalo?", verso: "Porque a subtração simples b - a mede a distância entre eles e exclui o primeiro elemento da contagem." },
+]} />

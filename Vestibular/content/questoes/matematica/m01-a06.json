@@ -1,0 +1,455 @@
+{
+  "aula": "matematica-m01-a06",
+  "questoes": [
+    {
+      "dificuldade": "facil",
+      "assunto": "tabuada de multiplicação",
+      "enunciado": "Utilizando a propriedade comutativa e os padrões fundamentais da tabuada, qual é o resultado correto da multiplicação de 7 por 8?",
+      "alternativas": [
+        "48",
+        "72",
+        "56",
+        "54",
+        "64"
+      ],
+      "correta": "C",
+      "explicacao": "O produto de 7 por 8 é um dos seis resultados fundamentais que devemos guardar na memória (7 x 8 = 56). Quem erra costuma confundir com 6 x 8 = 48 ou 8 x 8 = 64.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "cálculo mental na adição e subtração",
+      "enunciado": "Um encanador tinha 43 conexões em seu estoque e recebeu mais 35. Usando a estratégia de decompor os números em dezenas e unidades, qual o total de conexões?",
+      "alternativas": [
+        "78",
+        "88",
+        "75",
+        "82",
+        "85"
+      ],
+      "correta": "A",
+      "explicacao": "Somando as dezenas (40 + 30 = 70) e as unidades (3 + 5 = 8), obtemos 70 + 8 = 78. Erros comuns ocorrem ao esquecer de somar alguma unidade ou somar errado os valores.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "cálculo mental na multiplicação e divisão",
+      "enunciado": "Para multiplicar um número por 5 de cabeça, uma ótima estratégia é multiplicá-lo por 10 e depois dividir por 2. Aplicando essa regra para 18 x 5, qual é o resultado?",
+      "alternativas": [
+        "100",
+        "90",
+        "80",
+        "85",
+        "95"
+      ],
+      "correta": "B",
+      "explicacao": "Fazendo 18 x 10 obtemos 180, e a metade de 180 é 90. Quem esquece de dividir por 2 acaba marcando 180.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "cálculo mental na multiplicação e divisão",
+      "enunciado": "Na divisão mental por 4, a regra prática indica tirar a metade do número duas vezes seguidas. Se você precisa dividir 120 tijolos em 4 pilhas iguais, quantas peças ficam em cada pilha?",
+      "alternativas": [
+        "40",
+        "20",
+        "25",
+        "30",
+        "35"
+      ],
+      "correta": "D",
+      "explicacao": "A metade de 120 é 60, e a metade de 60 é 30. Dividir apenas uma vez por 2 levaria ao erro de 60.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "decomposição numérica",
+      "enunciado": "Qual das seguintes alternativas representa corretamente a decomposição do número 14 usada para calcular 14 x 6 mentalmente pela propriedade distributiva?",
+      "alternativas": [
+        "5 + 9",
+        "20 - 6",
+        "7 + 7",
+        "12 + 2",
+        "10 + 4"
+      ],
+      "correta": "E",
+      "explicacao": "A decomposição mais simples em dezenas e unidades para facilitar a multiplicação é 10 + 4. Multiplicando cada parte por 6 temos (10 x 6) + (4 x 6) = 60 + 24 = 84.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "cálculo mental na adição e subtração",
+      "enunciado": "Para resolver a subtração 92 - 47 usando o arredondamento e a compensação, qual número redondo é mais prático subtrair primeiro?",
+      "alternativas": [
+        "40",
+        "45",
+        "50",
+        "60",
+        "55"
+      ],
+      "correta": "C",
+      "explicacao": "Arredondamos 47 para 50, que é uma dezena cheia muito fácil de subtrair de 92. Depois, compensamos devolvendo as 3 unidades que tiramos a mais.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "cálculo mental na multiplicação e divisão",
+      "enunciado": "Para dividir 180 por 5 mentalmente, podemos usar o inverso de multiplicar por 5: dividir por 10 e multiplicar por 2. Qual é o resultado dessa divisão?",
+      "alternativas": [
+        "18",
+        "36",
+        "45",
+        "32",
+        "40"
+      ],
+      "correta": "B",
+      "explicacao": "Dividindo 180 por 10 temos 18, e o dobro de 18 é 36. Se o aluno esquecer de multiplicar por 2, ficará apenas com 18.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "tabuada de multiplicação",
+      "enunciado": "Qual dos seguintes produtos da tabuada resulta em 42, sendo frequentemente citado entre os resultados que exigem atenção redobrada?",
+      "alternativas": [
+        "8 x 8",
+        "6 x 8",
+        "7 x 7",
+        "6 x 6",
+        "6 x 7"
+      ],
+      "correta": "E",
+      "explicacao": "O produto 6 x 7 é igual a 42. Já 6 x 6 é 36, 7 x 7 é 49, 6 x 8 é 48 e 8 x 8 é 64.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "cálculo mental na adição e subtração",
+      "enunciado": "Utilizando a estratégia de arredondar e compensar na soma 48 + 37, tiramos 2 de 37 e damos para o 48. A nova conta com números redondos fica:",
+      "alternativas": [
+        "50 + 35",
+        "52 + 35",
+        "45 + 40",
+        "50 + 37",
+        "48 + 35"
+      ],
+      "correta": "A",
+      "explicacao": "Ao tirar 2 de 37, sobra 35. Ao dar 2 para 48, formamos 50. A operação equivalente é 50 + 35 = 85.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "cálculo mental na multiplicação e divisão",
+      "enunciado": "Para calcular rapidamente 340 dividido por 10 de cabeça, qual procedimento básico devemos executar?",
+      "alternativas": [
+        "Subtrair 10 unidades",
+        "Multiplicar por 2",
+        "Dividir o número por 2",
+        "Cortar um zero do final",
+        "Adicionar um zero no final"
+      ],
+      "correta": "D",
+      "explicacao": "Dividir um número terminado em zero por 10 equivale a eliminar um zero do final, resultando em 34.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "cálculo mental na adição e subtração",
+      "enunciado": "Um depósito de obra tinha 240 blocos. Foram usados 87 de manhã, e depois chegaram 65 novos blocos à tarde. Quantos blocos ficaram no depósito ao final do dia?",
+      "alternativas": [
+        "208",
+        "212",
+        "230",
+        "218",
+        "224"
+      ],
+      "correta": "D",
+      "explicacao": "Fazendo 240 - 87 por compensação (240 - 90 + 3 = 153) e somando os 65 que chegaram (153 + 65 = 218), encontramos 218 blocos. Erros comuns de sinal na compensação levam a desvios de algumas unidades.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "cálculo mental na multiplicação e divisão",
+      "enunciado": "Usando o truque do dobro e da metade (dividir um fator por 2 e multiplicar o outro por 2), qual é a forma mais simples de calcular mentalmente o produto 16 x 25?",
+      "alternativas": [
+        "8 x 50 e depois 4 x 100",
+        "16 x 50 e depois 32 x 100",
+        "32 x 12,5 e depois 64 x 6,25",
+        "32 x 50 e depois 64 x 100",
+        "8 x 25 e depois 4 x 50"
+      ],
+      "correta": "A",
+      "explicacao": "Dividindo 16 por 2 e dobrando 25, temos 8 x 50. Repetindo o processo (metade de 8 é 4, dobro de 50 é 100), obtemos 4 x 100 = 400.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "cálculo mental na multiplicação e divisão",
+      "enunciado": "Para calcular mentalmente 14 x 6 aplicando a distributiva por decomposição, qual dos cálculos parciais representa corretamente a separação em dezenas e unidades?",
+      "alternativas": [
+        "(10 x 6) + (10 x 4)",
+        "(7 x 6) + (7 x 6)",
+        "(14 x 5) + (14 x 1)",
+        "(10 x 4) + (6 x 6)",
+        "(10 x 6) + (4 x 6)"
+      ],
+      "correta": "E",
+      "explicacao": "Decompondo 14 em 10 + 4 e multiplicando cada parcela por 6, temos (10 x 6) + (4 x 6) = 60 + 24 = 84.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "cálculo mental na adição e subtração",
+      "enunciado": "Qual das seguintes opções apresenta o passo a passo correto para calcular mentalmente a subtração 134 - 58 usando arredondamento?",
+      "alternativas": [
+        "134 - 60 - 2 = 72",
+        "134 - 60 + 2 = 76",
+        "134 - 50 - 8 = 76",
+        "134 - 50 + 8 = 92",
+        "130 - 50 + 4 = 84"
+      ],
+      "correta": "B",
+      "explicacao": "Subtraímos 60 em vez de 58 (tirando 2 a mais) e depois somamos 2 para compensar: 134 - 60 = 74, e 74 + 2 = 76.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "cálculo mental na multiplicação e divisão",
+      "enunciado": "Uma equipe de obra precisa distribuir 180 telhas igualmente em 5 pilhas e guardar 144 azulejos em 4 caixas iguais. Quantas peças vão em cada pilha de telhas e em cada caixa de azulejos, respectivamente?",
+      "alternativas": [
+        "30 e 32",
+        "36 e 40",
+        "36 e 36",
+        "40 e 36",
+        "45 e 36"
+      ],
+      "correta": "C",
+      "explicacao": "Dividindo 180 por 5 (180 / 10 x 2) temos 36. Dividindo 144 por 4 (metade duas vezes: 72 e depois 36) também temos 36. Ambas dão 36.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "tabuada de multiplicação",
+      "enunciado": "Ao analisar a tabuada do 4, a estratégia recomendada é dobrar o número duas vezes seguidas. Se aplicarmos essa regra para 4 x 7, quais são os dois valores intermediários e finais obtidos?",
+      "alternativas": [
+        "12 e 24",
+        "14 e 28",
+        "21 e 42",
+        "16 e 32",
+        "14 e 56"
+      ],
+      "correta": "B",
+      "explicacao": "O dobro de 7 é 14, e o dobro de 14 é 28. Logo, 4 x 7 = 28.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "cálculo mental na multiplicação e divisão",
+      "enunciado": "Para calcular 23 x 8 de cabeça, decompondo o primeiro fator, qual é a operação algébrica correta equivalente?",
+      "alternativas": [
+        "(23 x 5) + (23 x 3)",
+        "(20 + 8) x (3 + 8)",
+        "(20 x 8) + (3 x 8)",
+        "(20 x 3) + (8 x 8)",
+        "(20 x 8) x (3 x 8)"
+      ],
+      "correta": "C",
+      "explicacao": "Decompondo 23 em 20 + 3, aplicamos a distributiva: (20 x 8) + (3 x 8) = 160 + 24 = 184.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "cálculo mental na adição e subtração",
+      "enunciado": "Qual é o resultado da operação de cálculo mental 148 dividido por 2, quebrando o número em centenas e dezenas (100 e 48)?",
+      "alternativas": [
+        "84",
+        "82",
+        "72",
+        "74",
+        "64"
+      ],
+      "correta": "D",
+      "explicacao": "A metade de 100 é 50, e a metade de 48 é 24. Somando as partes, 50 + 24 = 74.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "decomposição numérica",
+      "enunciado": "Para somar mentalmente 54 + 28 usando arredondamento no segundo número, qual alteração devemos fazer no total ao final?",
+      "alternativas": [
+        "Subtrair 4",
+        "Não alterar nada",
+        "Somar 2",
+        "Somar 4",
+        "Subtrair 2"
+      ],
+      "correta": "E",
+      "explicacao": "Arredondamos 28 para 30 somando 2 a mais. A conta fica 54 + 30 = 84. Como adicionamos 2 a mais do que devíamos, subtraímos 2 para compensar: 84 - 2 = 82.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "cálculo mental na multiplicação e divisão",
+      "enunciado": "Um engenheiro precisa calcular rapidamente a área de uma sala de 6 metros por 7 metros antes de pedir o piso. Qual propriedade da multiplicação garante que o resultado é o mesmo quer se faça 6 x 7 ou 7 x 6?",
+      "alternativas": [
+        "Propriedade comutativa",
+        "Cancelamento",
+        "Elemento neutro",
+        "Propriedade distributiva",
+        "Propriedade associativa"
+      ],
+      "correta": "A",
+      "explicacao": "A propriedade comutativa estabelece que a ordem dos fatores não altera o produto, permitindo inverter os números para facilitar a lembrança da tabuada.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "cálculo mental na multiplicação e divisão",
+      "enunciado": "Em um canteiro de obras, um mestre de obras precisa calcular o total de peças para uma laje que receberá 24 fileiras com 25 blocos especiais cada uma. Usando sucessivas aplicações do truque do dobro e da metade, qual é o total exato de peças?",
+      "alternativas": [
+        "400",
+        "1200",
+        "600",
+        "500",
+        "800"
+      ],
+      "correta": "C",
+      "explicacao": "Aplicando o truque do dobro e da metade: 24 x 25 vira 12 x 50, que por sua vez vira 6 x 100 = 600. Quem errar o encadeamento das metades pode achar valores incorretos como 400 ou 800.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "cálculo mental na adição e subtração",
+      "enunciado": "Uma construtora registrou o seguinte fluxo de sacos de cimento em três momentos do dia: começou com 315 sacos, usou 138 de manhã e recebeu uma carga de 187 à tarde. Qual o saldo final exato de sacos de cimento no almoxarifado?",
+      "alternativas": [
+        "364",
+        "346",
+        "354",
+        "372",
+        "384"
+      ],
+      "correta": "A",
+      "explicacao": "Calculando a primeira parte por compensação: 315 - 138 = 315 - 140 + 2 = 175 + 2 = 177. Agora somando a entrega da tarde: 177 + 187. Quebrando em dezenas/unidades ou arredondando 187 para 190 (-3): 177 + 190 - 3 = 367 - 3 = 364. Erros comuns de compensação levam a desvios de 3 ou 6 unidades.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "cálculo mental na multiplicação e divisão",
+      "enunciado": "Para conferir um orçamento de revestimento, um engenheiro precisa multiplicar 36 por 15 mentalmente. Aplicando a técnica de dividir um fator por 2 e dobrar o outro, qual sequência de passos intermediários resolve o problema com precisão?",
+      "alternativas": [
+        "12 x 45 = 540",
+        "72 x 7,5 = 540",
+        "18 x 30 = 480",
+        "18 x 30 = 540",
+        "9 x 60 = 540"
+      ],
+      "correta": "D",
+      "explicacao": "Metade de 36 é 18, e o dobro de 15 é 30. A nova conta 18 x 30 é resolvida multiplicando 18 por 3 e acrescentando um zero, resultando em 540.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "cálculo mental na adição e subtração",
+      "enunciado": "Numa situação de controle de estoque de vigas metálicas, um cálculo rápido exige subtrair 496 de 823. Usando arredondamento do subtraendo para 500 e compensando o resultado, qual é o valor correto?",
+      "alternativas": [
+        "331",
+        "329",
+        "325",
+        "323",
+        "327"
+      ],
+      "correta": "E",
+      "explicacao": "Subtraindo 500 de 823 obtemos 323. Como subtraímos 4 a mais do que 496 (pois 500 - 496 = 4), devemos devolver 4 ao resultado: 323 + 4 = 327. Se o aluno somar em vez de devolver, errará o sinal.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "cálculo mental na multiplicação e divisão",
+      "enunciado": "Ao planejar a distribuição de 360 litros de impermeabilizante em baldes de 5 litros, um técnico faz a divisão mental invertendo a operação para multiplicação e divisão por 10. Quantos baldes serão preenchidos?",
+      "alternativas": [
+        "60",
+        "72",
+        "80",
+        "54",
+        "36"
+      ],
+      "correta": "B",
+      "explicacao": "Dividir por 5 equivale a dividir por 10 e multiplicar por 2. Logo, 360 / 10 = 36, e o dobro de 36 é 72. Dividir apenas por 10 levaria ao erro de 36.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "decomposição numérica",
+      "enunciado": "Para efetuar a multiplicação 17 x 12 estritamente de cabeça por decomposição distributiva, separando o segundo fator em 10 + 2, qual soma de produtos parciais deve ser calculada?",
+      "alternativas": [
+        "(10 x 10) + (7 x 2)",
+        "(17 x 1) + (17 x 2)",
+        "(17 x 12) + (0 x 0)",
+        "(10 x 12) + (7 x 2)",
+        "(17 x 10) + (17 x 2)"
+      ],
+      "correta": "E",
+      "explicacao": "Aplicando a distributiva mantendo o primeiro número inteiro e quebrando o segundo, temos 17 x (10 + 2) = (17 x 10) + (17 x 2) = 170 + 34 = 204.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "cálculo mental na multiplicação e divisão",
+      "enunciado": "Um operador de guindaste precisa estimar o peso total de 48 caixas idênticas, sabendo que cada uma pesa 25 kg. Utilizando o truque do dobro e da metade aplicado duas vezes, qual é o peso total estimado?",
+      "alternativas": [
+        "1000 kg",
+        "1200 kg",
+        "1400 kg",
+        "1500 kg",
+        "1600 kg"
+      ],
+      "correta": "B",
+      "explicacao": "Aplicando a estratégia: 48 x 25 vira metade e dobro (24 x 50), que repetido vira (12 x 100) = 1200 kg. Erros de contagem de passos levariam a 1000 ou 1400.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "tabuada de multiplicação",
+      "enunciado": "Durante a conferência de vigas em uma planta estrutural, um engenheiro precisa calcular 7 x 7 e 8 x 6 rapidamente. A soma desses dois produtos fundamentais da tabuada é:",
+      "alternativas": [
+        "105",
+        "91",
+        "97",
+        "101",
+        "95"
+      ],
+      "correta": "C",
+      "explicacao": "O produto 7 x 7 é 49, e o produto 8 x 6 (ou 6 x 8) é 48. Somando os dois resultados: 49 + 48 = 97. (Usando compensação: 49 + 50 - 2 = 97).",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "cálculo mental na multiplicação e divisão",
+      "enunciado": "Para calcular mentalmente o valor de 560 dividido por 4, usando o método de extrair a metade duas vezes seguidas, quais são os dois valores obtidos em sequência?",
+      "alternativas": [
+        "280 e 120",
+        "260 e 130",
+        "240 e 120",
+        "280 e 140",
+        "300 e 150"
+      ],
+      "correta": "D",
+      "explicacao": "A primeira metade de 560 é 280. A metade de 280 é 140. Erros de cálculo na primeira dezena levam a alternativas incorretas.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "tabuada de multiplicação",
+      "enunciado": "Para conferir rapidamente o orçamento de uma estrutura metálica, um engenheiro precisa somar os resultados de dois produtos críticos da tabuada frequentemente lembrados com cautela: o produto entre 7 e 8, e o produto entre 6 e 8. Qual é a soma exata desses dois valores?",
+      "alternativas": [
+        "104",
+        "96",
+        "112",
+        "120",
+        "128"
+      ],
+      "correta": "A",
+      "explicacao": "O produto 7 x 8 resulta em 56, e o produto 6 x 8 resulta em 48. Somando os dois resultados de cabeça usando decomposição: 56 + 48 = 50 + 40 + 6 + 8 = 90 + 14 = 104. O erro mais comum é confundir 7 x 8 com 64 (que é 8 x 8), levando a somas erradas como 112 ou 120.",
+      "fonte": "gemini"
+    }
+  ]
+}

@@ -5,7 +5,13 @@
       "dificuldade": "facil",
       "assunto": "valor posicional",
       "enunciado": "No número 4.725, qual é o valor posicional do algarismo 7?",
-      "alternativas": ["7", "70", "700", "7.000", "725"],
+      "alternativas": [
+        "7",
+        "70",
+        "700",
+        "7.000",
+        "725"
+      ],
       "correta": "C",
       "explicacao": "O 7 está na casa das **centenas** (terceira posição da direita para a esquerda). Valor posicional = $7 \\cdot 100 = 700$."
     },
@@ -13,7 +19,13 @@
       "dificuldade": "facil",
       "assunto": "sucessor e antecessor",
       "enunciado": "Qual é o sucessor de 999?",
-      "alternativas": ["998", "1.000", "9.991", "1.001", "990"],
+      "alternativas": [
+        "998",
+        "1.000",
+        "9.991",
+        "1.001",
+        "990"
+      ],
       "correta": "B",
       "explicacao": "O sucessor de um número natural $n$ é $n + 1$. Logo, $999 + 1 = 1.000$."
     },
@@ -21,7 +33,13 @@
       "dificuldade": "medio",
       "assunto": "contagem de naturais",
       "enunciado": "Quantos números naturais existem de 15 até 84, incluindo os dois?",
-      "alternativas": ["68", "69", "70", "71", "84"],
+      "alternativas": [
+        "68",
+        "69",
+        "70",
+        "71",
+        "84"
+      ],
       "correta": "C",
       "explicacao": "De $a$ até $b$, incluindo os extremos, há $b - a + 1$ números: $84 - 15 + 1 = 70$. O erro comum é fazer só $84 - 15 = 69$ e esquecer um dos extremos."
     },
@@ -29,7 +47,13 @@
       "dificuldade": "medio",
       "assunto": "forma decomposta",
       "enunciado": "O número $3 \\cdot 10^4 + 5 \\cdot 10^2 + 8$ é igual a:",
-      "alternativas": ["3.580", "30.508", "35.008", "30.580", "300.508"],
+      "alternativas": [
+        "3.580",
+        "30.508",
+        "35.008",
+        "30.580",
+        "300.508"
+      ],
       "correta": "B",
       "explicacao": "$3 \\cdot 10^4 = 30.000$, $5 \\cdot 10^2 = 500$ e somamos 8: $30.000 + 500 + 8 = 30.508$. Repare que não há dezenas nem milhares, por isso aparecem zeros nessas casas."
     },
@@ -37,7 +61,13 @@
       "dificuldade": "dificil",
       "assunto": "valor posicional",
       "enunciado": "Usando cada um dos algarismos 3, 0, 7 e 5 exatamente uma vez, qual é a diferença entre o **maior** e o **menor** número natural de quatro algarismos que se pode formar?",
-      "alternativas": ["4.473", "7.530", "4.523", "7.035", "4.427"],
+      "alternativas": [
+        "4.473",
+        "7.530",
+        "4.523",
+        "7.035",
+        "4.427"
+      ],
       "correta": "A",
       "explicacao": "Maior: algarismos em ordem decrescente, $7.530$. Menor: o 0 não pode começar (o número teria só três algarismos), então começa pelo menor não nulo: $3.057$. Diferença: $7.530 - 3.057 = 4.473$."
     },
@@ -45,9 +75,375 @@
       "dificuldade": "dificil",
       "assunto": "contagem de algarismos",
       "enunciado": "Numa obra, as estacas de fundação são numeradas de 1 a 120. Quantos algarismos são pintados ao todo?",
-      "alternativas": ["120", "240", "252", "261", "360"],
+      "alternativas": [
+        "120",
+        "240",
+        "252",
+        "261",
+        "360"
+      ],
       "correta": "C",
       "explicacao": "De 1 a 9: $9$ números de 1 algarismo = 9. De 10 a 99: $90$ números de 2 algarismos = 180. De 100 a 120: $21$ números de 3 algarismos = 63. Total: $9 + 180 + 63 = 252$."
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "valor posicional",
+      "enunciado": "No número natural $5.328$, qual é o valor posicional do algarismo $3$?",
+      "alternativas": [
+        "3.000",
+        "30",
+        "30.000",
+        "3",
+        "300"
+      ],
+      "correta": "E",
+      "explicacao": "O algarismo 3 está na terceira posição a partir da direita, o que corresponde à casa das centenas. Portanto, o seu valor posicional é $3 \\times 100 = 300$. O erro de responder 3 confunde valor posicional com valor absoluto, enquanto 3.000 e 30 correspondem, respectivamente, às ordens de unidades de milhar e dezenas.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "sucessor e antecessor",
+      "enunciado": "Qual é a soma entre o sucessor de $85$ e o antecessor de $85$?",
+      "alternativas": [
+        "172",
+        "171",
+        "169",
+        "170",
+        "168"
+      ],
+      "correta": "D",
+      "explicacao": "O sucessor de 85 é $85 + 1 = 86$ e o antecessor de 85 é $85 - 1 = 84$. Somando os dois valores, obtemos $86 + 84 = 170$. Erros comuns acontecem ao somar 85 duas vezes sem tirar e colocar a unidade, resultando em 170 pela soma direta ou errando o cálculo aritmético básico.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "contagem de naturais",
+      "enunciado": "Em um canteiro de obras, estacas de fundação foram cravadas em sequência do número $10$ até o número $25$, incluindo ambos. Quantas estacas foram cravadas?",
+      "alternativas": [
+        "35",
+        "14",
+        "15",
+        "25",
+        "16"
+      ],
+      "correta": "E",
+      "explicacao": "Para contar números em um intervalo fechado, usamos a fórmula $b - a + 1$. Substituindo os valores, temos $25 - 10 + 1 = 15 + 1 = 16$. O erro de achar 15 ocorre quando se faz apenas a subtração direta sem somar 1, deixando o primeiro elemento de fora.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "forma decomposta",
+      "enunciado": "O número $7.042$ escrito na forma decomposta por potências de $10$ corresponde a:",
+      "alternativas": [
+        "$7 \\cdot 100 + 4 \\cdot 10 + 2$",
+        "$7 \\cdot 1.000 + 4 \\cdot 100 + 2$",
+        "$7 \\cdot 10.000 + 4 \\cdot 10 + 2$",
+        "$7 \\cdot 1.000 + 4 \\cdot 10 + 2$",
+        "$7.000 + 400 + 2$"
+      ],
+      "correta": "D",
+      "explicacao": "Analisando cada ordem de 7.042, temos 7 unidades de milhar ($7 \\cdot 1.000$), zero centenas, 4 dezenas ($4 \\cdot 10$) e 2 unidades ($2$). A alternativa correta explicita exatamente essa soma. Outras alternativas erram ao colocar centenas onde há zero ou trocar os valores posicionais.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "contagem de algarismos",
+      "enunciado": "Quantos algarismos são necessários para escrever a sequência de números naturais de $1$ até $9$, inclusive?",
+      "alternativas": [
+        "9",
+        "10",
+        "8",
+        "1",
+        "18"
+      ],
+      "correta": "A",
+      "explicacao": "De 1 até 9, todos os números possuem apenas um algarismo. Como temos 9 números nessa faixa ($9 - 1 + 1 = 9$), multiplicamos a quantidade de números por 1, totalizando $9 \\times 1 = 9$ algarismos.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "valor posicional",
+      "enunciado": "No número $9.452$, qual algarismo ocupa a ordem das dezenas?",
+      "alternativas": [
+        "5",
+        "4",
+        "9",
+        "0",
+        "2"
+      ],
+      "correta": "A",
+      "explicacao": "No sistema decimal, olhando da direita para a esquerda, a primeira casa é a unidade (2), a segunda é a dezena (5), a terceira é a centena (4) e a quarta é a unidade de milhar (9). Logo, o algarismo das dezenas é o 5.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "sucessor e antecessor",
+      "enunciado": "Qual é o antecessor do sucessor do número $49$?",
+      "alternativas": [
+        "47",
+        "48",
+        "50",
+        "49",
+        "51"
+      ],
+      "correta": "D",
+      "explicacao": "O sucessor de 49 é $49 + 1 = 50$. Em seguida, o antecessor de 50 é $50 - 1 = 49$. Aplicar operações inversas consecutivas retorna ao próprio número original.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "contagem de naturais",
+      "enunciado": "Quantos números naturais existem estritamente entre $10$ e $20$ (sem incluir nem o $10$ nem o $20$)?",
+      "alternativas": [
+        "12",
+        "8",
+        "11",
+        "10",
+        "9"
+      ],
+      "correta": "E",
+      "explicacao": "Para contar números estritamente entre dois valores, usamos a fórmula $b - a - 1$. Logo, calculamos $20 - 10 - 1 = 10 - 1 = 9$ números (que vão do 11 ao 19).",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "valor posicional",
+      "enunciado": "Em um número de três algarismos, o algarismo das centenas é o dobro do algarismo das unidades, e o das dezenas é igual a zero. Sabendo que o algarismo das unidades vale $3$, qual é o número?",
+      "alternativas": [
+        "$630$",
+        "$603$",
+        "$306$",
+        "$360$",
+        "$203$"
+      ],
+      "correta": "B",
+      "explicacao": "O enunciado diz que a unidade vale $u = 3$. A dezena é zero, logo $d = 0$. A centena é o dobro da unidade, então $c = 2 \\times 3 = 6$. Montando o número com centena 6, dezena 0 e unidade 3, obtemos $603$. O erro comum inverte a ordem para 306.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "sucessor e antecessor",
+      "enunciado": "A soma do antecessor de um número natural $n$ com o seu sucessor é igual a $88$. Qual é o valor do número $n$?",
+      "alternativas": [
+        "87",
+        "43",
+        "89",
+        "45",
+        "44"
+      ],
+      "correta": "E",
+      "explicacao": "O antecessor de $n$ é $n - 1$ e o sucessor é $n + 1$. A soma deles é $(n - 1) + (n + 1) = 2n$. Igualando a 88, temos $2n = 88$, o que resulta em $n = 44$. O erro comum é achar que a soma de antecessor e sucessor é o próprio $n$ ou $2n - 2$.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "contagem de naturais",
+      "enunciado": "Um engenheiro civil precisa numerar as estacas de uma ponte. A contagem começa na estaca de número $32$ e termina na estaca $105$, incluindo ambas. Quantas estacas foram numeradas?",
+      "alternativas": [
+        "75",
+        "137",
+        "74",
+        "73",
+        "105"
+      ],
+      "correta": "C",
+      "explicacao": "Aplicando a regra de contagem de intervalo fechado ($b - a + 1$), calculamos $105 - 32 + 1 = 73 + 1 = 74$. O erro de subtrair diretamente resulta em 73, esquecendo de incluir a estaca inicial.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "forma decomposta",
+      "enunciado": "Se um número natural de dois algarismos é representado algebricamente por $10d + u$, o que acontece com o valor total desse número se trocarmos os valores de $d$ e $u$ (ou seja, formarmos $10u + d$), considerando que $d = 5$ e $u = 2$?",
+      "alternativas": [
+        "O número diminui em 33 unidades.",
+        "O número aumenta em 33 unidades.",
+        "O valor total permanece inalterado.",
+        "O número diminui em 27 unidades.",
+        "O número aumenta em 27 unidades."
+      ],
+      "correta": "D",
+      "explicacao": "O número original é $10(5) + 2 = 52$. O número invertido é $10(2) + 5 = 25$. A diferença entre o novo e o original é $25 - 52 = -27$, ou seja, o número diminui em 27 unidades. Erros de cálculo da diferença levam a trocas de sinal.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "sucessor e antecessor",
+      "enunciado": "Três números naturais consecutivos têm soma igual a $120$. Qual é o valor do maior desses três números?",
+      "alternativas": [
+        "39",
+        "41",
+        "40",
+        "42",
+        "43"
+      ],
+      "correta": "B",
+      "explicacao": "Representando os números por $x - 1$, $x$ e $x + 1$, a soma é $(x - 1) + x + (x + 1) = 3x$. Igualando a 120, temos $3x = 120$, logo $x = 40$. Os números são 39, 40 e 41. O maior deles é 41. O erro comum é achar que o 40 é o maior ou dividir 120 por 2.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "contagem de naturais",
+      "enunciado": "Um técnico de campo afixa marcos quilométricos em uma rodovia. O primeiro marco é o de quilômetro $15$ e o último é o de quilômetro $75$. Sabendo que há um marco a cada quilômetro inteiro, quantos marcos foram instalados?",
+      "alternativas": [
+        "61",
+        "60",
+        "62",
+        "90",
+        "75"
+      ],
+      "correta": "A",
+      "explicacao": "O problema pede a quantidade de números inteiros de 15 a 75, incluindo ambos. Aplicando a fórmula $b - a + 1$, temos $75 - 15 + 1 = 60 + 1 = 61$ marcos. O erro de fazer apenas $75 - 15$ despreza o marco inicial.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "forma decomposta",
+      "enunciado": "Considere um número formado por $5$ dezenas de milhar, $4$ centenas e $8$ unidades. Qual é a representação numérica correta desse número?",
+      "alternativas": [
+        "$540.008$",
+        "$50.408$",
+        "$54.008$",
+        "$500.408$",
+        "$5.408$"
+      ],
+      "correta": "B",
+      "explicacao": "Montando as ordens: dezena de milhar é 50.000 ($5 \\times 10.000$); unidade de milhar não é citada, logo vale 0; centena vale 400 ($4 \\times 100$); dezena não é citada, vale 0; unidade vale 8. Juntando tudo, obtemos $50.000 + 400 + 8 = 50.408$. O erro 54.008 confunde dezena de milhar com unidade de milhar.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "contagem de algarismos",
+      "enunciado": "Para numerar as primeiras páginas de um projeto, foram utilizados exatamente $9$ algarismos. Até qual página o projeto foi numerado?",
+      "alternativas": [
+        "8",
+        "12",
+        "15",
+        "10",
+        "9"
+      ],
+      "correta": "E",
+      "explicacao": "Como cada página de 1 a 9 usa exatamente 1 algarismo, com 9 algarismos conseguimos numerar exatamente até a página 9. O erro de responder 10 acontece porque o aluno confunde a quantidade de algarismos com o início da faixa de dois dígitos.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "contagem de algarismos",
+      "enunciado": "Em um grande manual de engenharia, as páginas foram numeradas consecutivamente a partir da página $1$. Sabendo que foram gastos exatamente $252$ algarismos na numeração, qual é o número total de páginas desse manual?",
+      "alternativas": [
+        "135",
+        "115",
+        "120",
+        "125",
+        "130"
+      ],
+      "correta": "C",
+      "explicacao": "Sabemos que de 1 a 9 gastamos 9 algarismos (9 números $\\times$ 1). De 10 a 99 gastamos 180 algarismos (90 números $\\times$ 2). O total até a página 99 é $9 + 180 = 189$ algarismos. Como o total foi 252, restam $252 - 189 = 63$ algarismos para as páginas de 3 dígitos. Dividindo por 3, temos $63 \\div 3 = 21$ páginas de três dígitos. Somando essas 21 páginas às 99 páginas anteriores, chegamos a $99 + 21 = 120$ páginas.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "contagem de naturais",
+      "enunciado": "Em um canteiro, estacas foram numeradas de $1$ até $500$. Quantas vezes o algarismo $7$ foi escrito na numeração de todas essas estacas?",
+      "alternativas": [
+        "95",
+        "105",
+        "110",
+        "100",
+        "115"
+      ],
+      "correta": "D",
+      "explicacao": "Contamos o algarismo 7 por colunas/posições de 1 a 500. Nas unidades: ele aparece de 10 em 10 números (7, 17, 27... até 497), o que dá 50 vezes. Nas dezenas: ele aparece nos blocos de 70 a 79, 170 a 179, 270 a 279, 370 a 379 e 470 a 479, totalizando $5 \\times 10 = 50$ vezes. Nas centenas: de 1 a 500 não há estacas na centena 700. Somando unidades e dezenas: $50 + 50 = 100$ vezes.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "forma decomposta",
+      "enunciado": "Se multiplicarmos um número natural de dois algarismos, representado por $10d + u$, por $10$ e somarmos o algarismo das unidades $u$, o resultado algébrico equivalente é:",
+      "alternativas": [
+        "$100d + 11u$",
+        "$100d + u^2$",
+        "$100d + 10u$",
+        "$10d + 2u$",
+        "$100d + u$"
+      ],
+      "correta": "A",
+      "explicacao": "O enunciado descreve a operação $10 \\cdot (10d + u) + u$. Aplicando a distributiva, temos $100d + 10u + u$, o que resulta em $100d + 11u$. O erro comum é esquecer de multiplicar todo o binômio ou errar a soma dos termos semelhantes de $u$.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "contagem de naturais",
+      "enunciado": "Quantos números naturais pares existem no intervalo fechado de $35$ até $125$?",
+      "alternativas": [
+        "45",
+        "46",
+        "44",
+        "90",
+        "43"
+      ],
+      "correta": "A",
+      "explicacao": "O primeiro número par no intervalo é 36 e o último é 124. Os números pares formam uma progressão aritmética onde cada termo é dado por $2k$. Dividindo por 2, temos os números inteiros de $36 \\div 2 = 18$ até $124 \\div 2 = 62$. Aplicando a contagem de elementos de 18 a 62 inclusive: $62 - 18 + 1 = 44 + 1 = 45$ números pares. O erro comum é dividir o tamanho total do intervalo por 2 sem ajustar os extremos.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "valor posicional",
+      "enunciado": "A diferença entre um número de três algarismos e o número formado pelos mesmos algarismos na ordem inversa é sempre divisível por $99$. Se o algarismo das centenas de um número excede o das unidades em $4$, qual é a diferença entre esse número e o seu invertido?",
+      "alternativas": [
+        "594",
+        "495",
+        "297",
+        "198",
+        "396"
+      ],
+      "correta": "E",
+      "explicacao": "A diferença entre um número de 3 algarismos $abc$ e seu invertido $cba$ é dada algebricamente por $99(a - c)$. O enunciado informa que $a - c = 4$. Substituindo na fórmula, temos $99 \\times 4 = 396$. O erro comum seria errar a multiplicação de 99 por 4 ou confundir a propriedade algébrica da inversão de ordem.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "contagem de algarismos",
+      "enunciado": "Em uma impressora industrial, a contagem de páginas de manuais técnicos consumiu um total exato de $2.893$ algarismos, começando da página $1$. Quantas páginas tem o maior manual impresso nessa tiragem?",
+      "alternativas": [
+        "1.010",
+        "1.000",
+        "998",
+        "999",
+        "1.005"
+      ],
+      "correta": "B",
+      "explicacao": "Sabemos que de 1 a 9 gastamos 9 algarismos. De 10 a 99 gastamos 180 algarismos. De 100 a 999 gastamos $900 \\times 3 = 2.700$ algarismos. A soma dos algarismos até a página 999 é $9 + 180 + 2.700 = 2.889$ algarismos. Como o total gasto foi $2.893$ algarismos, sobram $2.893 - 2.889 = 4$ algarismos. Como após a página 999 as páginas possuem 4 algarismos cada, esses 4 algarismos formam exatamente mais 1 página (a página 1.000). Logo, o manual tem 1.000 páginas.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "contagem de naturais",
+      "enunciado": "Em um canteiro de obras, estacas de fundação foram cravadas em sequência contínua. A primeira estaca recebeu o número $34$ e a última o número $128$. Sabendo que exatamente $5$ estacas dessa sequência foram danificadas e descartadas, quantas estacas válidas permaneceram no canteiro?",
+      "alternativas": [
+        "$89$",
+        "$94$",
+        "$90$",
+        "$95$",
+        "$99$"
+      ],
+      "correta": "C",
+      "explicacao": "Primeiro calculamos o total de estacas cravadas usando a fórmula de contagem de um intervalo fechado: $b - a + 1$, onde $b = 128$ e $a = 34$. Fazemos $128 - 34 + 1 = 94 + 1 = 95$ estacas ao todo. Como $5$ foram descartadas, subtraímos do total: $95 - 5 = 90$ estacas válidas. Quem esquece de somar o $1$ na contagem inicial acha $94$ estacas e comete o erro clássico de exclusão de extremidade.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "contagem de algarismos",
+      "enunciado": "Um técnico de campo precisa numerar sequencialmente as páginas de um relatório técnico de engenharia, começando na página $1$ até a página $115$, inclusive. Quantos algarismos no total foram impressos para realizar essa numeração?",
+      "alternativas": [
+        "$243$",
+        "$225$",
+        "$345$",
+        "$237$",
+        "$215$"
+      ],
+      "correta": "D",
+      "explicacao": "Dividimos a contagem por blocos de dígitos: De $1$ a $9$ (1 dígito): $9 - 1 + 1 = 9$ números, gerando $9 \\cdot 1 = 9$ algarismos. De $10$ a $99$ (2 dígitos): $99 - 10 + 1 = 90$ números, gerando $90 \\cdot 2 = 180$ algarismos. De $100$ a $115$ (3 dígitos): $115 - 100 + 1 = 16$ números, gerando $16 \\cdot 3 = 48$ algarismos. Somando os totais parciais: $9 + 180 + 48 = 237$ algarismos. O erro de somar direto as quantidades sem multiplicar pelos pesos de cada bloco leva a resultados absurdos.",
+      "fonte": "gemini"
     }
   ]
 }

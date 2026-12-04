@@ -12,7 +12,9 @@
     "gerar-seed": "tsx scripts/gerar-seed.ts",
     "typecheck": "tsc --noEmit",
     "gerar-indice": "tsx scripts/gerar-indice-conteudo.ts",
-    "gerar-questoes": "tsx scripts/gerar-sql-questoes.ts"
+    "gerar-questoes": "tsx scripts/gerar-sql-questoes.ts",
+    "gerar-conteudo": "tsx scripts/conteudo/gerar-conteudo.mts",
+    "enviar-questoes": "tsx scripts/conteudo/enviar-questoes.mts"
   },
   "dependencies": {
     "@mdx-js/loader": "^3.1.1",

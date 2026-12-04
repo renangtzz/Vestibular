@@ -1,0 +1,262 @@
+export const meta = {
+  objetivos: [
+    "Diferenciar números primos de números compostos usando a quantidade de divisores",
+    "Identificar números primos por meio do Crivo de Eratóstenes e de testes de divisão",
+    "Decompor qualquer número natural maior que 1 em fatores primos",
+    "Escrever a forma fatorada de um número usando notação de potência",
+  ],
+  duracaoMin: 30,
+  assuntos: [
+    "números primos e compostos",
+    "crivo de eratóstenes",
+    "teste de primalidade",
+    "fatoração em números primos",
+  ],
+  preRequisitos: ["matematica-m01-a09"],
+};
+
+## Para que serve
+
+Na aula anterior, você viu os critérios de divisibilidade para saber rapidamente quando um número divide outro sem deixar resto. Agora, vamos dar um passo além e olhar para os "tijolos" que constroem todos os números naturais: os números primos.
+
+Entender como um número se desmonta em partes menores evita contas longas, facilita a simplificação de frações e prepara o caminho para encontrar divisores e múltiplos comuns.
+
+<Destaque tipo="engenharia">
+Na Engenharia Civil, é comum precisar dividir um vão, uma viga ou um lote de terreno em partes inteiras iguais — por exemplo, ao distribuir estribos ao longo de uma viga ou fazer a paginação de placas de piso. Se uma medida inteira é um número primo (como 17 metros ou 13 placas), você só consegue dividi-la em blocos de 1 unidade ou manter a peça inteira. Já medidas compostas (como 12 ou 24) aceitam várias divisões exatas diferentes, dando muito mais flexibilidade ao projeto.
+</Destaque>
+
+## O que são números primos e compostos
+
+Todo número natural diferente de zero pode ser dividido por $1$ e por ele mesmo. Alguns números param por aí. Outros aceitam divisões exatas por vários números diferentes.
+
+Um **número primo** é todo número natural maior que $1$ que possui exatamente dois divisores naturais distintos: o $1$ e ele mesmo.
+
+Veja os primeiros exemplos:
+
+- **$2$** só é divisível por $1$ e por $2$. É primo.
+- **$3$** só é divisível por $1$ e por $3$. É primo.
+- **$5$** só é divisível por $1$ e por $5$. É primo.
+- **$7$** só é divisível por $1$ e por $7$. É primo.
+
+Já um **número composto** é todo número natural maior que $1$ que possui mais de dois divisores naturais. Em outras palavras, ele pode ser formado multiplicando dois números naturais menores que ele e maiores que $1$.
+
+- **$4$** é divisível por $1$, $2$ e $4$ (pois $4 = 2 \times 2$). É composto.
+- **$6$** é divisível por $1$, $2$, $3$ e $6$ (pois $6 = 2 \times 3$). É composto.
+- **$9$** é divisível por $1$, $3$ e $9$ (pois $9 = 3 \times 3$). É composto.
+
+<Destaque tipo="atencao">
+Os números $0$ e $1$ não são primos nem compostos. O número $1$ tem apenas um divisor natural (ele mesmo), por isso não atinge os dois divisores exigidos para ser primo. Já o número $0$ pode ser dividido por qualquer número natural diferente de zero ($0 \div 5 = 0$, $0 \div 12 = 0$), tendo infinitos divisores.
+</Destaque>
+
+Outra observação importante: o número **$2$ é o único número primo par**. Qualquer outro número par maior que $2$ é divisível por $2$, logo tem pelo menos três divisores ($1$, $2$ e ele mesmo) e será composto.
+
+<MiniQuiz
+  pergunta="Qual das afirmações sobre os números 1, 2 e 9 é verdadeira?"
+  alternativas={[
+    "1 é primo, 2 é primo e 9 é composto.",
+    "1 não é primo, 2 é o único primo par e 9 é composto.",
+    "1 não é primo, 2 é composto e 9 é primo.",
+    "1, 2 e 9 são todos números primos.",
+  ]}
+  correta={1}
+  explicacao="O 1 tem apenas um divisor, então não é primo nem composto. O 2 só divide por 1 e por 2, sendo o único primo par. O 9 é divisível por 1, 3 e 9, logo é composto."
+/>
+
+## O Crivo de Eratóstenes
+
+Como encontrar vários números primos sem precisar testar cada um na mão? Há mais de dois mil anos, o matemático grego Eratóstenes criou uma peneira numérica muito prática, chamada **Crivo de Eratóstenes**.
+
+Para achar todos os primos até $30$, seguimos estes passos:
+
+1. Escrevemos os números de $2$ até $30$ (já pulando o $1$).
+2. O primeiro número livre é o $2$. Circulamos o $2$ (ele é primo) e riscamos todos os outros múltiplos de $2$ ($4, 6, 8, 10, \dots, 30$).
+3. O próximo número não riscado é o $3$. Circulamos o $3$ e riscamos os múltiplos de $3$ que ainda estiverem livres ($9, 15, 21, 27$).
+4. O próximo livre é o $5$. Circulamos o $5$ e riscamos os múltiplos de $5$ ainda livres ($25$).
+5. Continuamos com os números livres seguintes ($7, 11, 13, 17, 19, 23, 29$). Todos os múltiplos deles até $30$ já foram riscados antes.
+
+| Dezena | Números primos encontrados |
+| --- | --- |
+| $1$ a $10$ | $2$, $3$, $5$, $7$ |
+| $11$ a $20$ | $11$, $13$, $17$, $19$ |
+| $21$ a $30$ | $23$, $29$ |
+
+Vale muito a pena memorizar os dez primeiros números primos: $2, 3, 5, 7, 11, 13, 17, 19, 23$ e $29$. Eles resolvem a imensa maioria das contas do dia a dia.
+
+## Como testar se um número maior é primo
+
+E se você precisar saber se $97$ ou $143$ é primo? Não precisa dividir por todos os números menores que ele.
+
+Pense em formar um retângulo de área $N$ com lados inteiros: se a largura é $x$, a altura será $y = \frac{N}{x}$. Os divisores vêm sempre aos pares! Por exemplo, para $N = 12$, temos os pares $(1 \text{ e } 12)$, $(2 \text{ e } 6)$ e $(3 \text{ e } 4)$.
+
+Repare que, em todo par de divisores de $N$, pelo menos um dos dois fatores é menor ou igual a $\sqrt{N}$ (a raiz quadrada de $N$, ou seja, o lado do quadrado de área $N$). Mova o valor de $N$ no gráfico abaixo e observe a curva $y = \frac{N}{x}$ cruzando a linha do quadrado $y = x$ exatamente em $\sqrt{N}$.
+
+<Grafico
+  titulo="Pares de divisores e o limite da raiz quadrada"
+  funcoes={[
+    { expr: "N/x", rotulo: "altura = N / largura" },
+    { expr: "x", rotulo: "quadrado (largura = altura)", tracejada: true },
+  ]}
+  parametros={[
+    { nome: "N", rotulo: "Número N", min: 2, max: 16, passo: 1, valor: 12 },
+  ]}
+  pontos={[
+    { x: "sqrt(N)", y: "sqrt(N)", rotulo: "√N" },
+  ]}
+  x={[0.5, 16]}
+  y={[0.5, 16]}
+  rotuloX="largura"
+  rotuloY="altura"
+/>
+
+Isso nos dá uma regra de ouro: para saber se $N$ é primo, basta testar a divisão de $N$ pelos **números primos** menores ou iguais a $\sqrt{N}$. Se nenhum deles der divisão exata, $N$ é primo!
+
+<Exemplo titulo="Verifique se o número 97 é primo">
+**Passo 1:** Estimar o limite $\sqrt{97}$.
+
+Sabemos que $9 \times 9 = 81$ e $10 \times 10 = 100$. Como $97$ está entre $81$ e $100$, sua raiz quadrada é um pouco menor que $10$.
+
+**Passo 2:** Listar os números primos menores que $10$.
+
+Os primos menores que $10$ são: $2$, $3$, $5$ e $7$.
+
+**Passo 3:** Testar cada um usando os critérios de divisibilidade e a divisão.
+
+- Por $2$: $97$ termina em $7$ (ímpar), então **não** é divisível por $2$.
+- Por $3$: a soma dos algarismos é $9 + 7 = 16$, que não divide por $3$, então **não** é divisível por $3$.
+- Por $5$: $97$ não termina em $0$ nem em $5$, então **não** é divisível por $5$.
+- Por $7$: dividindo $97$ por $7$, temos $97 = 7 \times 13 + 6$ (sobra resto $6$), então **não** é divisível por $7$.
+
+Como nenhum primo até $7$ divide $97$, concluímos que **$97$ é um número primo**.
+</Exemplo>
+
+<Exemplo titulo="Verifique se o número 143 é primo">
+**Passo 1:** Estimar o limite $\sqrt{143}$.
+
+Como $11 \times 11 = 121$ e $12 \times 12 = 144$, o valor de $\sqrt{143}$ é menor que $12$.
+
+**Passo 2:** Listar os primos menores que $12$: $2$, $3$, $5$, $7$ e $11$.
+
+**Passo 3:** Testar na ordem:
+
+- Por $2$: $143$ é ímpar, não divide.
+- Por $3$: $1 + 4 + 3 = 8$, não divide.
+- Por $5$: termina em $3$, não divide.
+- Por $7$: $143 = 7 \times 20 + 3$ (resto $3$), não divide.
+- Por $11$: $143 \div 11 = 13$ com resto $0$!
+
+Como $143 = 11 \times 13$, ele possui divisores além de $1$ e $143$. Portanto, **$143$ é um número composto**.
+</Exemplo>
+
+## Fatoração em números primos
+
+Fatorar um número significa escrevê-lo como uma multiplicação (os números multiplicados são chamados de **fatores**). Na **fatoração prima** (ou decomposição em fatores primos), escrevemos um número composto usando apenas números primos na multiplicação.
+
+Existe um resultado central da Matemática chamado **Teorema Fundamental da Aritmética**. Ele garante que todo número natural maior que $1$ ou já é primo, ou pode ser escrito como um produto de números primos de uma **única maneira** (ignorando a ordem em que os fatores aparecem). Os primos funcionam mesmo como o "DNA" único de cada número.
+
+Para fatorar qualquer número na prática, usamos o método das **divisões sucessivas** com uma barra vertical:
+
+1. Escreva o número à esquerda de uma barra vertical.
+2. Divida-o pelo menor número primo que der divisão exata e escreva esse primo à direita da barra.
+3. Escreva o quociente (resultado da divisão) abaixo do número original.
+4. Repita o processo com o novo número, sempre tentando o menor primo possível, até chegar ao quociente $1$.
+5. A forma fatorada é a multiplicação de todos os primos da coluna da direita.
+
+Quando um mesmo fator primo aparece repetido na multiplicação, podemos abreviá-lo usando um **expoente** (um número pequeno no alto à direita), que indica quantas vezes aquele primo foi multiplicado por ele mesmo. Por exemplo, $2 \times 2 \times 2$ escreve-se $2^3$, e $3 \times 3$ escreve-se $3^2$.
+
+<Exemplo titulo="Decomponha o número 360 em fatores primos">
+Vamos dividir $360$ sucessivamente pelo menor primo possível a cada linha:
+
+$$
+\begin{array}{r|l}
+360 & 2 \\
+180 & 2 \\
+90 & 2 \\
+45 & 3 \\
+15 & 3 \\
+5 & 5 \\
+1 &
+\end{array}
+$$
+
+Acompanhe cada linha:
+- $360 \div 2 = 180$
+- $180 \div 2 = 90$
+- $90 \div 2 = 45$
+- $45$ não divide por $2$, então tentamos o próximo primo, $3$: $45 \div 3 = 15$
+- $15 \div 3 = 5$
+- $5$ não divide por $3$, então vamos para o $5$: $5 \div 5 = 1$
+
+Quando chegamos ao $1$, a fatoração terminou. Multiplicando os primos da coluna da direita:
+
+$$
+360 = 2 \times 2 \times 2 \times 3 \times 3 \times 5
+$$
+
+Agrupando os fatores repetidos com expoentes (três fatores $2$, dois fatores $3$ e um fator $5$), temos a forma fatorada completa:
+
+$$
+360 = 2^3 \times 3^2 \times 5
+$$
+</Exemplo>
+
+<Destaque tipo="atencao">
+Sempre confira sua fatoração multiplicando os fatores obtidos de volta e verificando se todos são realmente primos. No exemplo anterior, $2^3 \times 3^2 \times 5 = 8 \times 9 \times 5 = 72 \times 5 = 360$. Se o produto fechar no número inicial e nenhuma base for composta, sua conta está certa!
+</Destaque>
+
+<MiniQuiz
+  pergunta="Qual é a decomposição em fatores primos do número 84?"
+  alternativas={[
+    "2 × 3 × 7",
+    "2² × 3 × 7",
+    "4 × 21",
+    "2 × 3² × 7",
+  ]}
+  correta={1}
+  explicacao="Dividindo sucessivamente: 84 ÷ 2 = 42; 42 ÷ 2 = 21; 21 ÷ 3 = 7; 7 ÷ 7 = 1. Assim, 84 = 2 × 2 × 3 × 7 = 2² × 3 × 7. Note que 4 × 21 tem fatores que não são primos."
+/>
+
+## Por que a fatoração ajuda tanto
+
+Quando você escreve um número na forma fatorada, enxerga todos os seus divisores com facilidade. Para saber se um número $A$ divide um número $B$, basta verificar se todos os fatores primos de $A$ estão presentes dentro da fatoração de $B$ (em quantidade pelo menos igual).
+
+Por exemplo, sabemos que $360 = 2^3 \times 3^2 \times 5$. Sem nem fazer a conta de divisão, conseguimos responder:
+- $360$ é divisível por $15$? Como $15 = 3 \times 5$, e $360$ tem um fator $3$ (na verdade tem dois) e um fator $5$, **sim**, $360$ é divisível por $15$.
+- $360$ é divisível por $16$? Como $16 = 2 \times 2 \times 2 \times 2 = 2^4$, e $360$ só tem $2^3$ (três fatores $2$), falta um fator $2$. Então **não**, $360$ não é divisível por $16$.
+
+Nos próximos módulos, essa habilidade de desmontar números em primos será sua principal ferramenta para calcular o Máximo Divisor Comum (MDC), o Mínimo Múltiplo Comum (MMC) e raízes quadradas exatas.
+
+<Resumo>
+- **Número primo**: natural maior que $1$ com exatamente dois divisores ($1$ e ele mesmo). Os primeiros são $2, 3, 5, 7, 11, 13, 17, 19, 23, 29$.
+- **Número composto**: natural maior que $1$ com mais de dois divisores.
+- Os números $0$ e $1$ não são primos nem compostos, e $2$ é o único primo par.
+- **Teste de primalidade**: para saber se $N$ é primo, teste apenas os primos menores ou iguais a $\sqrt{N}$.
+- **Teorema Fundamental da Aritmética**: todo natural maior que $1$ tem uma única fatoração em números primos (a menos da ordem dos fatores).
+- Para fatorar, divida sucessivamente pelo menor primo possível até chegar a $1$.
+</Resumo>
+
+<Cartoes itens={[
+  {
+    frente: "O que define um número primo?",
+    verso: "Todo número natural maior que 1 que tem exatamente dois divisores naturais: 1 e ele mesmo.",
+  },
+  {
+    frente: "Os números 0 e 1 são primos ou compostos?",
+    verso: "Nenhum dos dois. O 1 tem apenas um divisor, e o 0 tem infinitos divisores naturais não nulos.",
+  },
+  {
+    frente: "Qual é o único número primo par?",
+    verso: "O número 2. Qualquer outro número par maior que 2 é divisível por 2 e, portanto, composto.",
+  },
+  {
+    frente: "Até qual valor precisamos testar divisores para saber se N é primo?",
+    verso: "Apenas até os números primos menores ou iguais a √N.",
+  },
+  {
+    frente: "O que diz o Teorema Fundamental da Aritmética?",
+    verso: "Todo número natural maior que 1 pode ser escrito de forma única (salvo a ordem) como produto de números primos.",
+  },
+  {
+    frente: "Qual é a forma fatorada de 72?",
+    verso: "72 = 2 × 2 × 2 × 3 × 3 = 2³ × 3².",
+  },
+]} />

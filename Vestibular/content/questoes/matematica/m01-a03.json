@@ -1,0 +1,455 @@
+{
+  "aula": "matematica-m01-a03",
+  "questoes": [
+    {
+      "dificuldade": "facil",
+      "assunto": "termos da subtração",
+      "enunciado": "Em uma operação de subtração, o número total inicial do qual se retira uma quantidade é denominado:",
+      "alternativas": [
+        "Diferença",
+        "Minuendo",
+        "Parcela",
+        "Resto",
+        "Subtraendo"
+      ],
+      "correta": "B",
+      "explicacao": "O minuendo é o valor total inicial. O subtraendo é a quantidade que se retira, e a diferença ou resto é o resultado. Parcela é termo da adição.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "termos da subtração",
+      "enunciado": "Na expressão $12 - 5 = 7$, o número 5 representa:",
+      "alternativas": [
+        "O subtraendo",
+        "O minuendo",
+        "O resto",
+        "O elemento neutro",
+        "A diferença"
+      ],
+      "correta": "A",
+      "explicacao": "O número 12 é o minuendo, o 5 é o subtraendo (o que se retira) e o 7 é a diferença ou resto.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "propriedades da subtração",
+      "enunciado": "Assinale a alternativa que apresenta a propriedade correta da subtração nos números naturais:",
+      "alternativas": [
+        "O zero é elemento neutro à esquerda ($0 - a = a$)",
+        "A ordem dos fatores não altera o resultado",
+        "A subtração é comutativa",
+        "A subtração é associativa",
+        "A subtração não possui elemento neutro pleno"
+      ],
+      "correta": "E",
+      "explicacao": "Como $0 - a$ não é igual a $a$ nos naturais, o zero só funciona à direita ($a - 0 = a$), logo não há elemento neutro pleno. As outras afirmações dizem que é comutativa ou associativa, o que é falso.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "relação fundamental",
+      "enunciado": "Qual operação matemática permite verificar se o resultado de uma subtração está correto (prova real)?",
+      "alternativas": [
+        "Adição entre o minuendo e o subtraendo",
+        "Multiplicação da diferença pelo subtraendo",
+        "Adição entre a diferença e o subtraendo",
+        "Subtração do resto pelo minuendo",
+        "Divisão do minuendo pelo subtraendo"
+      ],
+      "correta": "C",
+      "explicacao": "Pela relação fundamental, se $a - b = c$, então $c + b = a$. Somamos a diferença ao subtraendo para recuperar o minuendo.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "algoritmo com reagrupamento",
+      "enunciado": "Ao efetuar a subtração $45 - 18$, na coluna das unidades precisamos subtrair 8 de 5. Como 5 é menor que 8, fazemos o reagrupamento. Quantas unidades a coluna passa a ter?",
+      "alternativas": [
+        "10 unidades",
+        "50 unidades",
+        "8 unidades",
+        "15 unidades",
+        "5 unidades"
+      ],
+      "correta": "D",
+      "explicacao": "Pegamos 1 dezena emprestada das 4 dezenas (que viram 3), e essa dezena chega às unidades valendo 10. Como já havia 5, ficamos com $10 + 5 = 15$ unidades.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "algoritmo com reagrupamento",
+      "enunciado": "Qual é o resultado da subtração $73 - 29$?",
+      "alternativas": [
+        "54",
+        "56",
+        "46",
+        "44",
+        "51"
+      ],
+      "correta": "D",
+      "explicacao": "Fazendo o reagrupamento: as unidades ficam $13 - 9 = 4$, e as dezenas ficam $6 - 2 = 4$. O resultado é 44. Errar o empréstimo levaria a 54 (esquecendo de diminuir a dezena).",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "propriedades da subtração",
+      "enunciado": "O resultado de $50 - 0$ é igual a 50. No entanto, $0 - 50$ não existe no conjunto dos números naturais. Isso demonstra que:",
+      "alternativas": [
+        "A subtração é associativa",
+        "O zero não é elemento neutro à esquerda na subtração",
+        "O minuendo deve ser sempre igual ao subtraendo",
+        "A subtração é comutativa",
+        "O zero é o elemento neutro da subtração"
+      ],
+      "correta": "B",
+      "explicacao": "Como o zero só funciona à direita ($a - 0 = a$) e falha à esquerda ($0 - a$), ele não é elemento neutro pleno.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "termos da subtração",
+      "enunciado": "Em um canteiro de obras, havia 850 sacos de cimento. Foram utilizados alguns e restaram 320 sacos. O valor 320 representa:",
+      "alternativas": [
+        "A soma",
+        "O minuendo",
+        "O elemento neutro",
+        "O subtraendo",
+        "O resto ou diferença"
+      ],
+      "correta": "E",
+      "explicacao": "O total inicial é 850 (minuendo), o que foi usado é o subtraendo, e o que sobrou (320) é o resto ou diferença.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "algoritmo com reagrupamento",
+      "enunciado": "Qual o resultado de $90 - 46$?",
+      "alternativas": [
+        "45",
+        "34",
+        "44",
+        "54",
+        "56"
+      ],
+      "correta": "C",
+      "explicacao": "No reagrupamento das unidades, o zero vira 10 (pedindo 1 dezena das 9, que viram 8). Unidades: $10 - 6 = 4$. Dezenas: $8 - 4 = 4$. Resultado 44.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "relação fundamental",
+      "enunciado": "Se a diferença entre dois números é 14 e o subtraendo é 25, qual é o minuendo?",
+      "alternativas": [
+        "39",
+        "41",
+        "11",
+        "35",
+        "210"
+      ],
+      "correta": "A",
+      "explicacao": "Pela relação fundamental, se $a - b = c$, então $a = c + b$. Logo, $a = 14 + 25 = 39$. Subtrair os valores levaria incorretamente a 11.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "propriedades da subtração",
+      "enunciado": "Um estudante realizou a operação $(20 - 8) - 3$ e obteve 9. Em seguida, calculou $20 - (8 - 3)$ e obteve 15. Essa diferença de resultados ocorre porque:",
+      "alternativas": [
+        "A subtração é comutativa",
+        "Houve erro de cálculo em ambas as operações",
+        "O elemento neutro altera o valor dos parênteses",
+        "A relação fundamental foi aplicada de forma incorreta",
+        "A subtração não é associativa"
+      ],
+      "correta": "E",
+      "explicacao": "A mudança na posição dos parênteses altera o resultado de expressões de subtração, provando que a operação não possui a propriedade associativa.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "algoritmo com reagrupamento",
+      "enunciado": "Ao subtrair $1.000 - 347$, o algarismo zero das dezenas precisa passar pelo processo de reagrupamento com zeros intermediários. Qual é o valor que fica na ordem das dezenas após todos os empréstimos necessários?",
+      "alternativas": [
+        "8",
+        "1",
+        "9",
+        "10",
+        "0"
+      ],
+      "correta": "C",
+      "explicacao": "O 1 do milhar passa 10 para as centenas. As centenas passam 1 para as dezenas, ficando com 9. Assim, as dezenas ficam com 9 e passam 1 para as unidades (que ficam com 10).",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "algoritmo com reagrupamento",
+      "enunciado": "Um engenheiro civil comprou 1.000 tijolos e usou 423 em uma parede. Quantos tijolos sobraram no canteiro?",
+      "alternativas": [
+        "683",
+        "577",
+        "677",
+        "587",
+        "687"
+      ],
+      "correta": "B",
+      "explicacao": "Calculando $1.000 - 423$: unidades $10 - 3 = 7$; dezenas $9 - 2 = 7$; centenas $9 - 4 = 5$. O resto é 577. O erro comum de não propagar o zero corretamente levaria a 687 ou 587.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "relação fundamental",
+      "enunciado": "Em uma obra, a soma do estoque restante de vigas de aço com as vigas consumidas no mês é igual a 150 unidades. Se foram consumidas 68 vigas, qual é o estoque restante?",
+      "alternativas": [
+        "82",
+        "218",
+        "92",
+        "72",
+        "150"
+      ],
+      "correta": "A",
+      "explicacao": "A situação descreve a relação fundamental: Resto + Subtraendo = Minuendo ($x + 68 = 150$). Logo, o resto é $150 - 68 = 82$ unidades.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "propriedades da subtração",
+      "enunciado": "Se adicionarmos o número 5 ao minuendo e também o número 5 ao subtraendo em uma operação de subtração, o que acontece com a diferença?",
+      "alternativas": [
+        "Fica multiplicada por 5",
+        "Diminui em 5 unidades",
+        "Aumenta em 10 unidades",
+        "Permanece inalterada",
+        "Aumenta em 5 unidades"
+      ],
+      "correta": "D",
+      "explicacao": "Pela técnica de compensação, $(a + k) - (b + k) = a - b$. Adicionar a mesma quantia aos dois termos preserva perfeitamente a diferença.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "algoritmo com reagrupamento",
+      "enunciado": "Utilizando a técnica da compensação para calcular $92 - 39$, podemos transformar o subtraendo em 40 somando 1 a ambos os termos. O novo cálculo simplificado será:",
+      "alternativas": [
+        "$93 - 40$",
+        "$92 - 38$",
+        "$92 - 40$",
+        "$91 - 40$",
+        "$93 - 39$"
+      ],
+      "correta": "A",
+      "explicacao": "Para compensar a adição de 1 no subtraendo (39 virando 40), devemos obrigatoriamente somar 1 também ao minuendo (92 virando 93). A nova conta é $93 - 40 = 53$.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "termos da subtração",
+      "enunciado": "A diferença entre dois números é 318. Se o minuendo é 705, qual é o subtraendo?",
+      "alternativas": [
+        "397",
+        "417",
+        "1.023",
+        "387",
+        "487"
+      ],
+      "correta": "D",
+      "explicacao": "Se $a - b = c$, então $b = a - c$. Logo, o subtraendo é $705 - 318$. Fazendo o reagrupamento: $705 - 318 = 387$. Somar os valores levaria a 1.023.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "algoritmo com reagrupamento",
+      "enunciado": "Um topógrafo calculou o desnível entre duas cotas de terreno: a cota superior é de 432 metros e a cota inferior é de 185 metros. Qual é a diferença de nível?",
+      "alternativas": [
+        "617 metros",
+        "247 metros",
+        "257 metros",
+        "357 metros",
+        "243 metros"
+      ],
+      "correta": "B",
+      "explicacao": "Calculando $432 - 185$: Unidades: $12 - 5 = 7$. Dezenas: $12 - 8 = 4$ (após pegar emprestado). Centenas: $3 - 1 = 2$. O resultado é 247 metros.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "propriedades da subtração",
+      "enunciado": "Assinale a alternativa incorreta a respeito da operação de subtração nos números naturais:",
+      "alternativas": [
+        "A ordem dos termos altera o resultado",
+        "A operação inversa da subtração é a adição",
+        "A subtração é associativa",
+        "O zero é neutro apenas à direita",
+        "O minuendo deve ser maior ou igual ao subtraendo"
+      ],
+      "correta": "C",
+      "explicacao": "A afirmação de que a subtração é associativa está incorreta, pois a mudança de parênteses altera o valor da expressão.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "algoritmo com reagrupamento",
+      "enunciado": "Para calcular $503 - 268$ de forma mental por decomposição do subtraendo (retirando em etapas), um aluno subtraiu primeiro 200, depois 60 e por fim 8. Qual foi o valor obtido após subtrair os 200 e os 60?",
+      "alternativas": [
+        "303",
+        "263",
+        "235",
+        "343",
+        "243"
+      ],
+      "correta": "E",
+      "explicacao": "Passo 1: $503 - 200 = 303$. Passo 2: $303 - 60$: pegamos emprestado das centenas, $10 - 6 = 4$, logo fica $243$. O erro comum de não reagrupar levaria a 235 ou 343.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "algoritmo com reagrupamento",
+      "enunciado": "Em um canteiro de obras, havia um lote de $2.005$ blocos cerâmicos. Foram retirados $1.368$ blocos para a execução de alvenaria. Quantos blocos restaram no lote?",
+      "alternativas": [
+        "633",
+        "737",
+        "647",
+        "637",
+        "747"
+      ],
+      "correta": "D",
+      "explicacao": "Armando $2.005 - 1.368$ com reagrupamento por zeros: as unidades viram 15 ($15 - 8 = 7$), as dezenas viram 9 ($9 - 6 = 3$), as centenas viram 9 ($9 - 3 = 6$) e os milhares viram 1 ($1 - 1 = 0$). Resultado: 637. Errar os empréstimos nos zeros intermediários geraria 737 ou 647.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "propriedades da subtração",
+      "enunciado": "Dada a expressão numérica com números naturais $(50 - 20) - 5 - (30 - 12)$, qual é o valor correto após calcular cada parte respeitando a não associatividade?",
+      "alternativas": [
+        "25",
+        "2",
+        "7",
+        "17",
+        "12"
+      ],
+      "correta": "C",
+      "explicacao": "Calculando os parênteses primeiro: $(50 - 20) = 30$ e $(30 - 12) = 18$. A expressão fica $30 - 5 - 18$. Fazendo da esquerda para a direita: $30 - 5 = 25$, e $25 - 18 = 7$. Erros na ordem levam a resultados incorretos.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "relação fundamental",
+      "enunciado": "Em uma estrutura de dados de controle de estoque, a soma do minuendo, do subtraendo e da diferença de uma operação é igual a 840. Sabendo que a relação fundamental da subtração é sempre válida, qual é o valor exato do minuendo?",
+      "alternativas": [
+        "840",
+        "420",
+        "315",
+        "630",
+        "210"
+      ],
+      "correta": "B",
+      "explicacao": "Seja $a$ o minuendo, $b$ o subtraendo e $c$ a diferença. Sabemos que $a = b + c$. A questão informa que $a + b + c = 840$. Substituindo $(b + c)$ por $a$, temos $a + a = 840$, logo $2a = 840$, o que resulta em $a = 420$.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "algoritmo com reagrupamento",
+      "enunciado": "Um mestre de obras precisa subtrair o consumo acumulado de água de um reservatório. O total era de $10.000$ litros e foram gastos $4.586$ litros. Quantos litros restam no reservatório?",
+      "alternativas": [
+        "6.414",
+        "5.424",
+        "5.524",
+        "6.524",
+        "5.414"
+      ],
+      "correta": "E",
+      "explicacao": "Subtraindo $10.000 - 4.586$ com propagação de zeros: unidades $10 - 6 = 4$; dezenas $9 - 8 = 1$; centenas $9 - 5 = 4$; milhares $9 - 4 = 5$. O resto é $5.414$ litros. Erros no empréstimo dos zeros levam a 5.424 ou 6.414.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "propriedades da subtração",
+      "enunciado": "Se aplicarmos a compensação somando 23 unidades tanto ao minuendo quanto ao subtraendo de uma expressão complexa, o que ocorre com o valor da diferença e por quê?",
+      "alternativas": [
+        "Permanece exatamente igual, pois a compensação preserva a distância entre os números",
+        "Diminui 23 unidades, pois o subtraendo cresce mais rápido que o minuendo",
+        "Aumenta 46 unidades, pois somamos 23 duas vezes",
+        "Aumenta 23 unidades, pois a operação passa a ter um fator de escala",
+        "Fica dividida por 23, devido à propriedade distributiva"
+      ],
+      "correta": "A",
+      "explicacao": "Adicionar o mesmo valor ($k = 23$) aos dois termos desloca ambos para a direita na reta numérica na mesma proporção, mantendo a distância (diferença) perfeitamente inalterada.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "algoritmo com reagrupamento",
+      "enunciado": "Para calcular rapidamente $734 - 198$ usando a compensação, um estudante somou 2 ao subtraendo (tornando-o 200). Para manter a diferença inalterada, qual deve ser o novo minuendo e qual o resultado final?",
+      "alternativas": [
+        "Minuendo 736 e resultado 536",
+        "Minuendo 732 e resultado 534",
+        "Minuendo 736 e resultado 538",
+        "Minuendo 734 e resultado 534",
+        "Minuendo 732 e resultado 532"
+      ],
+      "correta": "A",
+      "explicacao": "Se somamos 2 ao subtraendo ($198 + 2 = 200$), devemos somar 2 também ao minuendo ($734 + 2 = 736$). O cálculo fica $736 - 200 = 536$. Esquecer de somar no minuendo levaria a 534.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "algoritmo com reagrupamento",
+      "enunciado": "Um operador de máquinas calculou a diferença entre duas profundidades de escavação: $3.002$ metros e $1.467$ metros. Qual é o resultado correto dessa subtração?",
+      "alternativas": [
+        "1.645 metros",
+        "1.655 metros",
+        "1.635 metros",
+        "1.535 metros",
+        "1.545 metros"
+      ],
+      "correta": "D",
+      "explicacao": "Calculando $3.002 - 1.467$ com reagrupamento nos zeros: unidades $12 - 7 = 5$; dezenas $9 - 6 = 3$; centenas $9 - 4 = 5$; milhares $2 - 1 = 1$. Resultado: $1.535$ metros. Erros no empréstimo geram 1.545 ou 1.635.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "algoritmo com reagrupamento",
+      "enunciado": "Para estimar o consumo de vigas em uma obra, um engenheiro calculou $8.000 - 3.421$. O algarismo que ocupa a ordem das centenas no resultado final é:",
+      "alternativas": [
+        "4",
+        "5",
+        "6",
+        "7",
+        "3"
+      ],
+      "correta": "B",
+      "explicacao": "Calculando $8.000 - 3.421$: unidades $10 - 1 = 9$; dezenas $9 - 2 = 7$; centenas $9 - 4 = 5$; milhares $7 - 3 = 4$. O resultado é $4.579$. O algarismo das centenas é 5.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "relação fundamental",
+      "enunciado": "A soma do minuendo com o subtraendo e a diferença de uma operação é 1.200. Sabendo que o subtraendo é 200, qual é o valor da diferença?",
+      "alternativas": [
+        "600",
+        "200",
+        "400",
+        "300",
+        "500"
+      ],
+      "correta": "C",
+      "explicacao": "Sabemos que $a + b + c = 1.200$ e que $a = b + c$. Substituindo, temos $a + a = 1.200$, logo $a = 600$ (minuendo). Como o minuendo é a soma do subtraendo com a diferença ($b + c = 600$) e o subtraendo ($b$) é 200, a diferença ($c$) é $600 - 200 = 400$.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "algoritmo com reagrupamento",
+      "enunciado": "Um caminhão basculante transportou $5.000$ kg de brita e descarregou uma parte em um canteiro. Se restaram $2.147$ kg no caminhão, quantos quilogramas foram descarregados?",
+      "alternativas": [
+        "2.753 kg",
+        "3.147 kg",
+        "2.843 kg",
+        "2.953 kg",
+        "2.853 kg"
+      ],
+      "correta": "E",
+      "explicacao": "Calculando $5.000 - 2.147$ com reagrupamento nos zeros: unidades $10 - 7 = 3$; dezenas $9 - 4 = 5$; centenas $9 - 1 = 8$; milhares $4 - 2 = 2$. O resultado é $2.853$ kg. Erros na propagação do zero levam a 2.953 ou 2.843.",
+      "fonte": "gemini"
+    }
+  ]
+}

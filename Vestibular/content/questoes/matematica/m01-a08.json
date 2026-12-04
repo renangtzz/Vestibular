@@ -1,0 +1,455 @@
+{
+  "aula": "matematica-m01-a08",
+  "questoes": [
+    {
+      "dificuldade": "facil",
+      "assunto": "precedência de adição e subtração",
+      "enunciado": "Calcule o valor da expressão numérica $15 - 4 + 2$.",
+      "alternativas": [
+        "11",
+        "13",
+        "21",
+        "9",
+        "17"
+      ],
+      "correta": "B",
+      "explicacao": "Com apenas subtração e adição, você resolve da esquerda para a direita. Primeiro $15 - 4 = 11$, e depois $11 + 2 = 13$. Quem soma $4 + 2 = 6$ primeiro e depois faz $15 - 6$ encontra $9$, que é um erro por alterar a ordem.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "parênteses, colchetes e chaves",
+      "enunciado": "Qual é o valor da expressão $2 \\cdot (3 + 5)$?",
+      "alternativas": [
+        "11",
+        "10",
+        "13",
+        "26",
+        "16"
+      ],
+      "correta": "E",
+      "explicacao": "Primeiro resolvemos o que está dentro dos parênteses: $3 + 5 = 8$. Depois multiplicamos por $2$, obtendo $2 \\cdot 8 = 16$. Se você esquecer os parênteses e fizer $2 \\cdot 3 + 5$, achará $11$ incorretamente.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "expressões numéricas com as quatro operações",
+      "enunciado": "Determine o resultado da operação $20 \\div 4 + 3 \\cdot 2$.",
+      "alternativas": [
+        "16",
+        "10",
+        "11",
+        "7",
+        "13"
+      ],
+      "correta": "C",
+      "explicacao": "Primeiro fazemos as multiplicações e divisões da esquerda para a direita. Temos $20 \\div 4 = 5$ e $3 \\cdot 2 = 6$. A expressão fica $5 + 6$, cujo resultado é $11$. Erros comuns levam a somar antes ou errar as contas isoladas.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "precedência de multiplicação e divisão",
+      "enunciado": "Calcule o valor de $24 \\div 3 \\cdot 2$.",
+      "alternativas": [
+        "8",
+        "12",
+        "36",
+        "16",
+        "4"
+      ],
+      "correta": "D",
+      "explicacao": "Divisão e multiplicação têm a mesma prioridade, então resolvemos da esquerda para a direita. Primeiro $24 \\div 3 = 8$, e depois $8 \\cdot 2 = 16$. Se você fizer a multiplicação por último ou errar a ordem fazendo $3 \\cdot 2 = 6$ e depois $24 \\div 6$, achará $4$ incorretamente.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "precedência de adição e subtração",
+      "enunciado": "Qual é o resultado de $30 - 10 - 5$?",
+      "alternativas": [
+        "15",
+        "20",
+        "45",
+        "35",
+        "25"
+      ],
+      "correta": "A",
+      "explicacao": "Subtrações consecutivas devem ser resolvidas da esquerda para a direita. Primeiro $30 - 10 = 20$, e depois $20 - 5 = 15$. Se você fizer $10 - 5 = 5$ e depois $30 - 5$, encontrará $25$ incorretamente.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "parênteses, colchetes e chaves",
+      "enunciado": "Resolva a expressão numérica $50 - [10 + (2 \\cdot 3)]$.",
+      "alternativas": [
+        "34",
+        "42",
+        "38",
+        "24",
+        "30"
+      ],
+      "correta": "A",
+      "explicacao": "Começamos de dentro para fora. Nos parênteses, $2 \\cdot 3 = 6$. A expressão fica $50 - [10 + 6]$. Nos colchetes, $10 + 6 = 16$. Por fim, $50 - 16 = 34$. O valor $38$ surge de subtrair errado ou esquecer alguma operação.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "expressões numéricas com as quatro operações",
+      "enunciado": "Qual é o valor de $8 + 2 \\cdot (6 - 4)$?",
+      "alternativas": [
+        "20",
+        "10",
+        "12",
+        "16",
+        "14"
+      ],
+      "correta": "C",
+      "explicacao": "Primeiro resolvemos os parênteses: $6 - 4 = 2$. A expressão vira $8 + 2 \\cdot 2$. Fazemos a multiplicação: $2 \\cdot 2 = 4$. Por fim, a soma: $8 + 4 = 12$. Se somar $8 + 2$ antes de multiplicar, você achará $20$ erroneamente.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "precedência de multiplicação e divisão",
+      "enunciado": "Determine o resultado de $100 - 20 \\cdot 3$.",
+      "alternativas": [
+        "60",
+        "80",
+        "160",
+        "240",
+        "40"
+      ],
+      "correta": "E",
+      "explicacao": "A multiplicação tem prioridade sobre a subtração. Primeiro calculamos $20 \\cdot 3 = 60$. Depois subtraímos: $100 - 60 = 40$. Quem subtrai primeiro achando $80$ e multiplica por $3$ comete um erro grave.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "precedência de adição e subtração",
+      "enunciado": "Calcule $12 + 8 - 5 + 3$.",
+      "alternativas": [
+        "28",
+        "14",
+        "22",
+        "18",
+        "16"
+      ],
+      "correta": "D",
+      "explicacao": "Seguimos estritamente da esquerda para a direita. Primeiro $12 + 8 = 20$. Depois $20 - 5 = 15$. Por fim, $15 + 3 = 18$. Respeitar a ordem evita erros com os sinais.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "parênteses, colchetes e chaves",
+      "enunciado": "Qual é o resultado de $(12 - 4) \\div (2 + 2)$?",
+      "alternativas": [
+        "6",
+        "2",
+        "8",
+        "1",
+        "4"
+      ],
+      "correta": "B",
+      "explicacao": "Resolvemos cada parêntese separadamente: primeiro $12 - 4 = 8$ e segundo $2 + 2 = 4$. A expressão fica $8 \\div 4 = 2$. O valor $8$ ou $4$ aparecem se houver confusão nas operações internas.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "precedência de multiplicação e divisão",
+      "enunciado": "Em um canteiro de obras, foram comprados 3 pacotes com 12 abraçadeiras cada, e mais 4 pacotes com 5 abraçadeiras cada. A expressão que representa o total de abraçadeiras é $3 \\cdot 12 + 4 \\cdot 5$. Qual é esse total?",
+      "alternativas": [
+        "65",
+        "56",
+        "380",
+        "116",
+        "190"
+      ],
+      "correta": "B",
+      "explicacao": "Fazemos as multiplicações antes da adição. Temos $3 \\cdot 12 = 36$ e $4 \\cdot 5 = 20$. Somando os dois valores, obtemos $36 + 20 = 56$ abraçadeiras. Errar a ordem e somar os números dos pacotes antes gera resultados totalmente incorretos.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "precedência de adição e subtração",
+      "enunciado": "Qual é o valor da expressão numérica $50 - 12 + 8 - 4 + 10$?",
+      "alternativas": [
+        "22",
+        "62",
+        "42",
+        "32",
+        "52"
+      ],
+      "correta": "E",
+      "explicacao": "Efetuamos as operações da esquerda para a direita: $50 - 12 = 38$; $38 + 8 = 46$; $46 - 4 = 42$; e $42 + 10 = 52$. Seguir rigorosamente a fila da esquerda para a direita evita tropeços com subtrações intercaladas.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "expressões numéricas com as quatro operações",
+      "enunciado": "Calcule o resultado da expressão $45 - [15 + (8 - 3) \\cdot 2]$.",
+      "alternativas": [
+        "20",
+        "25",
+        "10",
+        "50",
+        "30"
+      ],
+      "correta": "A",
+      "explicacao": "Resolvendo de dentro para fora: nos parênteses, $8 - 3 = 5$. O colchete fica $[15 + 5 \\cdot 2]$. Fazemos a multiplicação dentro do colchete: $5 \\cdot 2 = 10$, então o colchete vale $15 + 10 = 25$. Por fim, $45 - 25 = 20$. O valor $10$ surge se você subtrair errado no final.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "precedência de multiplicação e divisão",
+      "enunciado": "Qual é o valor da expressão $48 \\div 4 \\cdot 3 \\div 2$?",
+      "alternativas": [
+        "36",
+        "12",
+        "8",
+        "18",
+        "2"
+      ],
+      "correta": "D",
+      "explicacao": "Como só temos divisão e multiplicação, fazemos estritamente da esquerda para a direita. Primeiro $48 \\div 4 = 12$. Depois $12 \\cdot 3 = 36$. Por fim, $36 \\div 2 = 18$. Mudar a ordem altera completamente o resultado.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "precedência de adição e subtração",
+      "enunciado": "Uma viga de concreto mede $10$ metros de comprimento. Foram cortados um pedaço de $2{,}5$ metros e outro de $3{,}1$ metros. Para saber o comprimento restante, fazemos $10 - 2{,}5 - 3{,}1$. Qual é o valor desse comprimento?",
+      "alternativas": [
+        "$4{,}6$",
+        "$5{,}4$",
+        "$4{,}4$",
+        "$6{,}9$",
+        "$5{,}6$"
+      ],
+      "correta": "C",
+      "explicacao": "Subtraímos da esquerda para a direita com números decimais. Primeiro $10 - 2{,}5 = 7{,}5$. Depois subtraímos o segundo pedaço: $7{,}5 - 3{,}1 = 4{,}4$ metros. Se somar os cortes primeiro ($2{,}5 + 3{,}1 = 5{,}6$) e depois subtrair de $10$, você acha $4{,}4$ por coincidência matemática da propriedade associativa da soma dos subtraendos, mas o caminho correto é sempre fazer passo a passo da esquerda para a direita.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "parênteses, colchetes e chaves",
+      "enunciado": "Calcule o valor de $3 \\cdot [20 - (5 + 2 \\cdot 3)]$.",
+      "alternativas": [
+        "15",
+        "39",
+        "33",
+        "21",
+        "27"
+      ],
+      "correta": "E",
+      "explicacao": "Nos parênteses $(5 + 2 \\cdot 3)$, fazemos a multiplicação primeiro: $2 \\cdot 3 = 6$, somando com $5$ resulta em $11$. O colchete fica $[20 - 11] = 9$. Por fim, multiplicamos por $3$: $3 \\cdot 9 = 27$. O erro comum de somar $5 + 2$ antes gera respostas erradas.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "expressões numéricas com as quatro operações",
+      "enunciado": "Determine o resultado da expressão $60 \\div (5 + 5) + 4 \\cdot 3$.",
+      "alternativas": [
+        "15",
+        "12",
+        "30",
+        "18",
+        "24"
+      ],
+      "correta": "D",
+      "explicacao": "Primeiro resolvemos o parêntese: $5 + 5 = 10$. A expressão vira $60 \\div 10 + 4 \\cdot 3$. Em seguida, fazemos a divisão e a multiplicação: $60 \\div 10 = 6$ e $4 \\cdot 3 = 12$. Por fim, somamos: $6 + 12 = 18$. A alternativa $30$ vem de esquecer a prioridade e somar tudo sem critério.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "precedência de multiplicação e divisão",
+      "enunciado": "Qual é o valor da expressão $72 \\div (8 \\cdot 3) + 5$?",
+      "alternativas": [
+        "14",
+        "32",
+        "8",
+        "18",
+        "27"
+      ],
+      "correta": "C",
+      "explicacao": "O parêntese obriga a fazer a multiplicação primeiro: $8 \\cdot 3 = 24$. A expressão fica $72 \\div 24 + 5$. Fazemos a divisão: $72 \\div 24 = 3$. Por fim, somamos $5$: $3 + 5 = 8$. Se ignorar o parêntese, o resultado sai completamente errado.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "parênteses, colchetes e chaves",
+      "enunciado": "Calcule a expressão numérica $25 + \\{ 10 - [6 \\div (4 - 2)] \\}$.",
+      "alternativas": [
+        "35",
+        "32",
+        "28",
+        "30",
+        "25"
+      ],
+      "correta": "B",
+      "explicacao": "Nos parênteses: $4 - 2 = 2$. Nos colchetes: $6 \\div 2 = 3$, ficando $[10 - 3] = 7$. Nas chaves restou $7$. Somando com o $25$ inicial, temos $25 + 7 = 32$. Seguir a hierarquia garante total precisão.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "precedência de adição e subtração",
+      "enunciado": "Determine o valor de $100 - 40 + 20 - 10 + 5$.",
+      "alternativas": [
+        "75",
+        "95",
+        "85",
+        "65",
+        "55"
+      ],
+      "correta": "A",
+      "explicacao": "Efetuando estritamente da esquerda para a direita: $100 - 40 = 60$; $60 + 20 = 80$; $80 - 10 = 70$; e $70 + 5 = 75$. Respeitar a sequência evita armadilhas com os sinais alternados.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "precedência de multiplicação e divisão",
+      "enunciado": "Determine o valor exato da expressão $100 - 100 \\div 10 \\cdot 10 + 10$.",
+      "alternativas": [
+        "20",
+        "110",
+        "10",
+        "0",
+        "100"
+      ],
+      "correta": "C",
+      "explicacao": "Primeiro resolvemos a divisão e a multiplicação na ordem em que aparecem, da esquerda para a direita. Temos $100 \\div 10 = 10$, e depois $10 \\cdot 10 = 100$. A expressão se transforma em $100 - 100 + 10$. Agora fazemos a subtração e a adição da esquerda para a direita: $100 - 100 = 0$, e $0 + 10 = 10$. Quem faz a multiplicação ou divisão fora de ordem acha resultados absurdos como 0 ou 100.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "expressões numéricas com as quatro operações",
+      "enunciado": "Um mestre de obras calculou o custo de reforma de uma sala usando a expressão $2000 + 500 \\cdot 4 - 1200 \\div 2$. Qual é o valor correto obtido?",
+      "alternativas": [
+        "9400",
+        "3800",
+        "4000",
+        "2800",
+        "3400"
+      ],
+      "correta": "E",
+      "explicacao": "Primeiro calculamos todas as multiplicações e divisões: $500 \\cdot 4 = 2000$ e $1200 \\div 2 = 600$. Substituímos na expressão: $2000 + 2000 - 600$. Agora fazemos a adição e a subtração da esquerda para a direita: $2000 + 2000 = 4000$, e $4000 - 600 = 3400$ reais. Um erro de prioridade alteraria o orçamento em milhares de reais.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "parênteses, colchetes e chaves",
+      "enunciado": "Qual é o resultado da expressão numérica $60 - \\{ 2 \\cdot [30 - 5 \\cdot (4 + 1)] + 10 \\}$?",
+      "alternativas": [
+        "40",
+        "35",
+        "50",
+        "30",
+        "20"
+      ],
+      "correta": "A",
+      "explicacao": "Trabalhando de dentro para fora: nos parênteses, $4 + 1 = 5$. Dentro dos colchetes temos $30 - 5 \\cdot 5$. A multiplicação vem primeiro: $5 \\cdot 5 = 25$, logo o colchete vale $30 - 25 = 5$. Multiplicando por $2$ (fora do colchete mas dentro da chave), temos $2 \\cdot 5 = 10$. Dentro das chaves fica $10 + 10 = 20$. Por fim, fazemos $60 - 20 = 40$. Respeitar a hierarquia passo a passo evita qualquer erro.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "precedência de adição e subtração",
+      "enunciado": "Em uma planilha de cálculo, uma fórmula foi digitada sem parênteses: $500 - 50 + 30 - 20 + 10$. Qual é o resultado correto gerado por essa linha?",
+      "alternativas": [
+        "430",
+        "490",
+        "510",
+        "470",
+        "450"
+      ],
+      "correta": "D",
+      "explicacao": "Como a expressão contém apenas subtrações e adições, o computador executa estritamente da esquerda para a direita: $500 - 50 = 450$; $450 + 30 = 480$; $480 - 20 = 460$; e $460 + 10 = 470$. Agrupar os sinais finais incorretamente levaria a respostas erradas.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "expressões numéricas com as quatro operações",
+      "enunciado": "Determine o valor da expressão: $[(80 - 20 \\cdot 2) \\div 2 + 10] \\cdot 2$.",
+      "alternativas": [
+        "40",
+        "60",
+        "50",
+        "80",
+        "70"
+      ],
+      "correta": "B",
+      "explicacao": "Dentro do parêntese interno, a multiplicação tem prioridade: $20 \\cdot 2 = 40$. Subtraindo, temos $80 - 40 = 40$. O colchete passa a ser $[40 \\div 2 + 10]$. Nele, a divisão vem primeiro: $40 \\div 2 = 20$, somando $10$ resulta em $30$. Por fim, multiplicamos por $2$: $30 \\cdot 2 = 60$. Cada nível de parêntese exige atenção redobrada.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "precedência de multiplicação e divisão",
+      "enunciado": "Calcule o valor da expressão $144 \\div 12 \\div 3 \\cdot 2$.",
+      "alternativas": [
+        "2",
+        "4",
+        "72",
+        "36",
+        "8"
+      ],
+      "correta": "E",
+      "explicacao": "Como temos apenas divisão e multiplicação, resolvemos rigorosamente da esquerda para a direita. Primeiro $144 \\div 12 = 12$. Depois a próxima divisão: $12 \\div 3 = 4$. Por fim, a multiplicação: $4 \\cdot 2 = 8$. Se você resolver as divisões da direita para a esquerda ou misturar as operações, encontrará um valor incorreto.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "parênteses, colchetes e chaves",
+      "enunciado": "Qual é o valor da expressão numérica $100 \\div \\{ 5 + [3 \\cdot (7 - 5) - 1] \\}$?",
+      "alternativas": [
+        "50",
+        "5",
+        "20",
+        "10",
+        "25"
+      ],
+      "correta": "D",
+      "explicacao": "De dentro para fora: nos parênteses, $7 - 5 = 2$. Dentro dos colchetes temos $3 \\cdot 2 - 1$. A multiplicação vem primeiro: $3 \\cdot 2 = 6$, e $6 - 1 = 5$. Dentro das chaves temos $5 + 5 = 10$. Por fim, efetuamos a divisão externa: $100 \\div 10 = 10$. Acompanhar a eliminação dos símbolos garante o acerto.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "expressões numéricas com as quatro operações",
+      "enunciado": "Um engenheiro civil avalia o custo de materiais e mão de obra dado pela expressão $3000 - 2 \\cdot [500 - 3 \\cdot (100 - 50)]$. Qual é o valor final?",
+      "alternativas": [
+        "2700",
+        "2300",
+        "2100",
+        "2500",
+        "1900"
+      ],
+      "correta": "B",
+      "explicacao": "Resolvendo de dentro para fora: nos parênteses, $100 - 50 = 50$. Dentro dos colchetes temos $500 - 3 \\cdot 50$. A multiplicação tem prioridade: $3 \\cdot 50 = 150$. Subtraindo, temos $500 - 150 = 350$. Fora dos colchetes multiplicamos por $2$: $2 \\cdot 350 = 700$. Por fim, subtraímos do valor inicial: $3000 - 700 = 2300$ reais. Seguir a ordem evita erros crassos em orçamentos.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "parênteses, colchetes e chaves",
+      "enunciado": "Qual é o valor de $\\{[ (20 + 5) \\cdot 2 ] - 10\\} \\div 2$?",
+      "alternativas": [
+        "30",
+        "15",
+        "20",
+        "10",
+        "25"
+      ],
+      "correta": "C",
+      "explicacao": "De dentro para fora: o parêntese mais interno vale $20 + 5 = 25$. Multiplicando por $2$ dentro dos colchetes, temos $25 \\cdot 2 = 50$. Subtraindo $10$ dentro das chaves, temos $50 - 10 = 40$. Por fim, dividimos por $2$: $40 \\div 2 = 20$. Respeitar a hierarquia dos sinais e das operações garante a resposta exata.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "precedência de multiplicação e divisão",
+      "enunciado": "Um técnico de edificações mede o rendimento de um equipamento na obra por meio da expressão $144 \\div 12 \\div 3 \\cdot 2$. Qual é o valor correto dessa expressão?",
+      "alternativas": [
+        "8",
+        "18",
+        "72",
+        "2",
+        "36"
+      ],
+      "correta": "A",
+      "explicacao": "Como a divisão e a multiplicação têm a mesma prioridade, devemos resolvê-las estritamente da esquerda para a direita. Primeiro, $144 \\div 12 = 12$. Substituindo, ficamos com $12 \\div 3 \\cdot 2$. Em seguida, fazemos $12 \\div 3 = 4$. Por fim, multiplicamos por $2$, obtendo $4 \\cdot 2 = 8$. Se o aluno fizer da direita para a esquerda ou trocar a ordem, poderá chegar a erros como $2$ ou $72$.",
+      "fonte": "gemini"
+    }
+  ]
+}

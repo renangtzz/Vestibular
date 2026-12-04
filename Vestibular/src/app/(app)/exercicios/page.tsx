@@ -30,7 +30,7 @@ export default function Exercicios() {
           </Suspense>
           <p className="text-sm text-texto-fraco">
             Listas, revisões e simulados de cada módulo também ficam nas aulas do tipo atividade, dentro de{" "}
-            <Link href="/materias" className="text-marca hover:underline">Matérias</Link>.
+            <Link href="/materias" className="text-marca underline underline-offset-2">Matérias</Link>.
           </p>
         </section>
       </div>

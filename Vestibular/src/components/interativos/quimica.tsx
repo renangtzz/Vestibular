@@ -103,7 +103,7 @@ export function TabelaPeriodica({
     >
       <div className="flex flex-col gap-4 p-3">
         <div className="overflow-x-auto pb-1">
-          <div className="grid min-w-[44rem] gap-[3px]" style={{ gridTemplateColumns: "repeat(18, minmax(0, 1fr))", gridTemplateRows: "repeat(7, auto) 0.6rem repeat(2, auto)" }} role="grid" aria-label="Tabela periódica">
+          <div className="grid min-w-[44rem] gap-[3px]" style={{ gridTemplateColumns: "repeat(18, minmax(0, 1fr))", gridTemplateRows: "repeat(7, auto) 0.6rem repeat(2, auto)" }} role="group" aria-label="Tabela periódica">
             {ELEMENTOS.map((el) => {
               const { linha, coluna } = posicao(el);
               const ativo = el.z === sel.z;
@@ -113,7 +113,6 @@ export function TabelaPeriodica({
                   key={el.z}
                   type="button"
                   onClick={() => setSel(el)}
-                  aria-label={`${el.nome}, número atômico ${el.z}`}
                   aria-pressed={ativo}
                   className={`relative flex aspect-square min-w-0 flex-col items-center justify-center rounded-[4px] border leading-none transition-[opacity,transform] duration-150 hover:z-10 hover:scale-110 ${ativo ? "z-10 scale-110 border-texto" : "border-transparent"}`}
                   style={{
@@ -124,8 +123,9 @@ export function TabelaPeriodica({
                     opacity: apagado(el) ? 0.22 : 1,
                   }}
                 >
-                  <span className="text-[0.55rem] text-texto-suave">{el.z}</span>
+                  <span className="text-[0.55rem] text-texto">{el.z}</span>
                   <span className="text-[0.8rem] font-semibold sm:text-sm">{el.simbolo}</span>
+                  <span className="sr-only">, {el.nome}</span>
                 </button>
               );
             })}
@@ -338,7 +338,7 @@ export function Balanceamento({
         </div>
         <table className="w-full max-w-md text-sm">
           <thead>
-            <tr className="text-left text-texto-fraco"><th className="py-1 font-normal">Elemento</th><th className="font-normal">Reagentes</th><th className="font-normal">Produtos</th><th /></tr>
+            <tr className="text-left text-texto-fraco"><th className="py-1 font-normal">Elemento</th><th className="font-normal">Reagentes</th><th className="font-normal">Produtos</th><th><span className="sr-only">Situação</span></th></tr>
           </thead>
           <tbody className="font-mono tabular-nums">
             {linhas.map((l) => (

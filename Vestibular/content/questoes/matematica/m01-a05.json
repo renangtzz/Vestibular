@@ -5,7 +5,13 @@
       "dificuldade": "facil",
       "assunto": "divisão exata",
       "enunciado": "Qual é o quociente de $144 \\div 12$?",
-      "alternativas": ["11", "12", "13", "14", "1,2"],
+      "alternativas": [
+        "11",
+        "12",
+        "13",
+        "14",
+        "1,2"
+      ],
       "correta": "B",
       "explicacao": "$12 \\cdot 12 = 144$, então $144 \\div 12 = 12$."
     },
@@ -13,7 +19,13 @@
       "dificuldade": "facil",
       "assunto": "resto da divisão",
       "enunciado": "Na divisão de 47 por 5, o resto é:",
-      "alternativas": ["9", "7", "2", "5", "0"],
+      "alternativas": [
+        "9",
+        "7",
+        "2",
+        "5",
+        "0"
+      ],
       "correta": "C",
       "explicacao": "$5 \\cdot 9 = 45$ e $47 - 45 = 2$. Quociente 9, resto 2."
     },
@@ -21,7 +33,13 @@
       "dificuldade": "medio",
       "assunto": "relação fundamental da divisão",
       "enunciado": "Numa divisão, o divisor é 8, o quociente é 15 e o resto é 6. Qual é o dividendo?",
-      "alternativas": ["120", "126", "114", "129", "134"],
+      "alternativas": [
+        "120",
+        "126",
+        "114",
+        "129",
+        "134"
+      ],
       "correta": "B",
       "explicacao": "Relação fundamental: dividendo = divisor · quociente + resto. $8 \\cdot 15 + 6 = 126$."
     },
@@ -29,7 +47,13 @@
       "dificuldade": "medio",
       "assunto": "problemas de divisão",
       "enunciado": "Uma laje precisa de 250 sacos de cimento, e um caminhão leva no máximo 36 sacos por viagem. Quantas viagens são necessárias, no mínimo?",
-      "alternativas": ["6", "7", "8", "6,9", "9"],
+      "alternativas": [
+        "6",
+        "7",
+        "8",
+        "6,9",
+        "9"
+      ],
       "correta": "B",
       "explicacao": "$250 \\div 36$ dá quociente 6 e resto 34. Seis viagens levam 216 sacos; os 34 que sobram exigem mais uma. Total: **7 viagens**. Em problemas assim, o resto obriga a arredondar para cima."
     },
@@ -37,7 +61,13 @@
       "dificuldade": "dificil",
       "assunto": "resto da divisão",
       "enunciado": "Qual é o maior resto possível numa divisão de números naturais por 13?",
-      "alternativas": ["13", "12", "1", "6", "0"],
+      "alternativas": [
+        "13",
+        "12",
+        "1",
+        "6",
+        "0"
+      ],
       "correta": "B",
       "explicacao": "O resto é sempre menor que o divisor. Se o resto fosse 13 ou mais, caberia mais uma vez o 13 no quociente. Logo o maior resto é $12$."
     },
@@ -45,9 +75,375 @@
       "dificuldade": "dificil",
       "assunto": "relação fundamental da divisão",
       "enunciado": "Ao dividir um número $N$ por 7, obtém-se quociente $q$ e resto 5. Qual é o resto da divisão de $N + 4$ por 7?",
-      "alternativas": ["9", "5", "4", "2", "0"],
+      "alternativas": [
+        "9",
+        "5",
+        "4",
+        "2",
+        "0"
+      ],
       "correta": "D",
       "explicacao": "$N = 7q + 5$, então $N + 4 = 7q + 9 = 7q + 7 + 2 = 7(q + 1) + 2$. O resto é $2$."
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "divisão exata",
+      "enunciado": "Qual é o resultado da divisão exata de $144$ por $12$?",
+      "alternativas": [
+        "12",
+        "11",
+        "14",
+        "13",
+        "10"
+      ],
+      "correta": "A",
+      "explicacao": "Como $12 \\times 12 = 144$, a divisão de $144$ por $12$ resulta exatamente em $12$ com resto $0$. Erros comuns como esquecer a tabuada ou somar ao invés de multiplicar levam a valores como $10$ ou $14$.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "resto da divisão",
+      "enunciado": "Em uma divisão inteira de um número natural por $5$, qual é o maior resto possível que pode ser obtido?",
+      "alternativas": [
+        "1",
+        "6",
+        "0",
+        "5",
+        "4"
+      ],
+      "correta": "E",
+      "explicacao": "O resto em uma divisão inteira deve ser sempre estritamente menor que o divisor. Como o divisor é $5$, os restos possíveis são $0$, $1$, $2$, $3$ e $4$. O maior deles é $4$. Escolher $5$ é um erro conceitual por esquecer que o resto não pode ser igual ao divisor.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "relação fundamental da divisão",
+      "enunciado": "Em uma conta de divisão, o divisor é $7$, o quociente é $9$ e o resto é $3$. Qual é o valor do dividendo?",
+      "alternativas": [
+        "66",
+        "70",
+        "60",
+        "69",
+        "63"
+      ],
+      "correta": "A",
+      "explicacao": "Utilizando a relação fundamental da divisão ($D = d \\cdot q + r$), temos $7 \\cdot 9 + 3$. Fazendo a multiplicação, $7 \\cdot 9 = 63$, e somando o resto, $63 + 3 = 66$. Quem esquece de somar o resto marca $63$.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "problemas de divisão",
+      "enunciado": "Um mestre de obras tem $96$ blocos cerâmicos para distribuir igualmente entre $4$ paletes. Quantos blocos ficarão em cada palete?",
+      "alternativas": [
+        "25",
+        "26",
+        "23",
+        "22",
+        "24"
+      ],
+      "correta": "E",
+      "explicacao": "Basta dividir $96$ por $4$. O $4$ cabe $2$ vezes em $9$ (sobram $1$), e baixando o $6$ formamos $16$, que dividido por $4$ dá $4$. Logo, o resultado é $24$. Erros de cálculo na dezena podem levar a $22$ ou $26$.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "divisão exata",
+      "enunciado": "Qual é o quociente da divisão de $0$ por $15$?",
+      "alternativas": [
+        "Indeterminado",
+        "1",
+        "15",
+        "0",
+        "Impossível"
+      ],
+      "correta": "D",
+      "explicacao": "Dividir zero por qualquer número diferente de zero resulta em zero, pois $15 \\cdot 0 = 0$. O erro comum é confundir com a divisão por zero, que é impossível.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "resto da divisão",
+      "enunciado": "Na divisão de $47$ por $6$, qual é o resto obtido?",
+      "alternativas": [
+        "0",
+        "4",
+        "5",
+        "3",
+        "2"
+      ],
+      "correta": "C",
+      "explicacao": "O maior múltiplo de $6$ menor que $47$ é $42$ ($6 \\cdot 7 = 42$). Subtraindo $42$ de $47$, obtemos $5$. O resto é $5$, que é menor que o divisor $6$.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "relação fundamental da divisão",
+      "enunciado": "Em uma divisão exata, o divisor é $11$ e o quociente é $12$. Qual é o dividendo?",
+      "alternativas": [
+        "121",
+        "143",
+        "110",
+        "132",
+        "122"
+      ],
+      "correta": "D",
+      "explicacao": "Como a divisão é exata, o resto é zero e a relação fundamental reduz-se a $D = d \\cdot q$. Logo, $11 \\cdot 12 = 132$. Errar a tabuada pode levar a $121$ ou $143$.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "problemas de divisão",
+      "enunciado": "Uma barra de aço com $180$ cm de comprimento deve ser cortada em pedaços iguais de $20$ cm cada um. Quantos pedaços serão obtidos?",
+      "alternativas": [
+        "9",
+        "18",
+        "10",
+        "20",
+        "8"
+      ],
+      "correta": "A",
+      "explicacao": "Dividimos $180$ por $20$. Cortando o zero final ou aplicando a tabuada, $18 \\div 2 = 9$. Logo, obtêm-se $9$ pedaços de forma exata.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "relação fundamental da divisão",
+      "enunciado": "Ao dividir um número desconhecido $N$ por $13$, obtém-se quociente $7$ e resto $4$. Qual é o valor de $N$?",
+      "alternativas": [
+        "98",
+        "91",
+        "87",
+        "101",
+        "95"
+      ],
+      "correta": "E",
+      "explicacao": "Aplicando a relação fundamental $N = d \\cdot q + r$, temos $N = 13 \\cdot 7 + 4$. Calculando a multiplicação, $13 \\cdot 7 = 91$. Somando o resto $4$, obtemos $91 + 4 = 95$. Quem esquece de somar o resto marca $91$.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "resto da divisão",
+      "enunciado": "Qual é a soma de todos os restos possíveis que podem existir em uma divisão inteira cujo divisor é $4$?",
+      "alternativas": [
+        "1",
+        "3",
+        "6",
+        "10",
+        "4"
+      ],
+      "correta": "C",
+      "explicacao": "Os restos possíveis para um divisor $4$ são estritamente menores que $4$ e maiores ou iguais a zero, ou seja: $0, 1, 2$ e $3$. Somando esses valores, temos $0 + 1 + 2 + 3 = 6$. Incluir o número $4$ na soma é o erro mais comum.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "divisão exata",
+      "enunciado": "O resultado da divisão de um número $X$ por $14$ é igual a $25$, sem deixar resto. Qual é o valor de $X$?",
+      "alternativas": [
+        "392",
+        "378",
+        "364",
+        "350",
+        "336"
+      ],
+      "correta": "D",
+      "explicacao": "Como a divisão é exata, temos $X = 14 \\cdot 25$. Calculando: $14 \\cdot 20 = 280$ e $14 \\cdot 5 = 70$. Somando os dois resultados, $280 + 70 = 350$. Erros de tabuada podem levar a $336$ ou $364$.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "problemas de divisão",
+      "enunciado": "Para a execução de uma viga de fundação, um engenheiro precisa fixar estribos de aço espaçados exatamente a cada $12$ cm ao longo de um trecho útil de $260$ cm. Quantos espaços completos de $12$ cm serão obtidos nesse trecho?",
+      "alternativas": [
+        "21",
+        "20",
+        "22",
+        "23",
+        "24"
+      ],
+      "correta": "A",
+      "explicacao": "Dividimos o comprimento total de $260$ cm pelo espaçamento de $12$ cm. Fazendo a divisão: $26 \\div 12 = 2$ (com resto $2$), abaixando o $0$ temos $20$, e $20 \\div 12 = 1$ (com resto $8$). O quociente é $21$ e o resto é $8$ cm. Portanto, teremos $21$ espaços completos e sobra de $8$ cm.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "resto da divisão",
+      "enunciado": "Ao dividir um número $N$ por $9$, obtém-se quociente $q$ e resto $5$. Se somarmos $4$ unidades ao número $N$, qual será o resto da divisão de $N + 4$ por $9$?",
+      "alternativas": [
+        "1",
+        "4",
+        "5",
+        "9",
+        "0"
+      ],
+      "correta": "E",
+      "explicacao": "Sabemos que $N = 9q + 5$. Se somarmos $4$ a $N$, teremos $N + 4 = 9q + 5 + 4 = 9q + 9 = 9(q + 1) + 0$. Como o termo $9(q+1)$ é um múltiplo exato de $9$, a divisão de $N + 4$ por $9$ passa a ser exata, deixando resto $0$. O erro comum é somar $5 + 4$ e achar que o resto continua $9$ (o que é impossível pois o resto deve ser menor que o divisor).",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "divisão exata",
+      "enunciado": "Uma obra consumiu $528$ horas de trabalho distribuídas igualmente entre $6$ operários. Quantas horas cada operário trabalhou?",
+      "alternativas": [
+        "98",
+        "82",
+        "88",
+        "78",
+        "92"
+      ],
+      "correta": "C",
+      "explicacao": "Dividimos $528$ por $6$. Pegando os dois primeiros algarismos, $52 \\div 6 = 8$ (pois $6 \\cdot 8 = 48$), restando $4$. Baixando o $8$, formamos $48$, e $48 \\div 6 = 8$. O resultado exato é $88$ horas. Erros de tabuada levam a $78$ ou $92$.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "relação fundamental da divisão",
+      "enunciado": "Em uma divisão inteira, o dividendo é $405$, o divisor é $15$ e o resto é $0$. Qual é o valor do quociente?",
+      "alternativas": [
+        "33",
+        "31",
+        "27",
+        "25",
+        "29"
+      ],
+      "correta": "C",
+      "explicacao": "Como o resto é zero, temos $405 = 15 \\cdot q$. Dividindo $405$ por $15$: o $15$ cabe $2$ vezes em $40$ ($30$), restando $10$. Baixando o $5$, temos $105$. O número $15$ cabe $7$ vezes em $105$ ($15 \\cdot 7 = 105$). Logo, o quociente é $27$. Erros de cálculo levam a $25$ ou $29$.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "problemas de divisão",
+      "enunciado": "Um depósito recebeu $312$ metros de tubulação plástica e precisa cortá-la em pedaços de $25$ metros. Quantos pedaços completos serão obtidos?",
+      "alternativas": [
+        "14",
+        "12",
+        "11",
+        "10",
+        "13"
+      ],
+      "correta": "B",
+      "explicacao": "Dividindo $312$ por $25$: o $25$ cabe $1$ vez em $31$ (restam $6$). Baixando o $2$, formamos $62$. O $25$ cabe $2$ vezes em $62$ ($25 \\cdot 2 = 50$), restando $12$. O quociente é $12$ e o resto é $12$ metros. São obtidos $12$ pedaços completos.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "relação fundamental da divisão",
+      "enunciado": "Em uma divisão inteira, o divisor é $24$, o quociente é $15$ e o resto é o maior possível. Qual é o valor do dividendo?",
+      "alternativas": [
+        "360",
+        "399",
+        "384",
+        "385",
+        "383"
+      ],
+      "correta": "E",
+      "explicacao": "O maior resto possível em uma divisão com divisor $24$ é $r = 23$ (sempre uma unidade menor que o divisor). Aplicando a relação fundamental ($D = d \\cdot q + r$), temos $D = 24 \\cdot 15 + 23$. Calculando a multiplicação: $24 \\cdot 15 = 360$. Somando o resto máximo ($23$), obtemos $360 + 23 = 383$. Quem esquece o resto marca $360$; quem acha que o resto pode ser $24$ marca $384$.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "relação fundamental da divisão",
+      "enunciado": "Em uma divisão inteira, se dobrarmos o dividendo e o divisor simultaneamente, o que acontece com o quociente e com o resto da divisão?",
+      "alternativas": [
+        "O quociente não se altera e o resto dobra",
+        "O quociente dobra e o resto dobra",
+        "O quociente dobra e o resto não se altera",
+        "Tanto o quociente quanto o resto permanecem iguais",
+        "O quociente não se altera e o resto é reduzido à metade"
+      ],
+      "correta": "A",
+      "explicacao": "Seja $D = d \\cdot q + r$. Se multiplicarmos o dividendo e o divisor por $2$, teremos $2D = (2d) \\cdot q' + r'$. Pela propriedade das proporções na divisão, ao multiplicar ambos por $2$, o quociente $q$ permanece exatamente o mesmo ($q' = q$), mas o resto fica multiplicado por $2$ ($r' = 2r$). O erro comum é achar que o resto também não muda ou que o quociente dobra.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "problemas de divisão",
+      "enunciado": "Um mestre de obras possui três bobinas de cabo de cobre com comprimentos de $144$ m, $216$ m e $360$ m. Ele deseja cortar todas as bobinas em pedaços de mesmo comprimento, o maior possível, sem desperdiçar nenhum pedaço de cabo. Qual deve ser o comprimento de cada pedaço cortado?",
+      "alternativas": [
+        "36 m",
+        "48 m",
+        "108 m",
+        "72 m",
+        "144 m"
+      ],
+      "correta": "D",
+      "explicacao": "O problema pede o maior divisor comum entre $144$, $216$ e $360$, pois o comprimento de cada pedaço deve dividir exatamente os três tamanhos de bobina. Decompondo os números ou testando as alternativas: $72$ divide $144$ ($144 \\div 72 = 2$), divide $216$ ($216 \\div 72 = 3$) e divide $360$ ($360 \\div 72 = 5$). Como $72$ é o maior divisor comum possível (MDC), cada pedaço deve ter $72$ metros. Testar $144$ falha pois não divide $216$ de forma exata.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "divisão exata",
+      "enunciado": "Se um número natural de três algarismos formado por repetição do mesmo dígito (como $aaa$) é sempre divisível por $37$, qual é o quociente da divisão de $555$ por $37$?",
+      "alternativas": [
+        "15",
+        "21",
+        "18",
+        "12",
+        "10"
+      ],
+      "correta": "A",
+      "explicacao": "Qualquer número formado por três dígitos iguais $aaa$ pode ser escrito como $a \\cdot 111$. Como $111 = 3 \\cdot 37$, temos que $aaa = a \\cdot 3 \\cdot 37$, o que prova que todo número desse tipo é divisível por $37$. Para $555$, temos $a = 5$, logo $555 \\div 37 = 5 \\cdot 3 = 15$. O quociente exato é $15$.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "relação fundamental da divisão",
+      "enunciado": "Em uma divisão inteira de números naturais, sabe-se que o divisor é $18$, o quociente é o dobro do divisor e o resto é o maior possível. Qual é o valor do dividendo desta divisão?",
+      "alternativas": [
+        "666",
+        "683",
+        "665",
+        "647",
+        "648"
+      ],
+      "correta": "C",
+      "explicacao": "Primeiro, determinamos o quociente ($q$), que é o dobro do divisor: $q = 2 \\cdot 18 = 36$. Em seguida, encontramos o maior resto possível ($r$). Como o divisor é $18$, o maior resto que pode existir é $18 - 1 = 17$. Agora, aplicamos a relação fundamental da divisão ($D = d \\cdot q + r$): $D = 18 \\cdot 36 + 17$. Fazendo a multiplicação, $18 \\cdot 36 = 648$. Somando o resto: $648 + 17 = 665$. Quem esquece de somar o resto marca $648$, e quem calcula o resto igual ao divisor comete um erro conceitual.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "relação fundamental da divisão",
+      "enunciado": "Ao dividir um número desconhecido $N$ por $12$, um técnico obteve quociente $q$ e resto $5$. Se somarmos $18$ unidades ao número $N$ e dividirmos o novo valor novamente por $12$, qual será o novo resto da divisão?",
+      "alternativas": [
+        "2",
+        "5",
+        "7",
+        "23",
+        "11"
+      ],
+      "correta": "E",
+      "explicacao": "Pela relação fundamental, temos $N = 12 \\cdot q + 5$. Se somarmos $18$ ao número $N$, o novo dividendo será $N + 18 = 12 \\cdot q + 5 + 18 = 12 \\cdot q + 23$. Como o resto não pode ser maior ou igual ao divisor ($12$), pegamos a parcela $23$ e a dividimos por $12$: $23 \\div 12 = 1$ com resto $11$. Assim, o novo dividendo pode ser reescrito como $12 \\cdot q + 12 \\cdot 1 + 11 = 12 \\cdot (q + 1) + 11$. Portanto, o novo resto é $11$. Um erro comum seria apenas somar $5 + 18 = 23$ e achar que o resto é $23$, esquecendo que o resto deve ser sempre menor que o divisor.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "problemas de divisão",
+      "enunciado": "Um mestre de obras tem uma viga de madeira com $485$ cm de comprimento e precisa cortá-la em pedaços iguais de $22$ cm cada um para montar fôrmas. Cada corte realizado na serra consome exatamente $1$ cm do comprimento total da madeira devido à espessura da lâmina. Considerando essa perda por corte, quantos pedaços inteiros de $22$ cm ele conseguirá aproveitar?",
+      "alternativas": [
+        "22",
+        "20",
+        "19",
+        "21",
+        "18"
+      ],
+      "correta": "D",
+      "explicacao": "Se fossem apenas pedaços sem perda de serra, dividiríamos $485$ por $22$, obtendo quociente $22$ e resto $1$. No entanto, para obter $k$ pedaços, são necessários $k - 1$ cortes. Se tentarmos obter $22$ pedaços, precisaríamos de $21$ cortes, consumindo $21$ cm de madeira além dos pedaços: $22 \\cdot 22 + 21 = 484 + 21 = 505$ cm, o que passa de $485$. Testando para $21$ pedaços, precisamos de $20$ cortes. O comprimento total consumido será $21 \\cdot 22 + 20 = 462 + 20 = 482$ cm, que cabe nos $485$ cm disponíveis (sobrando $3$ cm). Logo, o número máximo de pedaços inteiros aproveitáveis é $21$. Quem esquece de contabilizar a espessura do corte erra para $22$.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "divisão exata",
+      "enunciado": "Um engenheiro civil está projetando a iluminação de um galpão e precisa distribuir igualmente 312 lâmpadas LED em fileiras paralelas. Se ele decidir montar 24 fileiras, cada uma com o mesmo número de lâmpadas e sem sobrar nenhuma unidade, qual será o número exato de lâmpadas por fileira?",
+      "alternativas": [
+        "16",
+        "13",
+        "15",
+        "14",
+        "12"
+      ],
+      "correta": "B",
+      "explicacao": "Para encontrar o número de lâmpadas por fileira, devemos dividir o total de lâmpadas pelo número de fileiras, calculando $312 \\div 24$. Como $24 \\cdot 10 = 240$ e $24 \\cdot 3 = 72$, temos $240 + 72 = 312$, resultando em um quociente exato de $13$ e resto $0$. Erros comuns como calcular $24 \\cdot 12$ resultam em $288$ (faltando lâmpadas), enquanto usar $14$ levaria a $336$ (passando do total).",
+      "fonte": "gemini"
     }
   ]
 }

@@ -1,0 +1,254 @@
+export const meta = {
+  objetivos: [
+    "Aplicar a ordem correta de resolução entre as quatro operações básicas",
+    "Resolver expressões numéricas respeitando a leitura da esquerda para a direita",
+    "Utilizar parênteses, colchetes e chaves para organizar e alterar a ordem das contas",
+    "Evitar erros comuns de prioridade ao calcular expressões em provas e planilhas",
+  ],
+  duracaoMin: 25,
+  assuntos: [
+    "precedência de multiplicação e divisão",
+    "precedência de adição e subtração",
+    "parênteses, colchetes e chaves",
+    "expressões numéricas com as quatro operações",
+  ],
+  preRequisitos: ["matematica-m01-a07"],
+};
+
+## Para que serve
+
+Na aula anterior, você conheceu as expressões numéricas, que reúnem várias contas em uma única linha. Mas, quando temos somas, subtrações, multiplicações e divisões misturadas, surge uma pergunta decisiva: qual conta fazemos primeiro?
+
+Se duas pessoas resolverem a mesma expressão em ordens diferentes, elas vão encontrar respostas diferentes. Para evitar essa confusão, a Matemática usa uma regra universal chamada **ordem das operações**.
+
+<Destaque tipo="engenharia">
+Na Engenharia Civil, orçamentos de obra e planilhas de cálculo dependem totalmente da ordem das operações. Imagine calcular o custo de 2 vigas que custam R$ 300,00 cada, mais uma taxa fixa de entrega de R$ 100,00. A conta é $100 + 2 \cdot 300$. Se você somar antes de multiplicar, vai achar $102 \cdot 300 = 30.600$ reais, um erro grave no orçamento, quando o valor real é $100 + 600 = 700$ reais.
+</Destaque>
+
+## Por que a ordem importa?
+
+Vamos observar uma expressão bem simples:
+
+$$
+2 + 3 \cdot 4
+$$
+
+Se você simplesmente ler da esquerda para a direita e somar primeiro, vai fazer $2 + 3 = 5$ e depois $5 \cdot 4 = 20$. Por outro lado, se multiplicar primeiro, vai fazer $3 \cdot 4 = 12$ e depois $2 + 12 = 14$.
+
+Qual das duas respostas está certa? Na Matemática, não pode haver dúvida. Por convenção internacional, **o resultado correto é 14**. Isso acontece porque a multiplicação tem prioridade sobre a adição.
+
+As calculadoras científicas e as planilhas de computador também seguem exatamente essa regra. Porém, calculadoras simples de bolso às vezes fazem as contas na ordem em que você digita. Por isso, entender a regra evita que você confie cegamente em um resultado errado.
+
+Neste módulo de Aritmética fundamental, estamos trabalhando apenas com as quatro operações básicas: adição, subtração, multiplicação e divisão. Mais adiante no curso, você vai estudar potências e raízes, que entram ainda antes da multiplicação nessa fila de prioridades.
+
+## Multiplicação e divisão vêm antes
+
+Quando uma expressão tem apenas números e operações, sem nenhum símbolo separando os termos, a primeira regra é clara: **resolva todas as multiplicações e divisões antes das adições e subtrações**.
+
+Mas e se aparecerem uma multiplicação e uma divisão juntas na mesma expressão? Qual delas vem primeiro?
+
+A resposta é: **elas têm o mesmo nível de importância**. Nenhuma é mais forte que a outra. Quando estão juntas, você resolve **na ordem em que aparecem, da esquerda para a direita**.
+
+Veja a tabela com a hierarquia das quatro operações:
+
+| Ordem | Operações | Como desempatar quando estão juntas |
+| --- | --- | --- |
+| 1º lugar | Multiplicação e Divisão | Da esquerda para a direita |
+| 2º lugar | Adição e Subtração | Da esquerda para a direita |
+
+Vamos ver como isso funciona na prática, bem passo a passo.
+
+<Exemplo titulo="Calcule o valor de 18 + 12 ÷ 3 × 2 - 5.">
+Primeiro, procuramos multiplicações e divisões. Temos uma divisão e uma multiplicação seguidas: $12 \div 3 \times 2$.
+
+Como elas têm a mesma prioridade, resolvemos da esquerda para a direita. Primeiro a divisão:
+
+$$
+12 \div 3 = 4
+$$
+
+Substituímos na expressão original:
+
+$$
+18 + 4 \times 2 - 5
+$$
+
+Agora resolvemos a multiplicação que restou:
+
+$$
+4 \times 2 = 8
+$$
+
+A expressão fica bem mais limpa:
+
+$$
+18 + 8 - 5
+$$
+
+Por fim, resolvemos a adição e a subtração da esquerda para a direita:
+
+$$
+18 + 8 = 26
+$$
+
+$$
+26 - 5 = 21
+$$
+
+O resultado final é **21**.
+</Exemplo>
+
+<MiniQuiz
+  pergunta="Qual é o resultado da expressão 30 - 12 ÷ 4 × 2?"
+  alternativas={["24", "9", "28,5", "18"]}
+  correta={0}
+  explicacao="Primeiro fazemos a divisão e a multiplicação, da esquerda para a direita: 12 ÷ 4 = 3, e depois 3 × 2 = 6. Por último, fazemos a subtração: 30 - 6 = 24."
+/>
+
+## Adição e subtração: o último passo
+
+Depois que você resolveu todas as multiplicações e divisões, a expressão terá apenas sinais de mais e de menos. Nessa etapa final, vale a mesma regra de desempate: **resolva da esquerda para a direita**.
+
+Um erro muito comum é achar que a adição vem sempre antes da subtração. Tenha muito cuidado com isso! Veja o que acontece na expressão abaixo:
+
+$$
+20 - 5 + 3
+$$
+
+Se alguém somar $5 + 3 = 8$ primeiro e depois fizer $20 - 8$, vai encontrar $12$. Isso está **errado**, porque o sinal de menos pertence apenas ao $5$, e não ao $3$.
+
+O jeito certo é seguir da esquerda para a direita: primeiro fazemos $20 - 5 = 15$, e só depois somamos $3$, chegando a $15 + 3 = 18$.
+
+<Exemplo titulo="Resolva a expressão 50 - 15 + 10 - 3.">
+Como só existem adições e subtrações, avançamos um passo de cada vez, sempre da esquerda para a direita.
+
+1. Fazemos a primeira conta à esquerda:
+
+$$
+50 - 15 = 35
+$$
+
+A expressão passa a ser:
+
+$$
+35 + 10 - 3
+$$
+
+2. Fazemos a próxima conta à esquerda:
+
+$$
+35 + 10 = 45
+$$
+
+Resta apenas a última subtração:
+
+$$
+45 - 3 = 42
+$$
+
+O resultado correto é **42**.
+</Exemplo>
+
+## Parênteses, colchetes e chaves: mudando a ordem
+
+Às vezes, nós precisamos que uma soma ou uma subtração seja feita **antes** de uma multiplicação. Imagine que um pedreiro ganhou 2 reais de aumento sobre uma diária base de $k$ reais, e trabalhou durante $x$ dias. Para calcular o total recebido, precisamos somar primeiro $k + 2$, e só depois multiplicar pelos $x$ dias.
+
+Para avisar quem lê a conta que a soma deve vir primeiro, usamos os **parênteses**: escrevemos $(k + 2) \cdot x$.
+
+Compare no gráfico abaixo a diferença enorme que os parênteses fazem no resultado. Deslize o valor de $k$ e observe as duas retas.
+
+<Grafico
+  titulo="Efeito dos parênteses na expressão"
+  funcoes={[
+    { expr: "k + 2*x", rotulo: "k + 2·x (sem parênteses)", cor: "var(--marca)" },
+    { expr: "(k + 2)*x", rotulo: "(k + 2)·x (com parênteses)", cor: "var(--aviso)" }
+  ]}
+  parametros={[{ nome: "k", rotulo: "Valor de k", min: 1, max: 5, passo: 1, valor: 3 }]}
+  pontos={[
+    { x: 4, y: "k + 8", rotulo: "Sem parênteses (x=4)" },
+    { x: 4, y: "(k + 2)*4", rotulo: "Com parênteses (x=4)" }
+  ]}
+  x={[0, 6]}
+  y={[0, 45]}
+  rotuloX="x"
+  rotuloY="Resultado"
+  legenda="Sem parênteses, apenas x é multiplicado por 2. Com parênteses, a soma (k + 2) inteira é multiplicada por x."
+/>
+
+Em expressões mais longas, pode ser necessário colocar um agrupamento dentro do outro. Para não misturar vários parênteses e deixar a conta confusa, usamos três sinais de associação em uma ordem fixa, de dentro para fora:
+
+1. **Parênteses**: $( \quad )$ — resolva tudo o que está aqui dentro primeiro.
+2. **Colchetes**: $[ \quad ]$ — resolva em seguida, depois de eliminar os parênteses.
+3. **Chaves**: $\{ \quad \}$ — resolva por último entre os sinais de associação.
+
+<Destaque tipo="atencao">
+Dentro de cada parêntese, colchete ou chave, a regra das operações continua valendo normalmente! Ou seja, se dentro de um parêntese houver uma soma e uma multiplicação, você ainda faz a multiplicação antes da soma.
+</Destaque>
+
+Vamos acompanhar um exemplo completo que reúne os três sinais de associação e as quatro operações.
+
+<Exemplo titulo="Calcule o valor de 2 × { 30 - [ 4 + 3 × (10 - 6) ] }.">
+Vamos trabalhar sempre de dentro para fora, eliminando um par de sinais por vez.
+
+**Passo 1: resolver os parênteses.**
+Dentro dos parênteses temos $10 - 6 = 4$. Trocamos os parênteses pelo resultado:
+
+$$
+2 \cdot \{ 30 - [ 4 + 3 \cdot 4 ] \}
+$$
+
+**Passo 2: resolver os colchetes.**
+Dentro dos colchetes temos $[ 4 + 3 \cdot 4 ]$. Cuidado: há uma adição e uma multiplicação. Fazemos primeiro a multiplicação $3 \cdot 4 = 12$:
+
+$$
+2 \cdot \{ 30 - [ 4 + 12 ] \}
+$$
+
+Agora somamos $4 + 12 = 16$ para eliminar os colchetes:
+
+$$
+2 \cdot \{ 30 - 16 \}
+$$
+
+**Passo 3: resolver as chaves.**
+Dentro das chaves restou apenas $30 - 16 = 14$. Eliminamos as chaves:
+
+$$
+2 \cdot 14
+$$
+
+**Passo 4: conta final.**
+Multiplicamos o que sobrou:
+
+$$
+2 \cdot 14 = 28
+$$
+
+A resposta final é **28**.
+</Exemplo>
+
+Quando você pratica essa organização linha por linha, copiando o que ainda não foi calculado, fica muito mais difícil errar por distração.
+
+<MiniQuiz
+  pergunta="Calcule o valor de 4 × [10 - (2 + 3)]."
+  alternativas={["35", "20", "45", "15"]}
+  correta={1}
+  explicacao="Primeiro resolvemos os parênteses: 2 + 3 = 5. Depois, os colchetes: 10 - 5 = 5. Por último, multiplicamos: 4 × 5 = 20."
+/>
+
+<Resumo>
+- A ordem das operações garante que todos cheguem ao mesmo resultado em uma expressão numérica.
+- Primeiro resolva o que está dentro dos sinais de associação, de dentro para fora: parênteses, depois colchetes e por fim chaves.
+- Nas operações, resolva primeiro multiplicações e divisões, na ordem em que aparecem, da esquerda para a direita.
+- Por último, resolva adições e subtrações, também da esquerda para a direita.
+- Dentro de parênteses, colchetes ou chaves, a prioridade da multiplicação e divisão continua valendo.
+</Resumo>
+
+<Cartoes itens={[
+  { frente: "Qual é a ordem de prioridade entre as quatro operações básicas?", verso: "1º multiplicação e divisão; 2º adição e subtração." },
+  { frente: "Como resolver quando multiplicação e divisão aparecem juntas?", verso: "Da esquerda para a direita, na ordem em que aparecem, pois têm a mesma prioridade." },
+  { frente: "Como resolver quando adição e subtração aparecem juntas?", verso: "Da esquerda para a direita, na ordem em que aparecem." },
+  { frente: "Qual é a ordem dos sinais de associação?", verso: "De dentro para fora: primeiro parênteses ( ), depois colchetes [ ] e por último chaves { }." },
+  { frente: "Por que 2 + 3 × 4 vale 14 e não 20?", verso: "Porque a multiplicação (3 × 4 = 12) deve ser feita antes da adição (2 + 12 = 14)." },
+  { frente: "O que fazer quando há soma e multiplicação dentro do mesmo parêntese?", verso: "Respeitar a ordem normal das operações lá dentro: primeiro a multiplicação, depois a soma." }
+]} />

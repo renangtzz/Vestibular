@@ -2,7 +2,7 @@ import { NextResponse, type NextRequest } from "next/server";
 import { createServerClient } from "@supabase/ssr";
 import { SUPABASE_KEY, SUPABASE_URL, supabaseConfigurado } from "./config";
 
-const ROTAS_PUBLICAS = ["/login", "/auth"];
+const ROTAS_PUBLICAS = ["/login", "/auth", "/offline"];
 
 /** Renova a sessão do Supabase e manda para /login quem não está logado. */
 export async function atualizarSessao(request: NextRequest) {

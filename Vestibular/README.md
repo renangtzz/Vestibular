@@ -64,6 +64,8 @@ src/
   lib/exercicios.ts        motor de exercícios: configuração, sessões, correção, histórico
   lib/texto-rico.ts        Markdown curto + $LaTeX$ (KaTeX) → HTML, para as questões
   components/exercicios/   montador de lista, quiz, resultado, botão de começar das aulas
+  lib/preparo/             % de preparo: calculo.ts (médias, pesos, pontos fracos; puro) e dados.ts (lê painel_preparo)
+  components/preparo/      gráfico de evolução, pesos (Ajustes), botão "Pôr no cronograma"
   lib/
     supabase/              clientes do navegador, do servidor e do proxy
     ai/gemini.ts           acesso ao Gemini (servidor)
@@ -74,8 +76,11 @@ supabase/migrations/
   0003_progresso_aulas.sql funções registrar_estudo e marcar_aula
   0004_motor_exercicios.sql gabarito escondido, sortear_questoes, responder_questao, correcao_quiz, estoque_questoes
   0005_banco_questoes.sql  GERADO: questões de content/questoes/ (npm run gerar-questoes)
+  0006_cronograma.sql      colunas do cronograma (revisões, itens presos, um plano ativo)
+  0007_preparo.sql         % de preparo: dominio_aulas e painel_preparo
 scripts/gerar-seed.ts      gera o 0002 a partir de src/data/curriculo.ts
 scripts/gerar-sql-questoes.ts  valida content/questoes/ e gera o SQL das questões
+scripts/conteudo/          etapa 7: gerador de aulas e questões com o Gemini (gerar-conteudo), checagens e envio ao Supabase (enviar-questoes)
 content/questoes/          banco de questões em JSON, uma por aula (formato em content/questoes/README.md)
 content/                   aulas em MDX (etapa 7): content/<materia>/mNN/aNN.mdx; formato em content/README.md e content/_modelo.mdx
 ```
@@ -124,8 +129,8 @@ o Site URL e os Redirect URLs precisam apontar para o domínio da Vercel
 | 2. Currículo (feita) | `src/data/aulas/`, `src/data/curriculo.ts`, página da aula em `src/app/(app)/materias/[slug]/[modulo]/[aula]/` | O tipo sai do título: começa com "Exercícios", "Revisão" ou "Simulado" → atividade automática; `aulasCobertas()` diz quais aulas de conteúdo cada atividade cobre (módulo, nível ou matéria). |
 | 3. Interativos (feita) | `src/components/interativos/` (exportados em `index.ts` e liberados no MDX por `src/mdx-components.tsx`), catálogo em `/interativos` | Fórmulas `$...$` e `$$...$$` com KaTeX (`remark-math` + `rehype-katex` em `next.config.ts`). Gráficos em SVG medidos em pixels reais (legíveis no celular); funções chegam como texto (`expressao.ts`), porque o MDX roda no servidor. three.js e o mapa-múndi só baixam quando a aula usa. Opções de cada componente: `content/INTERATIVOS.md`. |
 | 4. Exercícios (feita) | `src/app/(app)/exercicios/`, `src/lib/exercicios.ts`, `src/components/exercicios/`, migration 0004 | Modos: aula, lista personalizada, lista do módulo, revisão (erros primeiro) e simulado (3 min por questão, correção no fim). Sorteio evita questões vistas nos últimos 7 dias e intercala aulas e dificuldades. Para a etapa 5: `attempts.is_correct` + `questions.difficulty` por aula. |
-| 5. % de preparo | Painel (`src/app/(app)/page.tsx`, `preparo` hoje é 0), `profiles.subject_weights` | Domínio por aula com pesos fácil 0,5 / médio 1 / difícil 1,5; decaimento após 30 dias. |
-| 6. Cronograma | `src/app/(app)/cronograma/`, tabelas `study_plans`, `plan_items` | Revisões 1, 7 e 30 dias depois. |
+| 5. % de preparo (feita) | Painel (`src/app/(app)/page.tsx`), `src/lib/preparo/`, `src/components/preparo/`, Ajustes (pesos em `profiles.subject_weights`), migration 0007 | Domínio por aula (SQL `dominio_aulas`): últimas 20 questões, fácil 0,5 / médio 1 / difícil 1,5, confiança até peso 10, aula concluída sem treino = 25%, cai 0,5%/dia após 30 dias sem atividade (mínimo metade). Matéria/módulo = média das aulas de conteúdo; geral = média ponderada pelos pesos. Painel: anel, matérias com mapa de módulos, evolução de 12 semanas, pontos fracos (aulas e assuntos) e "Para revisar" (agenda revisão no cronograma). |
+| 6. Cronograma (feita) | `src/app/(app)/cronograma/`, `src/lib/cronograma/`, tabelas `study_plans`, `plan_items`, migration 0006 | Revisões 1, 7 e 30 dias depois. |
 | 7. Conteúdo | `content/<materia>/mNN/aNN.mdx`, inserts em `questions`, `src/lib/ai/gemini.ts` | Chave Gemini só como segredo. Plano gratuito tem limite diário: gerar em lotes. |
 | 8. Polimento | PWA (`src/app/manifest.ts`), acessibilidade, desempenho | |
 

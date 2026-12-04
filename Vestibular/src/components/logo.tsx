@@ -2,7 +2,7 @@ import Link from "next/link";
 
 export function Logo() {
   return (
-    <Link href="/" className="flex items-center gap-3" aria-label="Rumo à UFRGS, início">
+    <Link href="/" className="flex items-center gap-3">
       <svg viewBox="0 0 64 64" className="size-9" aria-hidden>
         <rect width="64" height="64" rx="14" fill="var(--superficie-2)" />
         <path d="M12 46 32 16l20 30" fill="none" stroke="var(--marca)" strokeWidth="5" strokeLinejoin="round" strokeLinecap="round" />

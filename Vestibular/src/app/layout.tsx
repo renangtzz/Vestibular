@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { IBM_Plex_Mono, IBM_Plex_Sans, Space_Grotesk } from "next/font/google";
 import "./globals.css";
+import { RegistrarSW } from "@/components/registrar-sw";
 
 const titulo = Space_Grotesk({ subsets: ["latin"], variable: "--fonte-titulo", weight: ["500", "600", "700"] });
 const texto = IBM_Plex_Sans({ subsets: ["latin"], variable: "--fonte-texto", weight: ["400", "500", "600"] });
@@ -10,10 +11,17 @@ export const metadata: Metadata = {
   title: { default: "Rumo à UFRGS", template: "%s · Rumo à UFRGS" },
   description: "Sistema de estudos para acompanhar Engenharia Civil na UFRGS.",
   applicationName: "Rumo à UFRGS",
+  appleWebApp: { capable: true, title: "Rumo UFRGS", statusBarStyle: "black" },
+  formatDetection: { telephone: false },
+  robots: { index: false, follow: false },
 };
 
 export const viewport: Viewport = {
-  themeColor: "#0a0e16",
+  themeColor: [
+    { media: "(prefers-color-scheme: dark)", color: "#0a0e16" },
+    { media: "(prefers-color-scheme: light)", color: "#f4f6fa" },
+  ],
+  viewportFit: "cover",
   width: "device-width",
   initialScale: 1,
 };
@@ -27,7 +35,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <head>
         <script dangerouslySetInnerHTML={{ __html: scriptTema }} />
       </head>
-      <body className="min-h-dvh">{children}</body>
+      <body className="min-h-dvh">
+        {children}
+        <RegistrarSW />
+      </body>
     </html>
   );
 }

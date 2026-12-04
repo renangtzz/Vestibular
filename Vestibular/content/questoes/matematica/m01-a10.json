@@ -1,0 +1,455 @@
+{
+  "aula": "matematica-m01-a10",
+  "questoes": [
+    {
+      "dificuldade": "facil",
+      "assunto": "números primos e compostos",
+      "enunciado": "Considere as afirmações sobre os primeiros números naturais: I. O número 1 é primo. II. O número 2 é o único número primo par. III. O número 9 é composto. Quais estão corretas?",
+      "alternativas": [
+        "I, II e III",
+        "Apenas I e III",
+        "Apenas I e II",
+        "Apenas I",
+        "Apenas II e III"
+      ],
+      "correta": "E",
+      "explicacao": "A afirmação I está incorreta porque o número 1 tem apenas um divisor, não sendo primo nem composto. A afirmação II está correta, pois o 2 só é divisível por 1 e por 2, sendo o único par primo. A afirmação III está correta, pois o 9 é divisível por 1, 3 e 9, logo é composto. Portanto, apenas II e III estão corretas.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "números primos e compostos",
+      "enunciado": "Quantos divisores positivos possui o número 13, sabendo que ele é um número primo?",
+      "alternativas": [
+        "Infinitos divisores",
+        "Exatamente 3 divisores",
+        "Apenas 1 divisor",
+        "Exatamente 2 divisores",
+        "Nenhum divisor"
+      ],
+      "correta": "D",
+      "explicacao": "Por definição, todo número primo possui exatamente dois divisores naturais distintos: o número 1 e ele mesmo. Como 13 é primo, seus únicos divisores são 1 e 13.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "crivo de eratóstenes",
+      "enunciado": "Utilizando o Crivo de Eratóstenes para encontrar números primos até 30, qual dos seguintes números é o menor primo encontrado após o número 5?",
+      "alternativas": [
+        "7",
+        "6",
+        "9",
+        "11",
+        "13"
+      ],
+      "correta": "A",
+      "explicacao": "Os primeiros números primos listados no crivo são 2, 3, 5 e 7. O menor número primo imediatamente após o 5 é o 7. O número 6 é composto e o 9 também.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "teste de primalidade",
+      "enunciado": "Para verificar se o número 49 é primo usando a regra prática da raiz quadrada, qual é o maior número primo que você precisa testar como divisor?",
+      "alternativas": [
+        "11",
+        "7",
+        "2",
+        "3",
+        "5"
+      ],
+      "correta": "B",
+      "explicacao": "A raiz quadrada de 49 é exatamente 7. A regra diz que devemos testar os números primos menores ou iguais a raiz quadrada, ou seja, primos até 7. Como 49 é divisível por 7 (7 x 7 = 49), ele é composto.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "fatoração em números primos",
+      "enunciado": "Qual é a forma fatorada completa em números primos do número 50?",
+      "alternativas": [
+        "2 x 25",
+        "5 x 10",
+        "2 x 5²",
+        "2 x 5 x 5",
+        "2² x 5"
+      ],
+      "correta": "C",
+      "explicacao": "Dividindo 50 sucessivamente por primos: 50 ÷ 2 = 25; 25 ÷ 5 = 5; 5 ÷ 5 = 1. A fatoração é 2 x 5 x 5, que na forma de potência é 2 x 5². A opção 2 x 5 está incorreta no expoente do 5.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "números primos e compostos",
+      "enunciado": "Em um canteiro de obras, o engenheiro civil Renan precisa cortar vigas de madeira. Ele observa que uma medida de 17 metros é um número primo. O que isso significa para as possibilidades de corte em partes inteiras iguais?",
+      "alternativas": [
+        "A viga é composta por ser maior que 10.",
+        "A viga pode ser dividida em 3 partes de 5,66 metros.",
+        "A viga só pode ser dividida em partes inteiras de 1 metro ou mantida inteira em 17 metros.",
+        "A viga aceita várias divisões exatas por ser um número ímpar.",
+        "A viga pode ser cortada em duas metades exatas de 8,5 metros."
+      ],
+      "correta": "C",
+      "explicacao": "Como 17 é um número primo, seus únicos divisores naturais são 1 e 17. Isso significa que só é possível obter pedaços inteiros de 1 metro ou manter a barra inteira de 17 metros. Partes de 8,5 metros não são inteiras.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "crivo de eratóstenes",
+      "enunciado": "No Crivo de Eratóstenes, após circularmos o número 3 e eliminarmos todos os seus múltiplos restantes, qual é o próximo número não riscado que deve ser circulado como primo?",
+      "alternativas": [
+        "9",
+        "4",
+        "6",
+        "5",
+        "7"
+      ],
+      "correta": "D",
+      "explicacao": "O número 4 já foi riscado por ser múltiplo de 2. O número seguinte sem risco é o 5, que é primo e será circulado para em seguida termos seus múltiplos eliminados.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "teste de primalidade",
+      "enunciado": "Qual dos seguintes números é um número primo?",
+      "alternativas": [
+        "41",
+        "63",
+        "51",
+        "33",
+        "21"
+      ],
+      "correta": "A",
+      "explicacao": "O número 41 não é divisível por 2 (é ímpar), por 3 (soma 4 + 1 = 5), por 5 (não termina em 0 ou 5) nem por 7 (7 x 5 = 35, 7 x 6 = 42). Como sua raiz é menor que 7, testamos 2, 3 e 5, logo 41 é primo. Os demais são compostos (21 = 3 x 7; 33 = 3 x 11; 51 = 3 x 17; 63 = 9 x 7).",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "fatoração em números primos",
+      "enunciado": "Qual é a decomposição em fatores primos do número 12?",
+      "alternativas": [
+        "2 x 6",
+        "3 x 4",
+        "2³",
+        "2 x 3²",
+        "2² x 3"
+      ],
+      "correta": "E",
+      "explicacao": "Fatorando 12: 12 ÷ 2 = 6; 6 ÷ 2 = 3; 3 ÷ 3 = 1. Temos 2 x 2 x 3, que se escreve como 2² x 3. As opções 2 x 6 e 3 x 4 contêm números compostos (6 e 4).",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "números primos e compostos",
+      "enunciado": "Qual alternativa classifica corretamente o número 0?",
+      "alternativas": [
+        "É um número primo",
+        "Não é nem primo nem composto",
+        "É um número composto",
+        "É um número par e primo",
+        "É o único elemento neutro da multiplicação"
+      ],
+      "correta": "B",
+      "explicacao": "O número 0 não é primo nem composto. Ele pode ser dividido por qualquer número diferente de zero, possuindo infinitos divisores, o que contraria as definições de primo e composto.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "fatoração em números primos",
+      "enunciado": "Se decompusermos o número 300 em fatores primos, qual será a soma dos expoentes de todos os fatores primos obtidos na forma fatorada?",
+      "alternativas": [
+        "6",
+        "4",
+        "5",
+        "7",
+        "3"
+      ],
+      "correta": "C",
+      "explicacao": "Fatorando 300: 300 ÷ 2 = 150; 150 ÷ 2 = 75; 75 ÷ 3 = 25; 25 ÷ 5 = 5; 5 ÷ 5 = 1. A forma fatorada é 2² x 3¹ x 5². Os expoentes são 2, 1 e 2. A soma dos expoentes é 2 + 1 + 2 = 5.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "números primos e compostos",
+      "enunciado": "Uma viga de concreto possui comprimento total de 72 centímetros e outra de 108 centímetros. Renan quer fatiar ambas em pedaços de mesmo comprimento inteiro, sem deixar sobras. Utilizando a fatoração prima, 72 e 108 podem ser expressos respectivamente como:",
+      "alternativas": [
+        "2² x 3² e 2² x 3³",
+        "2³ x 3² e 2³ x 3²",
+        "2² x 3³ e 2³ x 3³",
+        "2³ x 3³ e 2³ x 3²",
+        "2³ x 3² e 2² x 3³"
+      ],
+      "correta": "E",
+      "explicacao": "Fatorando 72: 72 = 8 x 9 = 2³ x 3². Fatorando 108: 108 = 4 x 27 = 2² x 3³. A alternativa correta apresenta exatamente essas duas fatorações.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "crivo de eratóstenes",
+      "enunciado": "Considerando a tabela do Crivo de Eratóstenes aplicada até o número 50, quantos números primos existem estritamente entre 30 e 50?",
+      "alternativas": [
+        "3",
+        "4",
+        "6",
+        "5",
+        "7"
+      ],
+      "correta": "D",
+      "explicacao": "Os números entre 30 e 50 que não são divisíveis por 2, 3, 5 ou 7 são: 31, 37, 41, 43 e 49 (que é 7 x 7, logo composto). Portanto, os primos são 31, 37, 41, 43 e 47, totalizando 5 números primos.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "teste de primalidade",
+      "enunciado": "Renan está testando se o número 221 é primo. Sabendo que 14 x 14 = 196 e 15 x 15 = 225, quais primos ele deve testar e qual é o resultado?",
+      "alternativas": [
+        "Testar 2, 3, 5, 7, 11 e 13; o número é primo.",
+        "Testar 2, 3, 5, 7, 11 e 13; o número é composto pois 221 = 13 x 17.",
+        "Testar até 15 sem restrição de primos; o número é composto.",
+        "Testar apenas 2 e 3; o número é composto.",
+        "Testar 2, 3, 5 e 7; o número é primo."
+      ],
+      "correta": "B",
+      "explicacao": "Como a raiz de 221 está entre 14 e 15, testamos os primos menores ou iguais a 14: 2, 3, 5, 7, 11 e 13. Ao dividir 221 por 13, obtemos exatamente 17 (13 x 17 = 221), mostrando que é composto.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "fatoração em números primos",
+      "enunciado": "Sabendo que a forma fatorada do número 540 é 2² x 3³ x 5, é correto afirmar que 540 é divisível por qual dos seguintes conjuntos de números?",
+      "alternativas": [
+        "Por 15 (3 x 5) e por 27 (3³)",
+        "Apenas por 2, 3 e 5",
+        "Por 125 (5³)",
+        "Por 8 (2³) e por 27 (3³)",
+        "Por 25 (5²) e por 9 (3²)"
+      ],
+      "correta": "A",
+      "explicacao": "Para um número dividir outro, seus fatores primos devem estar contidos na fatoração do dividendo com expoentes menores ou iguais. O número 15 usa 3 e 5, que estão presentes em 540. O número 27 usa 3³, que também está presente. O número 8 falha porque 540 tem apenas 2².",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "fatoração em números primos",
+      "enunciado": "Qual é o menor número natural maior que 1 que, ao ser fatorado, resulta exatamente em 2 x 3 x 7?",
+      "alternativas": [
+        "42",
+        "126",
+        "28",
+        "84",
+        "21"
+      ],
+      "correta": "A",
+      "explicacao": "Basta multiplicar os fatores primos dados: 2 x 3 = 6; e 6 x 7 = 42. O número 42 tem como fatoração prima exata 2 x 3 x 7.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "crivo de eratóstenes",
+      "enunciado": "Se aplicarmos o princípio do Crivo de Eratóstenes para eliminar múltiplos até o número 100, qual é o último número primo que precisará ter seus múltiplos riscados?",
+      "alternativas": [
+        "13",
+        "17",
+        "11",
+        "7",
+        "10"
+      ],
+      "correta": "D",
+      "explicacao": "A raiz quadrada de 100 é 10. Pelo teste de primalidade e pelo crivo, para encontrar todos os primos até 100, basta riscar os múltiplos dos primos menores ou iguais a √100 (ou seja, primos até 10, que são 2, 3, 5 e 7). O último primo usado como base de eliminação é o 7.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "teste de primalidade",
+      "enunciado": "Renan calcula que a raiz quadrada de um número inteiro positivo N é aproximadamente 8,6. Sabendo que N é testado e considerado primo, qual dos seguintes números NÃO pode ser N?",
+      "alternativas": [
+        "79",
+        "67",
+        "75",
+        "71",
+        "73"
+      ],
+      "correta": "C",
+      "explicacao": "Como a raiz é cerca de 8,6, N é menor que 8,6² (que é cerca de 73,9). O número 75 é maior que o valor aproximado de N e, além disso, termina em 5, sendo divisível por 5 (composto). Os demais valores (67, 71, 73, 79) são primos menores que 74.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "fatoração em números primos",
+      "enunciado": "Se a fatoração de um número M é dada por 2⁴ x 3² x 5, quantos divisores primos distintos possui o número M?",
+      "alternativas": [
+        "360",
+        "11",
+        "7",
+        "5",
+        "3"
+      ],
+      "correta": "E",
+      "explicacao": "Os divisores primos distintos são as bases que aparecem na fatoração, que são 2, 3 e 5. Portanto, o número M possui exatamente 3 divisores primos distintos. (O número total de divisores seria calculado pelos expoentes, mas a pergunta pede apenas os divisores primos distintos).",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "fatoração em números primos",
+      "enunciado": "Em um projeto de fundação, Renan precisa encontrar a menor placa quadrada de metal que pode ser totalmente revestida por peças retangulares idênticas de 12 cm por 18 cm, sem cortes. Qual é o lado dessa menor placa quadrada, em centímetros?",
+      "alternativas": [
+        "12 cm",
+        "36 cm",
+        "18 cm",
+        "72 cm",
+        "216 cm"
+      ],
+      "correta": "B",
+      "explicacao": "Para formar um quadrado com os retângulos, o lado do quadrado deve ser um múltiplo comum de 12 e de 18. Como queremos a *menor* placa, precisamos do Mínimo Múltiplo Comum (MMC). Fatorando: 12 = 2² x 3 e 18 = 2 x 3². O MMC pega os fatores com os maiores expoentes: 2² x 3² = 4 x 9 = 36 cm. Se o aluno confundisse com MDC, acharia 6; se multiplicasse direto, acharia 216.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "teste de primalidade",
+      "enunciado": "Renan está analisando a segurança de um sistema criptográfico que utiliza o produto de dois grandes números primos, P e Q. Suponha que o número composto gerado seja N = 3.239. Sabendo que a raiz quadrada de 3.239 é aproximadamente 56,9 e que um dos fatores primos é 41, qual é o outro fator primo Q?",
+      "alternativas": [
+        "79",
+        "73",
+        "83",
+        "89",
+        "97"
+      ],
+      "correta": "A",
+      "explicacao": "Sabemos que N = P x Q, logo 3.239 = 41 x Q. Para encontrar Q, basta dividir 3.239 por 41. Fazendo a divisão: 3239 ÷ 41 = 79. O número 79 é primo e é o outro fator procurado.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "fatoração em números primos",
+      "enunciado": "Seja N um número natural cuja fatoração em primos é dada por N = 2³ x 3² x 5. Quantos divisores positivos *totais* (incluindo o 1 e o próprio N) possui esse número?",
+      "alternativas": [
+        "60",
+        "30",
+        "24",
+        "10",
+        "360"
+      ],
+      "correta": "C",
+      "explicacao": "Para encontrar o número total de divisores de um número fatorado, somamos 1 a cada expoente dos fatores primos e multiplicamos os resultados. Os expoentes são 3, 2 e 1 (do 5¹). Somando 1 a cada um: (3 + 1) x (2 + 1) x (1 + 1) = 4 x 3 x 2 = 24 divisores. Um erro comum seria apenas somar os expoentes (6) ou multiplicar as bases.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "números primos e compostos",
+      "enunciado": "Diz-se que dois números primos são 'primos gêmeos' quando a diferença entre eles é igual a 2 (como 3 e 5, ou 11 e 13). Renan quer identificar qual dos seguintes pares NÃO representa primos gêmeos.",
+      "alternativas": [
+        "(59, 61)",
+        "(41, 43)",
+        "(29, 31)",
+        "(17, 19)",
+        "(67, 71)"
+      ],
+      "correta": "E",
+      "explicacao": "Analisando os pares: 19 - 17 = 2 (são gêmeos); 31 - 29 = 2 (são gêmeos); 43 - 41 = 2 (são gêmeos); 61 - 59 = 2 (são gêmeos). No par (67, 71), ambos são primos, mas a diferença é 71 - 67 = 4, logo não são primos gêmeos.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "teste de primalidade",
+      "enunciado": "Para determinar se o número 563 é primo, qual é o maior número primo que Renan precisa testar como divisor, e qual é a conclusão?",
+      "alternativas": [
+        "Testar primos até 19; o número é composto.",
+        "Testar primos até 23; o número é primo pois nenhum deles divide 563.",
+        "Testar primos até 23; o número é composto.",
+        "Testar primos até 29; o número é primo.",
+        "Testar primos até 37; o número é primo."
+      ],
+      "correta": "B",
+      "explicacao": "A raiz quadrada de 563 está entre 23 e 24 (pois 23² = 529 e 24² = 576). O maior primo a ser testado é 23. Testando os primos até 23 (2, 3, 5, 7, 11, 13, 17, 19, 23), nenhum divide 563 exato (por exemplo, 563 ÷ 23 = 24 com resto 11). Logo, 563 é primo.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "fatoração em números primos",
+      "enunciado": "Renan precisa simplificar uma fração volumosa e precisa saber qual é o menor número inteiro positivo pelo qual se deve multiplicar 540 para que o resultado seja um quadrado perfeito (um número cuja raiz quadrada é exata).",
+      "alternativas": [
+        "3",
+        "2",
+        "5",
+        "15",
+        "10"
+      ],
+      "correta": "D",
+      "explicacao": "A fatoração de 540 é 2² x 3³ x 5¹. Para que um número seja um quadrado perfeito, todos os expoentes de sua fatoração prima devem ser números *pares*. Em 540, o expoente do 2 já é par (2), mas o do 3 é ímpar (3) e o do 5 é ímpar (1). Para torná-los pares, precisamos multiplicar por um fator 3 e um fator 5. Logo, o menor número é 3 x 5 = 15.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "crivo de eratóstenes",
+      "enunciado": "Imagine uma versão estendida do Crivo de Eratóstenes onde começamos a riscar a partir do número 2 em uma tabela contínua. Se o 100º número primo fosse alvo de estudo, qual propriedade dos números primos garante que o processo de crivagem por divisão só precisa ir até a raiz quadrada do limite considerado?",
+      "alternativas": [
+        "A simetria dos pares de divisores que se invertem exatamente acima de 1.",
+        "A lei da paridade exclusiva do número 2.",
+        "A infinidade dos números primos demonstrada por Euclides.",
+        "O Teorema Fundamental da Aritmética, que garante fatoração única.",
+        "O fato de que todo número composto possui pelo menos um fator primo menor ou igual à sua raiz quadrada."
+      ],
+      "correta": "E",
+      "explicacao": "A justificativa matemática exata para o limite da raiz quadrada no crivo e nos testes de primalidade é que, se um número for composto, ele obrigatoriamente pode ser escrito como o produto de dois fatores, e pelo menos um deles deve ser menor ou igual à raiz quadrada desse número.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "números primos e compostos",
+      "enunciado": "Considere a afirmação: 'A soma de dois números primos distintos é sempre um número par'. Para provar ou refutar essa afirmação por contra-exemplo, qual das opções abaixo está correta?",
+      "alternativas": [
+        "A afirmação é falsa; um contra-exemplo é a soma de 2 + 3 = 5, que é ímpar.",
+        "A afirmação é falsa apenas para primos maiores que 100.",
+        "A afirmação é verdadeira para todos os primos.",
+        "A afirmação é falsa; a soma de dois primos é sempre um número composto.",
+        "A afirmação é verdadeira exceto quando envolve o número 1."
+      ],
+      "correta": "A",
+      "explicacao": "A afirmação é falsa. Como o número 2 é o único primo par, a soma de 2 (primo par) com qualquer outro primo (que será ímpar, como 3, 5, 7) resultará em um número ímpar (2 + 3 = 5). Isso serve como contra-exemplo perfeito.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "fatoração em números primos",
+      "enunciado": "Se o número A = 2^x x 3² possui exatamente 15 divisores positivos no total, qual é o valor do expoente x?",
+      "alternativas": [
+        "6",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "correta": "D",
+      "explicacao": "O número total de divisores é dado pelo produto dos expoentes somados de 1. Sabemos que Total = (x + 1) x (2 + 1) = 15. Assim, (x + 1) x 3 = 15. Dividindo por 3, temos x + 1 = 5, logo x = 4. Testando: se x = 4, os expoentes são 4 e 2, gerando (4+1)(2+1) = 5 x 3 = 15 divisores.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "teste de primalidade",
+      "enunciado": "Renan precisa projetar pilares e precisa verificar se o número 1.001 é primo. Ao aplicar o teste de primalidade, qual é o resultado correto e o raciocínio adequado?",
+      "alternativas": [
+        "Não pode ser classificado pois 1.001 é um número especial.",
+        "É composto, pois é divisível por 7, 11 e 13 (já que 7 x 11 x 13 = 1.001).",
+        "É composto apenas porque é divisível por 11.",
+        "É primo, pois sua raiz quadrada é maior que 31 e nenhum primo pequeno o divide.",
+        "É primo, pois não é divisível por 2, 3 ou 5."
+      ],
+      "correta": "B",
+      "explicacao": "O número 1.001 é um clássico exemplo de pegadinha: ele não é divisível por 2, 3 ou 5, mas é divisível por 7 (1.001 ÷ 7 = 143), por 11 (1.001 ÷ 11 = 91) e por 13 (1.001 ÷ 13 = 77). Na verdade, 1.001 = 7 x 11 x 13, sendo portanto um número composto.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "crivo de eratóstenes",
+      "enunciado": "Aplicando o princípio do Crivo de Eratóstenes para encontrar todos os números primos até $50$, após circularmos os números $2$, $3$ e $5$ e eliminarmos todos os seus respectivos múltiplos que ainda restavam, qual é o próximo número primo que deve ser circulado, e quantos múltiplos próprios desse novo primo ainda precisam ser eliminados dentro dessa faixa de $50$?",
+      "alternativas": [
+        "O próximo primo é 11, e precisamos eliminar o 22, 33 e 44.",
+        "O próximo primo é 7, e nenhum múltiplo precisa ser eliminado, pois todos já foram riscados pelos primos anteriores.",
+        "O próximo primo é 7, e precisamos eliminar apenas 1 múltiplo próprio (o 49, pois 7 x 7 = 49).",
+        "O próximo primo é 7, e precisamos eliminar 4 múltiplos próprios (14, 21, 28, 35 e 42 já foram eliminados antes).",
+        "O próximo primo é 7, e precisamos eliminar 3 múltiplos próprios (49, 77 já estaria fora, mas considerando até 50 temos o 49)."
+      ],
+      "correta": "C",
+      "explicacao": "Após os primos 2, 3 e 5, o próximo número não riscado é o 7. Os múltiplos de 7 menores que 50 são 7 x 2 = 14 (já riscado por 2), 7 x 3 = 21 (já riscado por 3), 7 x 4 = 28 (já riscado por 2), 7 x 5 = 35 (já riscado por 5) e 7 x 6 = 42 (já riscado por 2). O primeiro múltiplo novo de 7 que ainda não havia sido riscado é o 7 x 7 = 49. O múltiplo seguinte seria 7 x 8 = 56, que está fora do limite de 50. Portanto, eliminamos apenas 1 múltiplo próprio novo, que é o 49. A alternativa que erra o conceito acha que todos os múltiplos já haviam sumido ou tenta riscar produtos já eliminados.",
+      "fonte": "gemini"
+    }
+  ]
+}

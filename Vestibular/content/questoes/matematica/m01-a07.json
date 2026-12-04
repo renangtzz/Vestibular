@@ -5,7 +5,13 @@
       "dificuldade": "facil",
       "assunto": "ordem das operações",
       "enunciado": "Qual é o valor de $20 - 4 \\cdot 3$?",
-      "alternativas": ["48", "8", "12", "4", "52"],
+      "alternativas": [
+        "48",
+        "8",
+        "12",
+        "4",
+        "52"
+      ],
       "correta": "B",
       "explicacao": "A multiplicação vem antes da subtração: $4 \\cdot 3 = 12$ e $20 - 12 = 8$. Fazer $20 - 4 = 16$ primeiro levaria ao erro 48."
     },
@@ -13,7 +19,13 @@
       "dificuldade": "facil",
       "assunto": "parênteses",
       "enunciado": "Qual é o valor de $(15 + 5) \\div 4$?",
-      "alternativas": ["5", "16,25", "20", "4", "10"],
+      "alternativas": [
+        "5",
+        "16,25",
+        "20",
+        "4",
+        "10"
+      ],
       "correta": "A",
       "explicacao": "Primeiro o que está entre parênteses: $15 + 5 = 20$. Depois $20 \\div 4 = 5$."
     },
@@ -21,7 +33,13 @@
       "dificuldade": "medio",
       "assunto": "potências em expressões",
       "enunciado": "Qual é o valor de $3 + 2 \\cdot (8 - 3)^2$?",
-      "alternativas": ["125", "53", "103", "28", "63"],
+      "alternativas": [
+        "125",
+        "53",
+        "103",
+        "28",
+        "63"
+      ],
       "correta": "B",
       "explicacao": "Parênteses: $8 - 3 = 5$. Potência: $5^2 = 25$. Multiplicação: $2 \\cdot 25 = 50$. Soma: $3 + 50 = 53$."
     },
@@ -29,7 +47,13 @@
       "dificuldade": "medio",
       "assunto": "parênteses, colchetes e chaves",
       "enunciado": "Qual é o valor de $\\{2 \\cdot [10 - (3 + 1)]\\} \\div 3$?",
-      "alternativas": ["4", "12", "6", "2", "8"],
+      "alternativas": [
+        "4",
+        "12",
+        "6",
+        "2",
+        "8"
+      ],
       "correta": "A",
       "explicacao": "De dentro para fora: $(3 + 1) = 4$; $[10 - 4] = 6$; $\\{2 \\cdot 6\\} = 12$; $12 \\div 3 = 4$."
     },
@@ -37,7 +61,13 @@
       "dificuldade": "dificil",
       "assunto": "ordem das operações",
       "enunciado": "Qual é o valor de $48 \\div 4 \\cdot 2 - 3^2 + 1$?",
-      "alternativas": ["7", "16", "−2", "22", "34"],
+      "alternativas": [
+        "7",
+        "16",
+        "−2",
+        "22",
+        "34"
+      ],
       "correta": "B",
       "explicacao": "Potência primeiro: $3^2 = 9$. Divisão e multiplicação têm a mesma prioridade e são feitas **da esquerda para a direita**: $48 \\div 4 = 12$, $12 \\cdot 2 = 24$. Depois $24 - 9 + 1 = 16$. Quem faz $4 \\cdot 2$ antes chega a 7, que está errado."
     },
@@ -54,6 +84,366 @@
       ],
       "correta": "A",
       "explicacao": "Total comprado: $3 \\cdot 24 = 72$ mais $5 \\cdot 12 = 60$, ou seja, 132 pisos. Tirando os 50 usados: $132 - 50 = 82$."
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "ordem das operações",
+      "enunciado": "Qual é o valor da expressão numérica $10 + 5 \\cdot 2$?",
+      "alternativas": [
+        "30",
+        "17",
+        "15",
+        "25",
+        "20"
+      ],
+      "correta": "E",
+      "explicacao": "Segundo a regra de prioridade, a multiplicação deve ser feita antes da adição. Multiplicando $5 \\cdot 2$, obtemos $10$. Em seguida, somamos com $10$, resultando em $20$. Quem somou primeiro $10 + 5$ encontrou $15$ e multiplicou por $2$, chegando incorretamente a $30$.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "parênteses",
+      "enunciado": "Qual é o valor da expressão $(10 + 5) \\cdot 2$?",
+      "alternativas": [
+        "20",
+        "25",
+        "35",
+        "30",
+        "15"
+      ],
+      "correta": "D",
+      "explicacao": "Os parênteses indicam que a soma deve ser feita antes da multiplicação. Calculamos primeiro $10 + 5 = 15$. Depois, multiplicamos por $2$, obtendo $15 \\cdot 2 = 30$. Quem esqueceu os parênteses e fez a multiplicação primeiro calculou $10 + 10 = 20$.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "potências em expressões",
+      "enunciado": "Qual é o valor da expressão $3 + 2^3$?",
+      "alternativas": [
+        "125",
+        "10",
+        "11",
+        "17",
+        "9"
+      ],
+      "correta": "C",
+      "explicacao": "A potenciação tem prioridade sobre a adição. Calculamos primeiro $2^3 = 2 \\cdot 2 \\cdot 2 = 8$. Depois, somamos $3 + 8 = 11$. Quem calculou $3 + 2 = 5$ e elevou ao cubo encontrou $125$.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "parênteses, colchetes e chaves",
+      "enunciado": "Qual é o valor da expressão $20 - [5 + (3 \\cdot 2)]$?",
+      "alternativas": [
+        "15",
+        "12",
+        "7",
+        "10",
+        "9"
+      ],
+      "correta": "E",
+      "explicacao": "Resolvemos de dentro para fora. Primeiro os parênteses: $3 \\cdot 2 = 6$. Depois os colchetes: $5 + 6 = 11$. Por fim, a subtração externa: $20 - 11 = 9$. Erros comuns incluem subtrair antes ou esquecer a multiplicação.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "montar expressões",
+      "enunciado": "Uma caçamba de entulho cobra uma taxa fixa de R$ 200,00 mais R$ 50,00 por dia de uso. Qual expressão calcula o custo total para 4 dias de uso?",
+      "alternativas": [
+        "$200 - 50 \\cdot 4$",
+        "$50 + 200 \\cdot 4$",
+        "$200 + 50 \\cdot 4$",
+        "$200 \\cdot 4 + 50$",
+        "$(200 + 50) \\cdot 4$"
+      ],
+      "correta": "C",
+      "explicacao": "A taxa fixa é de $200$ e o custo variável é de $50$ multiplicado pelos $4$ dias. A expressão correta é $200 + 50 \\cdot 4$. O erro de usar parênteses $(200 + 50) \\cdot 4$ mudaria o sentido para somar taxa e diária antes de multiplicar.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "ordem das operações",
+      "enunciado": "Qual é o resultado da operação $30 \\div 5 \\cdot 2$?",
+      "alternativas": [
+        "3",
+        "30",
+        "15",
+        "12",
+        "6"
+      ],
+      "correta": "D",
+      "explicacao": "Multiplicação e divisão têm a mesma prioridade e devem ser resolvidas da esquerda para a direita. Primeiro fazemos $30 \\div 5 = 6$. Depois multiplicamos por $2$, obtendo $6 \\cdot 2 = 12$. Quem multiplicou $5 \\cdot 2$ primeiro encontrou $30 \\div 10 = 3$.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "parênteses",
+      "enunciado": "Qual é o valor de $24 \\div (8 - 2)$?",
+      "alternativas": [
+        "3",
+        "16",
+        "4",
+        "12",
+        "1"
+      ],
+      "correta": "C",
+      "explicacao": "Resolvemos primeiro o interior dos parênteses: $8 - 2 = 6$. Depois dividimos: $24 \\div 6 = 4$. Quem calculou $24 \\div 8$ primeiro e depois subtraiu $2$ obteve um resultado incorreto.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "potências em expressões",
+      "enunciado": "Qual é o resultado da expressão $(2 + 3)^2$?",
+      "alternativas": [
+        "7",
+        "10",
+        "12",
+        "13",
+        "25"
+      ],
+      "correta": "E",
+      "explicacao": "Resolvemos o interior dos parênteses primeiro: $2 + 3 = 5$. Em seguida, elevamos ao quadrado: $5^2 = 25$. Quem elevou os termos separadamente fez $2^2 + 3^2 = 4 + 9 = 13$, o que está incorreto.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "ordem das operações",
+      "enunciado": "Qual é o valor da expressão numérica $50 - 4 \\cdot 3 + 12 \\div 2$?",
+      "alternativas": [
+        "150",
+        "26",
+        "50",
+        "44",
+        "38"
+      ],
+      "correta": "D",
+      "explicacao": "Primeiro efetuamos todas as multiplicações e divisões da esquerda para a direita: $4 \\cdot 3 = 12$ e $12 \\div 2 = 6$. A expressão torna-se $50 - 12 + 6$. Agora fazemos a subtração e adição da esquerda para a direita: $50 - 12 = 38$, e $38 + 6 = 44$. Se o cálculo fosse feito da direita para a esquerda, o resultado estaria errado.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "parênteses",
+      "enunciado": "Qual é o valor da expressão $(20 - 4) \\cdot 3 + 18 \\div (9 - 3)$?",
+      "alternativas": [
+        "60",
+        "51",
+        "48",
+        "45",
+        "57"
+      ],
+      "correta": "B",
+      "explicacao": "Resolvemos os parênteses primeiro: $(20 - 4) = 16$ e $(9 - 3) = 6$. A expressão fica $16 \\cdot 3 + 18 \\div 6$. Em seguida, efetuamos a multiplicação e a divisão: $16 \\cdot 3 = 48$ e $18 \\div 6 = 3$. Por fim, somamos os resultados: $48 + 3 = 51$. Quem ignorou a ordem operou de forma linear e errou.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "potências em expressões",
+      "enunciado": "Qual é o valor da expressão $5 + 3 \\cdot 2^3 - 4$?",
+      "alternativas": [
+        "29",
+        "21",
+        "60",
+        "27",
+        "25"
+      ],
+      "correta": "E",
+      "explicacao": "A potência tem prioridade máxima: $2^3 = 8$. A expressão fica $5 + 3 \\cdot 8 - 4$. Em seguida, fazemos a multiplicação: $3 \\cdot 8 = 24$. A expressão fica $5 + 24 - 4$. Somando e subtraindo da esquerda para a direita: $5 + 24 = 29$, e $29 - 4 = 25$.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "ordem das operações",
+      "enunciado": "Qual é o resultado da expressão $100 - [10 \\cdot (5 - 2)]$?",
+      "alternativas": [
+        "70",
+        "270",
+        "60",
+        "90",
+        "80"
+      ],
+      "correta": "A",
+      "explicacao": "Primeiro resolvemos os parênteses: $5 - 2 = 3$. Depois multiplicamos por $10$ dentro dos colchetes: $10 \\cdot 3 = 30$. Por fim, subtraímos de $100$: $100 - 30 = 70$. Errar a ordem dos parênteses ou subtrair antes levaria a resultados incorretos como $270$.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "parênteses",
+      "enunciado": "Qual é o valor de $(5 + 3) \\cdot (8 - 2) \\div 4$?",
+      "alternativas": [
+        "48",
+        "24",
+        "36",
+        "12",
+        "6"
+      ],
+      "correta": "D",
+      "explicacao": "Resolvemos os parênteses primeiro: $(5 + 3) = 8$ e $(8 - 2) = 6$. A expressão fica $8 \\cdot 6 \\div 4$. Seguindo a ordem da esquerda para a direita, fazemos $8 \\cdot 6 = 48$ e depois $48 \\div 4 = 12$.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "potências em expressões",
+      "enunciado": "Qual é o valor de $2^4 - 3 \\cdot 2 + 5$?",
+      "alternativas": [
+        "31",
+        "11",
+        "15",
+        "27",
+        "23"
+      ],
+      "correta": "C",
+      "explicacao": "Primeiro calculamos a potência: $2^4 = 16$. A expressão fica $16 - 3 \\cdot 2 + 5$. Depois calculamos a multiplicação: $3 \\cdot 2 = 6$. A expressão fica $16 - 6 + 5$. Por fim, operamos da esquerda para a direita: $16 - 6 = 10$, e $10 + 5 = 15$.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "montar expressões",
+      "enunciado": "Para uma laje, um construtor precisa de 4 pilares. Cada pilar consome 3 sacos de cimento e cada metro de viga consome 2 sacos. Se a obra tem 10 metros de vigas, qual expressão representa o total de sacos?",
+      "alternativas": [
+        "$(4 + 3) \\cdot (10 + 2)$",
+        "$4 \\cdot 3 \\cdot 10 \\cdot 2$",
+        "$4 \\cdot (3 + 10 \\cdot 2)$",
+        "$3 + 4 \\cdot 2 + 10$",
+        "$4 \\cdot 3 + 10 \\cdot 2$"
+      ],
+      "correta": "E",
+      "explicacao": "O cimento dos pilares é calculado por $4 \\cdot 3$ e o das vigas por $10 \\cdot 2$. Somamos as duas quantidades para obter o total: $4 \\cdot 3 + 10 \\cdot 2$. Multiplicar termos sem critério altera o significado físico do problema.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "ordem das operações",
+      "enunciado": "Qual é o resultado da expressão $60 \\div 3 \\cdot 5 - 2^3 \\cdot 3 + (10 - 4)$?",
+      "alternativas": [
+        "102",
+        "94",
+        "78",
+        "82",
+        "66"
+      ],
+      "correta": "D",
+      "explicacao": "Passo 1: Parênteses $(10 - 4) = 6$. Passo 2: Potências $2^3 = 8$. A expressão fica $60 \\div 3 \\cdot 5 - 8 \\cdot 3 + 6$. Passo 3: Multiplicações e divisões da esquerda para a direita: $60 \\div 3 = 20$, $20 \\cdot 5 = 100$, e $8 \\cdot 3 = 24$. A expressão reduz-se a $100 - 24 + 6$. Passo 4: Subtração e adição: $100 - 24 = 76$, e $76 + 6 = 82$.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "parênteses, colchetes e chaves",
+      "enunciado": "Qual é o resultado da expressão $\\{ 80 \\div [ 4 \\cdot (2 + 3) - 10 ] \\} + 3^2$?",
+      "alternativas": [
+        "17",
+        "19",
+        "13",
+        "21",
+        "15"
+      ],
+      "correta": "A",
+      "explicacao": "Passo 1: Parênteses: $(2 + 3) = 5$. Passo 2: Multiplicação nos colchetes: $4 \\cdot 5 = 20$. Passo 3: Subtração nos colchetes: $20 - 10 = 10$. Passo 4: Divisão nas chaves: $80 \\div 10 = 8$. Passo 5: Potência final: $3^2 = 9$. Passo 6: Soma final: $8 + 9 = 17$.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "parênteses",
+      "enunciado": "Para conferir um orçamento de materiais, você precisa resolver a expressão: $(20 - 4) \\cdot 3 + 18 \\div (9 - 3)$. Qual é o valor obtido?",
+      "alternativas": [
+        "45",
+        "51",
+        "66",
+        "30",
+        "54"
+      ],
+      "correta": "B",
+      "explicacao": "Resolvemos primeiro os parênteses: $(20 - 4) = 16$ e $(9 - 3) = 6$. A expressão torna-se $16 \\cdot 3 + 18 \\div 6$. Em seguida, efetuamos a multiplicação e a divisão: $16 \\cdot 3 = 48$ e $18 \\div 6 = 3$. Por fim, somamos os resultados: $48 + 3 = 51$. Quem esquece de resolver os parênteses separadamente acaba errando a prioridade das operações.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "parênteses, colchetes e chaves",
+      "enunciado": "Renan, para dimensionar um lote de blocos cerâmicos, calcule rigorosamente a expressão: $\\{ 80 \\div [ 4 \\cdot (2 + 3) - 10 ] \\} + 3^2$.",
+      "alternativas": [
+        "9",
+        "15",
+        "17",
+        "26",
+        "12"
+      ],
+      "correta": "C",
+      "explicacao": "Começamos de dentro para fora. Primeiro o parêntese: $(2 + 3) = 5$. A expressão dentro do colchete fica $4 \\cdot 5 - 10$. Resolvemos a multiplicação: $4 \\cdot 5 = 20$, e subtraímos $10$, obtendo $20 - 10 = 10$ dentro do colchete. Agora a expressão é $\\{ 80 \\div 10 \\} + 3^2$. Resolvemos a divisão na chave: $80 \\div 10 = 8$. Por fim, calculamos a potência e somamos: $3^2 = 9$, então $8 + 9 = 17$. Erros comuns acontecem ao somar $8 + 3$ antes da potência ou errar a ordem nos colchetes.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "ordem das operações",
+      "enunciado": "Renan, ao calcular a velocidade de escoamento em uma tubulação, simplificou-se a fórmula para $60 \\div 3 \\cdot 5 - 2^3 \\cdot 3 + (10 - 4)$. Qual é o resultado correto desta operação?",
+      "alternativas": [
+        "76",
+        "100",
+        "58",
+        "94",
+        "82"
+      ],
+      "correta": "E",
+      "explicacao": "Vamos por partes seguindo a hierarquia. Primeiro a potência e os parênteses: $2^3 = 8$ e $(10 - 4) = 6$. A expressão fica $60 \\div 3 \\cdot 5 - 8 \\cdot 3 + 6$. Agora, fazemos a divisão e a multiplicação da esquerda para a direita: $60 \\div 3 = 20$, depois $20 \\cdot 5 = 100$. Na outra parte, $8 \\cdot 3 = 24$. A linha de contas vira $100 - 24 + 6$. Por fim, subtraímos e somamos da esquerda para a direita: $100 - 24 = 76$, e $76 + 6 = 82$. Errar a regra da esquerda para a direita na divisão e multiplicação leva a resultados absurdos.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "parênteses, colchetes e chaves",
+      "enunciado": "Calcule o valor da seguinte expressão envolvendo múltiplos níveis de agrupamento e uma potência final: $\\{ [ (12 + 8) \\div 4 ] \\cdot 3 - 5 \\}^2$.",
+      "alternativas": [
+        "100",
+        "121",
+        "25",
+        "64",
+        "144"
+      ],
+      "correta": "A",
+      "explicacao": "Começamos pelo parêntese mais interno: $(12 + 8) = 20$. O colchete passa a ser $[20 \\div 4]$. Efetuamos a divisão: $20 \\div 4 = 5$. A chave contém agora $5 \\cdot 3 - 5$. Fazemos a multiplicação: $5 \\cdot 3 = 15$, e subtraímos $5$, obtendo $15 - 5 = 10$ dentro da chave. Por fim, aplicamos a potência externa que eleva o resultado ao quadrado: $10^2 = 100$. Errar qualquer etapa intermediária de prioridade leva a valores completamente diferentes.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "parênteses, colchetes e chaves",
+      "enunciado": "Para conferir um orçamento complexo de materiais em uma obra, calcule rigorosamente a expressão: $\\{ 80 \\div [ 4 \\cdot (2 + 3) - 10 ] \\} + 3^2$. Qual é o valor final?",
+      "alternativas": [
+        "8",
+        "19",
+        "26",
+        "17",
+        "13"
+      ],
+      "correta": "D",
+      "explicacao": "Vamos de dentro para fora. Primeiro os parênteses: $(2 + 3) = 5$. A expressão dentro dos colchetes vira $[4 \\cdot 5 - 10]$. Dentro dos colchetes, a multiplicação vem antes da subtração: $4 \\cdot 5 = 20$, logo $[20 - 10] = 10$. Agora resolvemos a divisão dentro das chaves: $\\{80 \\div 10\\} = 8$. Por fim, somamos a potência externa: $3^2 = 9$, então $8 + 9 = 17$. Erros comuns de contagem em colchetes ou esquecer a potência levam aos valores incorretos das demais alternativas.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "parênteses, colchetes e chaves",
+      "enunciado": "Para conferir um orçamento de materiais para fundação, você precisa resolver a expressão rigorosa: $\\{ 80 \\div [ 4 \\cdot (2 + 3) - 10 ] \\} + 3^2$. Qual é o valor obtido?",
+      "alternativas": [
+        "25",
+        "17",
+        "18",
+        "27",
+        "15"
+      ],
+      "correta": "B",
+      "explicacao": "Resolvemos de dentro para fora. Primeiro o parêntese: $(2 + 3) = 5$, logo a expressão dentro dos colchetes fica $4 \\cdot 5 - 10$. Fazemos a multiplicação: $4 \\cdot 5 = 20$, e a subtração: $20 - 10 = 10$. A expressão reduz-se a $\\{ 80 \\div 10 \\} + 3^2$. Dentro das chaves, a divisão dá $80 \\div 10 = 8$. Por fim, calculamos a potência $3^2 = 9$ e somamos: $8 + 9 = 17$. Erros comuns ocorrem ao somar $8 + 3$ antes da potência (o que levaria a $11^2$) ou ao errar a prioridade dentro dos colchetes.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "potências em expressões",
+      "enunciado": "Para dimensionar a quantidade de material de uma viga, Renan precisa calcular o valor da expressão numérica que contém potências e operações mistas: $4^2 + 3 \\cdot 2^3 - (10 - 2^2) \\div 2$. Qual é o resultado correto?",
+      "alternativas": [
+        "28",
+        "40",
+        "37",
+        "34",
+        "31"
+      ],
+      "correta": "C",
+      "explicacao": "Primeiro calculamos todas as potências de forma independente: $4^2 = 16$, $2^3 = 8$ e $2^2 = 4$. Substituindo na expressão: $16 + 3 \\cdot 8 - (10 - 4) \\div 2$. Em seguida, resolvemos os parênteses: $10 - 4 = 6$. A expressão fica: $16 + 3 \\cdot 8 - 6 \\div 2$. Agora efetuamos a multiplicação e a divisão: $3 \\cdot 8 = 24$ e $6 \\div 2 = 3$. Substituindo novamente: $16 + 24 - 3$. Por fim, somamos e subtraímos da esquerda para a direita: $16 + 24 = 40$, e $40 - 3 = 37$. Quem esquece a prioridade das potências ou faz somas antes das multiplicações chega a valores errados como 40 ou 34.",
+      "fonte": "gemini"
     }
   ]
 }

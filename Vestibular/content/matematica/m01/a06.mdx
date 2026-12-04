@@ -1,0 +1,246 @@
+export const meta = {
+  objetivos: [
+    "Dominar a tabuada de multiplicação usando padrões e a propriedade comutativa",
+    "Aplicar decomposição e compensação para somar e subtrair mentalmente",
+    "Usar atalhos mentais para multiplicar e dividir por 2, 4, 5, 9 e 10",
+    "Estimar resultados rapidamente para conferir contas do dia a dia e de obras",
+  ],
+  duracaoMin: 25,
+  assuntos: [
+    "tabuada de multiplicação",
+    "decomposição numérica",
+    "cálculo mental na adição e subtração",
+    "cálculo mental na multiplicação e divisão",
+  ],
+  preRequisitos: ["matematica-m01-a02", "matematica-m01-a04"],
+};
+
+## Para que serve
+
+Mesmo com celular e calculadora no bolso, fazer contas de cabeça rápido muda o jogo. Quando você domina a tabuada e o cálculo mental, você não trava em contas simples e percebe na hora quando digitou um número errado na calculadora.
+
+<Destaque tipo="engenharia">
+No canteiro de obras ou numa reunião de orçamento, o engenheiro civil faz estimativas rápidas o tempo todo. Conferir se 8 vigas com 12 estribos dão cerca de 100 peças, ou checar mentalmente a área de uma sala de 6 m por 7 m antes de pedir o piso, evita erros caros de pedido e desperdício de material.
+</Destaque>
+
+## A tabuada sem mistério
+
+Muita gente olha para a tabuada de $1$ a $10$ e acha que precisa decorar $100$ resultados soltos. Não precisa. Se você usar o que já viu sobre multiplicação, essa lista cai para menos de um quinto.
+
+O primeiro corte vem da **propriedade comutativa**: a ordem dos fatores não altera o produto. Se você sabe que $3 \times 8 = 24$, já sabe automaticamente que $8 \times 3 = 24$.
+
+O segundo corte vem dos padrões de cada número:
+
+| Tabuada | Estratégia rápida | Exemplo |
+| --- | --- | --- |
+| do $1$ e do $10$ | Todo número vezes $1$ é ele mesmo; vezes $10$ ganha um $0$ no fim | $7 \times 1 = 7$ e $7 \times 10 = 70$ |
+| do $2$ | É só dobrar o número | $2 \times 8 = 8 + 8 = 16$ |
+| do $4$ | Dobre o número duas vezes seguidas | $4 \times 7 \rightarrow 14 \rightarrow 28$ |
+| do $5$ | Metade de multiplicar por $10$ (sempre termina em $0$ ou $5$) | $5 \times 6 = 60 \div 2 = 30$ |
+| do $9$ | Multiplique por $10$ e tire o próprio número uma vez | $9 \times 7 = 70 - 7 = 63$ |
+
+Observe a tabela abaixo e note como a maioria das contas já fica resolvida por esses padrões. Os poucos resultados que costumam gerar dúvida no início são justamente estes seis:
+
+- $6 \times 6 = 36$
+- $6 \times 7 = 42$
+- $6 \times 8 = 48$
+- $7 \times 7 = 49$
+- $7 \times 8 = 56$
+- $8 \times 8 = 64$
+
+Guarde esses seis com carinho. Com eles e os padrões da tabela, você domina toda a tabuada de $1$ a $10$.
+
+No gráfico a seguir, movimente o controle de $n$ para ver a tabuada como saltos regulares de tamanho $n$. Compare a linha da tabuada escolhida com a linha pontilhada da tabuada do $10$: quando $n = 9$, por exemplo, você enxerga por que $9 \times x$ fica sempre $x$ unidades abaixo de $10 \times x$.
+
+<Grafico
+  titulo="A tabuada do n comparada com a do 10"
+  funcoes={[
+    { expr: "n*x", rotulo: "tabuada do n" },
+    { expr: "10*x", rotulo: "tabuada do 10 (referência)", tracejada: true },
+  ]}
+  parametros={[
+    { nome: "n", rotulo: "Tabuada do número (n)", min: 1, max: 10, passo: 1, valor: 7 },
+  ]}
+  pontos={[
+    { x: 1, y: "n", rotulo: "1×n" },
+    { x: 5, y: "5*n", rotulo: "5×n" },
+    { x: 10, y: "10*n", rotulo: "10×n" },
+  ]}
+  x={[0, 10]}
+  y={[0, 100]}
+  rotuloX="multiplicador (x)"
+  rotuloY="resultado"
+/>
+
+## Decomposição na adição e na subtração
+
+Fazer conta de cabeça não é simular o papel e lápis na sua mente, indo da direita para a esquerda e "subindo um". De cabeça, é muito mais fácil começar pelas casas maiores (centenas e dezenas) ou arredondar para um número redondo terminado em $0$.
+
+### Estratégia 1: decompor em dezenas e unidades
+
+Para somar $43 + 35$, quebre cada número em dezenas e unidades:
+
+$$
+43 + 35 = (40 + 30) + (3 + 5) = 70 + 8 = 78
+$$
+
+Você também pode manter o primeiro número inteiro e quebrar só o segundo:
+
+$$
+43 + 35 = 43 + 30 + 5 = 73 + 5 = 78
+$$
+
+### Estratégia 2: arredondar e compensar
+
+Quando um número termina em $8$ ou $9$, ele está quase virando uma dezena exata. Arredonde para cima para facilitar e depois compense a diferença:
+
+- Na soma $48 + 37$: tire $2$ do $37$ e dê para o $48$. A conta vira $50 + 35 = 85$.
+- Na subtração $92 - 47$: em vez de tirar $47$, tire $50$ (que é bem fácil) e devolva os $3$ que você tirou a mais:
+
+$$
+92 - 47 = 92 - 50 + 3 = 42 + 3 = 45
+$$
+
+<MiniQuiz
+  pergunta="Usando arredondamento e compensação, qual é a maneira mais prática de calcular 134 - 58 de cabeça?"
+  alternativas={[
+    "Fazer 134 - 60 - 2 = 72",
+    "Fazer 134 - 60 + 2 = 76",
+    "Fazer 134 - 50 + 8 = 92",
+    "Fazer 130 - 50 = 80 e somar 4 + 8",
+  ]}
+  correta={1}
+  explicacao="Como você tirou 60 em vez de 58, tirou 2 unidades a mais. Para compensar, basta somar 2 ao resultado: 134 - 60 = 74, e 74 + 2 = 76."
+/>
+
+<Exemplo titulo="Controle de blocos cerâmicos no depósito">
+Um depósito de obra começou o dia com 240 blocos cerâmicos. De manhã foram usados 87 blocos na alvenaria, e à tarde chegou uma entrega com mais 65 blocos. Quantos blocos ficaram no depósito ao final do dia?
+
+Primeiro, fazemos $240 - 87$ por compensação. Em vez de tirar $87$, tiramos $90$ e depois devolvemos $3$:
+
+$$
+240 - 90 = 150
+$$
+
+$$
+150 + 3 = 153
+$$
+
+Agora somamos os $65$ blocos que chegaram, separando dezenas e unidades:
+
+$$
+153 + 65 = (150 + 60) + (3 + 5) = 210 + 8 = 218
+$$
+
+Ficaram **218 blocos** no depósito.
+</Exemplo>
+
+## Multiplicação mental com atalhos seguros
+
+Na multiplicação, você pode usar duas ideias poderosas: quebrar um fator em partes fáceis (propriedade distributiva) ou transformar o par de números em outro equivalente mais simples.
+
+### Quebrando em dezenas e unidades
+
+Para multiplicar $14 \times 6$, pense que $14 = 10 + 4$. Multiplique cada parte por $6$ e some os resultados:
+
+$$
+14 \times 6 = (10 \times 6) + (4 \times 6) = 60 + 24 = 84
+$$
+
+### Multiplicando por 10, 5 e 9
+
+- **Por $10$**: acrescente um $0$ no fim do número natural. Assim, $27 \times 10 = 270$.
+- **Por $5$**: multiplique por $10$ e pegue a metade (ou pegue a metade primeiro e multiplique por $10$). Para $18 \times 5$: metade de $18$ é $9$, e $9 \times 10 = 90$.
+- **Por $9$**: multiplique por $10$ e subtraia o número original uma vez. Para $24 \times 9$: $240 - 24 = 216$.
+
+### O truque do dobro e da metade
+
+Em uma multiplicação, você pode dividir um fator por $2$ e multiplicar o outro por $2$ ao mesmo tempo. O produto não muda, mas a conta costuma ficar muito mais leve.
+
+Veja como $16 \times 25$ fica imediato quando usamos esse truque duas vezes seguidas:
+
+$$
+16 \times 25 = 8 \times 50 = 4 \times 100 = 400
+$$
+
+<Exemplo titulo="Calculando duas multiplicações de cabeça">
+Calcule mentalmente $23 \times 8$ e $12 \times 25$.
+
+1. Para $23 \times 8$, decompomos o $23$ em $20 + 3$:
+
+$$
+23 \times 8 = (20 \times 8) + (3 \times 8) = 160 + 24 = 184
+$$
+
+2. Para $12 \times 25$, dividimos o $12$ por $2$ e dobramos o $25$ duas vezes:
+
+$$
+12 \times 25 = 6 \times 50 = 3 \times 100 = 300
+$$
+
+Resultados: **184** e **300**.
+</Exemplo>
+
+<MiniQuiz
+  pergunta="Qual atalho mental resolve 18 × 5 mais rapidamente?"
+  alternativas={[
+    "Somar 18 + 5 = 23 e multiplicar por 2",
+    "Multiplicar 18 × 10 = 180 e dividir por 2, obtendo 90",
+    "Multiplicar 18 × 10 = 180 e subtrair 18, obtendo 162",
+    "Dividir 18 por 2 e somar 5, obtendo 14",
+  ]}
+  correta={1}
+  explicacao="Como 5 é a metade de 10, multiplicar por 5 equivale a multiplicar por 10 e dividir por 2: 18 × 10 = 180, e a metade de 180 é 90."
+/>
+
+## Divisão mental: metades e múltiplos de 10
+
+A divisão é a operação inversa da multiplicação. Por isso, todo atalho da multiplicação tem um espelho na divisão.
+
+- **Dividir por $2$**: é achar a metade. Para números maiores, quebre em partes. Metade de $148$: metade de $100$ é $50$, metade de $48$ é $24$, então $50 + 24 = 74$.
+- **Dividir por $4$**: ache a metade duas vezes seguidas. Para $120 \div 4$: metade de $120$ é $60$; metade de $60$ é $30$.
+- **Dividir por $10$** (quando termina em $0$): corte um zero do final. Assim, $340 \div 10 = 34$.
+- **Dividir por $5$**: faça o inverso de multiplicar por $5$. Divida por $10$ e depois dobre (ou dobre primeiro e depois divida por $10$). Para $180 \div 5$: $180 \div 10 = 18$, e o dobro de $18$ é $36$.
+
+<Destaque tipo="atencao">
+Sempre confira a divisão mental fazendo a multiplicação de volta. Se você achou que $180 \div 5 = 36$, teste rápido na cabeça: $36 \times 5$ é metade de $360$, que dá $180$. Conta conferida!
+</Destaque>
+
+<Exemplo titulo="Separando telhas e azulejos na obra">
+Uma equipe precisa distribuir 180 telhas igualmente em 5 pilhas e guardar 144 azulejos em 4 caixas iguais. Quantas peças vão em cada pilha e em cada caixa?
+
+1. Telhas por pilha ($180 \div 5$): dividimos por $10$ e multiplicamos por $2$:
+
+$$
+180 \div 10 = 18 \quad\text{e}\quad 18 \times 2 = 36
+$$
+
+2. Azulejos por caixa ($144 \div 4$): tiramos a metade duas vezes seguidas:
+
+$$
+144 \div 2 = 72 \quad\text{e}\quad 72 \div 2 = 36
+$$
+
+Vão **36 telhas** em cada pilha e **36 azulejos** em cada caixa.
+</Exemplo>
+
+## Resumo e fixação
+
+Com poucos padrões bem treinados, você ganha velocidade e segurança para conferir qualquer cálculo sem depender só da calculadora.
+
+<Resumo>
+- A propriedade comutativa corta a tabuada quase pela metade, e padrões do $2$, $4$, $5$, $9$ e $10$ resolvem a maior parte das contas.
+- Na adição e subtração mental, comece pelas casas maiores ou arredonde para dezenas exatas e compense a diferença.
+- Na multiplicação mental, quebre o número em dezenas e unidades, ou use o truque do dobro e da metade.
+- Multiplicar por $5$ é multiplicar por $10$ e dividir por $2$; dividir por $5$ é dividir por $10$ e multiplicar por $2$.
+- Dividir por $4$ equivale a tirar a metade duas vezes seguidas.
+</Resumo>
+
+<Cartoes itens={[
+  { frente: "Como calcular 9 × n de cabeça?", verso: "Multiplique n por 10 e subtraia n uma vez. Exemplo: 9 × 8 = 80 - 8 = 72." },
+  { frente: "Quais são os 6 resultados mais cobrados da tabuada entre 6 e 8?", verso: "6 × 6 = 36, 6 × 7 = 42, 6 × 8 = 48, 7 × 7 = 49, 7 × 8 = 56 e 8 × 8 = 64." },
+  { frente: "Como usar compensação para calcular 92 - 47?", verso: "Subtraia 50 e devolva 3: 92 - 50 + 3 = 45." },
+  { frente: "Como multiplicar um número por 5 mentalmente?", verso: "Multiplique por 10 e tire a metade (ou tire a metade e multiplique por 10)." },
+  { frente: "Como dividir um número por 5 mentalmente?", verso: "Divida por 10 e multiplique por 2 (ou multiplique por 2 e divida por 10)." },
+  { frente: "Como dividir um número por 4 mentalmente?", verso: "Tire a metade duas vezes seguidas. Exemplo: 144 ÷ 4 → 72 ÷ 2 = 36." },
+]} />

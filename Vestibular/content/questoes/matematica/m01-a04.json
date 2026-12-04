@@ -1,0 +1,455 @@
+{
+  "aula": "matematica-m01-a04",
+  "questoes": [
+    {
+      "dificuldade": "facil",
+      "assunto": "fatores e produto",
+      "enunciado": "Em uma operação de multiplicação em que os fatores são 7 e 9, qual é o valor do produto?",
+      "alternativas": [
+        "72",
+        "81",
+        "63",
+        "56",
+        "16"
+      ],
+      "correta": "C",
+      "explicacao": "Os fatores da operação são 7 e 9. O produto é o resultado da multiplicação entre eles: 7 vezes 9 é igual a 63. O valor 16 resulta de uma soma indevida (7 mais 9).",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "multiplicação",
+      "enunciado": "Para estimar o custo de pilares idênticos em uma obra, um engenheiro precisa calcular o triplo de 45 sacos de cimento. Qual é esse valor?",
+      "alternativas": [
+        "135",
+        "145",
+        "125",
+        "150",
+        "90"
+      ],
+      "correta": "A",
+      "explicacao": "O triplo de um número significa multiplicá-lo por 3. Calculando 3 vezes 45, temos 3 vezes 40 que é 120, mais 3 vezes 5 que é 15, totalizando 135 sacos. O valor 90 é o dobro e 150 é um erro de aproximação.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "propriedades da multiplicação",
+      "enunciado": "Qual das seguintes operações ilustra diretamente a aplicação do elemento neutro da multiplicação?",
+      "alternativas": [
+        "58 vezes 0 igual a 0",
+        "58 vezes 1 igual a 58",
+        "58 vezes 2 igual a 116",
+        "58 vezes 10 igual a 580",
+        "58 mais 0 igual a 58"
+      ],
+      "correta": "B",
+      "explicacao": "O elemento neutro da multiplicação é o número 1, pois qualquer número multiplicado por 1 resulta nele mesmo. Multiplicar por 0 usa o elemento nulo e somar 0 é uma adição, não multiplicação.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "multiplicação",
+      "enunciado": "Ao calcular o orçamento de tubos de PVC para um projeto, um auxiliar multiplicou 34 por 100. Qual é o resultado correto dessa operação?",
+      "alternativas": [
+        "340",
+        "34.000",
+        "3,4",
+        "3.400",
+        "0,34"
+      ],
+      "correta": "D",
+      "explicacao": "Para multiplicar um número inteiro por 100, basta acrescentar dois zeros à sua direita. Assim, 34 vezes 100 resulta em 3.400. Acrescentar apenas um zero leva a 340.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "propriedades da multiplicação",
+      "enunciado": "A igualdade 12 vezes 8 igual a 8 vezes 12 demonstra qual propriedade da multiplicação?",
+      "alternativas": [
+        "Elemento neutro",
+        "Elemento nulo",
+        "Propriedade associativa",
+        "Propriedade distributiva",
+        "Propriedade comutativa"
+      ],
+      "correta": "E",
+      "explicacao": "A propriedade comutativa garante que a ordem dos fatores não altera o produto. Inverter a posição dos números 12 e 8 mantém o resultado inalterado.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "algoritmo da multiplicação",
+      "enunciado": "Ao armar e efetuar a multiplicação de 24 por 5 no algoritmo tradicional, qual é o valor obtido?",
+      "alternativas": [
+        "120",
+        "125",
+        "110",
+        "140",
+        "100"
+      ],
+      "correta": "A",
+      "explicacao": "Multiplicando 5 por 4 temos 20, fica o 0 e vão 2. Multiplicando 5 por 2 temos 10, somando os 2 que subiram obtemos 12, resultando em 120. O valor 100 surge se o aluno esquecer de somar os números que subiram.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "propriedades da multiplicação",
+      "enunciado": "Qual é o produto de qualquer número real quando ele é multiplicado pelo elemento nulo da multiplicação?",
+      "alternativas": [
+        "Menos o número",
+        "Sempre 0",
+        "O dobro do número",
+        "Sempre 1",
+        "O próprio número"
+      ],
+      "correta": "B",
+      "explicacao": "O elemento nulo da multiplicação é o zero. Qualquer número multiplicado por zero resulta sempre em zero, conforme a definição do elemento nulo.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "multiplicação",
+      "enunciado": "Um depósito armazena caixas de pisos em pilhas. Se há 12 caixas em uma pilha e o encarregado precisa de 10 pilhas, quantas caixas serão retiradas?",
+      "alternativas": [
+        "12",
+        "102",
+        "112",
+        "1.200",
+        "120"
+      ],
+      "correta": "E",
+      "explicacao": "Basta multiplicar a quantidade de caixas por pilha pelo número de pilhas: 12 vezes 10. Multiplicar por 10 acrescenta um zero à direita de 12, resultando em 120.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "fatores e produto",
+      "enunciado": "Em um relatório técnico, o termo 'o quádruplo de 18' aparece associado ao consumo diário de combustível de uma máquina. Qual é esse valor?",
+      "alternativas": [
+        "92",
+        "82",
+        "72",
+        "64",
+        "54"
+      ],
+      "correta": "C",
+      "explicacao": "O quádruplo significa multiplicar por 4. Calculando 4 vezes 18, temos 4 vezes 10 que é 40, mais 4 vezes 8 que é 32, totalizando 72. O valor 54 é o triplo.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "algoritmo da multiplicação",
+      "enunciado": "Ao multiplicar 3,45 por 10 no sistema decimal, o que acontece com a posição da vírgula?",
+      "alternativas": [
+        "A vírgula não se move",
+        "A vírgula avança uma casa para a esquerda",
+        "A vírgula avança duas casas para a direita",
+        "A vírgula avança uma casa para a direita",
+        "A vírgula desaparece e o número vira 345"
+      ],
+      "correta": "D",
+      "explicacao": "Multiplicar um número decimal por 10 (que possui um zero) desloca a vírgula uma casa para a direita, transformando 3,45 em 34,5. Deslocar para a esquerda equivaleria a dividir por 10.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "algoritmo da multiplicação",
+      "enunciado": "Um engenheiro civil precisa calcular o total de blocos para uma parede fazendo 143 vezes 25. Sabendo que o primeiro produto parcial por 5 é 715, qual é o valor do segundo produto parcial obtido ao multiplicar por 20?",
+      "alternativas": [
+        "28.600",
+        "3.575",
+        "2.860",
+        "1.430",
+        "286"
+      ],
+      "correta": "C",
+      "explicacao": "Multiplicando 143 por 20, fazemos 143 vezes 2 que é 286, e acrescentamos o zero da dezena, resultando em 2.860. O valor 286 esquece o zero e 1.430 usa apenas o fator 10.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "propriedades da multiplicação",
+      "enunciado": "Qual das seguintes expressões demonstra a propriedade associativa da multiplicação?",
+      "alternativas": [
+        "15 vezes 1 igual a 15",
+        "25 vezes 0 igual a 0",
+        "7 vezes (10 plus 2) igual a 7 vezes 10 mais 7 vezes 2",
+        "4 vezes 5 igual a 5 vezes 4",
+        "(2 vezes 3) vezes 4 igual a 2 vezes (3 vezes 4)"
+      ],
+      "correta": "E",
+      "explicacao": "A propriedade associativa indica que a forma de agrupar os fatores não altera o produto, o que é demonstrado mudando os parênteses de lugar entre (2 vezes 3) vezes 4 e 2 vezes (3 vezes 4).",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "algoritmo da multiplicação",
+      "enunciado": "Ao calcular 48 vezes 35, um estudante cometeu um erro ao esquecer de somar o valor que subiu na multiplicação das unidades. Qual seria o erro gerado no produto final?",
+      "alternativas": [
+        "O produto final se tornaria um número negativo",
+        "O resultado final ficaria menor que o valor real",
+        "O produto seria multiplicado por 10",
+        "O resultado final ficaria maior que o valor real",
+        "O resultado daria exatamente o correto, pois o que sobe não afeta o produto"
+      ],
+      "correta": "B",
+      "explicacao": "Esquecer de somar os valores que sobem nas ordens superiores significa desprezar parcelas que deveriam ser adicionadas ao produto parcial, fazendo com que o resultado final fique menor do que o valor correto.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "multiplicação",
+      "enunciado": "Um reservatório de água possui o formato de um bloco retangular. Suas dimensões internas são 3 metros de largura, 4 metros de comprimento e 2 metros de altura. Qual é o volume total do reservatório?",
+      "alternativas": [
+        "24 metros cúbicos",
+        "18 metros cúbicos",
+        "12 metros cúbicos",
+        "9 metros cúbicos",
+        "36 metros cúbicos"
+      ],
+      "correta": "A",
+      "explicacao": "O volume é o produto das três dimensões: 3 vezes 4 vezes 2. Pela propriedade associativa, (3 vezes 4) vezes 2 resulta em 12 vezes 2, que é igual a 24 metros cúbicos. O valor 9 resulta de uma soma equivocada.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "fatores e produto",
+      "enunciado": "Se o produto de dois fatores é 360 e um dos fatores é 15, qual é o valor do outro fator?",
+      "alternativas": [
+        "14",
+        "20",
+        "30",
+        "24",
+        "45"
+      ],
+      "correta": "D",
+      "explicacao": "Basta dividir o produto total pelo fator conhecido: 360 dividido por 15. Usando cálculo mental, 300 dividido por 15 é 20 e 60 dividido por 15 é 4, somando 24. O valor 20 daria 300.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "propriedades da multiplicação",
+      "enunciado": "Calcule mentalmente o valor da expressão 17 vezes 99 utilizando a propriedade distributiva com uma subtração:",
+      "alternativas": [
+        "1.666",
+        "1.717",
+        "1.785",
+        "1.700",
+        "1.683"
+      ],
+      "correta": "E",
+      "explicacao": "Podemos reescrever 99 como (100 menos 1). Aplicando a distributiva: 17 vezes (100 menos 1) igual a 1.700 menos 17, que resulta em 1.683. O valor 1.700 seria multiplicar apenas por 100.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "algoritmo da multiplicação",
+      "enunciado": "Para revestir um piso, comprou-se 12 caixas de revestimento, sendo que cada caixa possui 16 placas. Quantas placas há no total?",
+      "alternativas": [
+        "160",
+        "176",
+        "182",
+        "192",
+        "200"
+      ],
+      "correta": "D",
+      "explicacao": "Calculamos 12 vezes 16. Decompondo 16 como 10 mais 6, temos 12 vezes 10 que é 120, mais 12 vezes 6 que é 72, totalizando 192 placas. O valor 160 esquece de multiplicar o 6.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "fatores e produto",
+      "enunciado": "Se duplicarmos o valor de um dos fatores de uma multiplicação e triplicarmos o valor do outro fator, o que acontecerá com o produto final?",
+      "alternativas": [
+        "O produto será multiplicado por 6",
+        "O produto será duplicado",
+        "O produto será triplicado",
+        "O produto será multiplicado por 5",
+        "O produto permanece o mesmo"
+      ],
+      "correta": "A",
+      "explicacao": "Seja o produto a vezes b igual a c. Alterando para (2 vezes a) vezes (3 vezes b), temos 2 vezes 3 vezes (a vezes b), que é igual a 6 vezes c. Portanto, o produto fica multiplicado por 6.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "propriedades da multiplicação",
+      "enunciado": "Um engenheiro precisa calcular o valor da expressão numérico-algebrica complexa 45 vezes 78 mais 45 vezes 22 utilizando fatoração por evidência (inverso da distributiva). Qual é o resultado exato dessa operação?",
+      "alternativas": [
+        "3.960",
+        "3.510",
+        "4.500",
+        "9.000",
+        "4.950"
+      ],
+      "correta": "C",
+      "explicacao": "Colocando o fator comum 45 em evidência, temos 45 vezes (78 mais 22). Como 78 mais 22 é igual a 100, a expressão se reduz a 45 vezes 100, que resulta em 4.500. Fazer as contas separadamente sem notar o fator comum aumenta a chance de erro de cálculo.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "algoritmo da multiplicação",
+      "enunciado": "Um mestre de obras calculou o consumo de blocos para um prédio multiplicando o número de pavimentos, pilares e blocos por pilar. A expressão é dada por 25 vezes 14 vezes 4. Utilizando a propriedade associativa para facilitar o cálculo mental de forma rápida e sem erros, qual é o resultado correto?",
+      "alternativas": [
+        "1.250",
+        "1.400",
+        "1.500",
+        "1.600",
+        "1.750"
+      ],
+      "correta": "B",
+      "explicacao": "Pela propriedade associativa, podemos reagrupar os fatores: 25 vezes 4 vezes 14. Sabemos que 25 vezes 4 é 100. Resta calcular 100 vezes 14, que resulta em 1.400. Multiplicar 25 por 14 primeiro tornaria a conta mais trabalhosa e propensa a erros.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "multiplicação",
+      "enunciado": "Para pavimentar um pátio, foram utilizadas 36 caixas de lajotas. Cada caixa contém 24 pacotes e cada pacote possui 5 lajotas. Qual é o número total de lajotas utilizadas no pátio?",
+      "alternativas": [
+        "4.320",
+        "4.500",
+        "3.240",
+        "4.150",
+        "3.840"
+      ],
+      "correta": "A",
+      "explicacao": "Calculamos o produto total multiplicando 36 vezes 24 vezes 5. Usando a propriedade associativa estrategicamente, multiplicamos 24 vezes 5 primeiro, obtendo 120. Em seguida, multiplicamos 36 vezes 120. Fazendo 36 vezes 12 que é 432 e acrescentando o zero, obtemos 4.320 lajotas.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "fatores e produto",
+      "enunciado": "O produto de dois números naturais é 1.200. Se aumentarmos um dos fatores multiplicando-o por 2 e diminuirmos o outro fator dividindo-o por 2, qual será o valor do novo produto?",
+      "alternativas": [
+        "300",
+        "4.800",
+        "2.400",
+        "1.200",
+        "600"
+      ],
+      "correta": "D",
+      "explicacao": "Sejam a e b os fatores tais que a vezes b é 1.200. Alterando para (2 vezes a) vezes (b dividido por 2), reorganizamos os termos como (2 dividido por 2) vezes (a vezes b), o que resulta em 1 vezes 1.200, mantendo o produto inalterado em 1.200.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "algoritmo da multiplicação",
+      "enunciado": "Um calculista precisa efetuar a multiplicação de 305 por 408 no algoritmo tradicional. Qual é o produto correto dessa operação?",
+      "alternativas": [
+        "118.440",
+        "122.440",
+        "124.440",
+        "120.440",
+        "131.440"
+      ],
+      "correta": "C",
+      "explicacao": "Multiplicando 305 por 8 unidades, temos 2.440. Multiplicando 305 por 4 centenas (400), temos 122.000. A linha das dezenas resulta em zero. Somando os produtos parciais 122.000 e 2.440, obtemos 124.440. O erro 122.440 ocorre se o aluno esquecer de somar a parcela das unidades.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "propriedades da multiplicação",
+      "enunciado": "Em uma análise de custos, tem-se a expressão 18 vezes 52 mais 18 vezes 48. Qual propriedade da multiplicação permite simplificar esse cálculo e qual é o resultado final?",
+      "alternativas": [
+        "Elemento neutro; resultado 100",
+        "Propriedade distributiva reversa (fatoração); resultado 1.800",
+        "Propriedade distributiva; resultado 3.600",
+        "Propriedade associativa; resultado 900",
+        "Propriedade comutativa; resultado 1.800"
+      ],
+      "correta": "B",
+      "explicacao": "Utilizando a distributiva de forma reversa (colocamos o 18 em evidência), obtemos 18 vezes (52 mais 48). Como 52 mais 48 é 100, calculamos 18 vezes 100, que resulta em 1.800. Isso é justificado pela distributiva.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "multiplicação",
+      "enunciado": "Para estimar o peso de vigas metálicas em um projeto estrutural, um engenheiro multiplica o número de pavimentos (12), o número de vigas por pavimento (25) e o peso unitário de cada viga (16 kg). Qual é o peso total estimado das vigas?",
+      "alternativas": [
+        "4.200 kg",
+        "4.500 kg",
+        "5.200 kg",
+        "5.000 kg",
+        "4.800 kg"
+      ],
+      "correta": "E",
+      "explicacao": "Devemos calcular 12 vezes 25 vezes 16. Utilizando a associativa, podemos agrupar 25 vezes 16. Sabemos que 25 vezes 16 é igual a 25 vezes 4 vezes 4, que dá 100 vezes 4 igual a 400. Resta multiplicar 12 vezes 400, que resulta em 4.800 kg.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "propriedades da multiplicação",
+      "enunciado": "Um estudante precisa calcular o produto de quatro números primos distintos: 2 vezes 3 vezes 5 vezes 7. Por qual propriedade ele pode alterar a ordem e os agrupamentos dessas multiplicações sem alterar o produto de 210?",
+      "alternativas": [
+        "Apenas pela propriedade comutativa",
+        "Pelas propriedades comutativa e associativa simultaneamente",
+        "Apenas pela propriedade associativa",
+        "Apenas pela propriedade distributiva",
+        "Pelo uso do elemento neutro"
+      ],
+      "correta": "B",
+      "explicacao": "A propriedade comutativa permite trocar a ordem dos fatores, enquanto a propriedade associativa permite mudar o agrupamento com parênteses. Ambas podem ser usadas simultaneamente para reorganizar o cálculo de fatores múltiplos.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "multiplicação",
+      "enunciado": "Um mestre de obras precisa comprar caixas de cerâmica para uma reforma. Sabendo que cada caixa contém 14 placas e que foram encomendadas 32 caixas, qual é o total de placas de cerâmica entregues na obra?",
+      "alternativas": [
+        "512",
+        "428",
+        "448",
+        "468",
+        "488"
+      ],
+      "correta": "C",
+      "explicacao": "Calculamos o produto de 32 por 14. Usando o algoritmo da multiplicação ou a propriedade distributiva, temos 32 vezes 10 igual a 320, e 32 vezes 4 igual a 128. Somando os resultados parciais, 320 mais 128 resulta em 448. Erros comuns como esquecer de somar a reserva ao multiplicar por 4 podem levar a 428, e erros de soma nos produtos parciais podem gerar outras alternativas incorretas.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "propriedades da multiplicação",
+      "enunciado": "Para calcular rapidamente o custo total de 18 sacos de cal, onde cada saco custa 42 reais, um engenheiro calculou 18 vezes 40 e somou com 18 vezes 2. Qual propriedade da multiplicação fundamenta esse procedimento mental?",
+      "alternativas": [
+        "Propriedade distributiva",
+        "Elemento nulo",
+        "Propriedade associativa",
+        "Elemento neutro",
+        "Propriedade comutativa"
+      ],
+      "correta": "A",
+      "explicacao": "A propriedade distributiva da multiplicação em relação à adição permite decompor um dos fatores em uma soma, como 42 igual a 40 mais 2, multiplicando separadamente e somando os produtos. A comutativa troca a ordem dos fatores, a associativa agrupa fatores diferentes, o elemento neutro é o 1 e o elemento nulo é o 0, tornando esta última alternativa incorreta.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "multiplicação",
+      "enunciado": "O consumo diário de combustível de uma máquina em um canteiro de obras é de 48 litros. Se a máquina operar ininterruptamente durante o mês de setembro (que possui 30 dias), qual será o consumo total de combustível no período?",
+      "alternativas": [
+        "1.600 litros",
+        "1.520 litros",
+        "1.350 litros",
+        "1.240 litros",
+        "1.440 litros"
+      ],
+      "correta": "E",
+      "explicacao": "Devemos calcular 48 vezes 30. Podemos fazer 48 vezes 3 e acrescentar um zero ao final, ou usar a propriedade associativa vendo 30 como 3 vezes 10. Calculando 48 vezes 3, temos 144. Multiplicando por 10, obtemos 1.440 litros. Alunos que confundem a quantidade de dias do mês de setembro (usando 31 dias) encontram 1.488, e quem errar a tabuada básica pode marcar alternativas incorretas.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "propriedades da multiplicação",
+      "enunciado": "Em um levantamento de custos para uma fundação, um engenheiro se deparou com a seguinte expressão numérica: 37 vezes 54 mais 37 vezes 46. Utilizando as propriedades operatórias da multiplicação para simplificar o cálculo, qual é o valor final correto dessa expressão?",
+      "alternativas": [
+        "4.500",
+        "3.500",
+        "4.100",
+        "3.700",
+        "4.300"
+      ],
+      "correta": "D",
+      "explicacao": "Pela propriedade distributiva em sentido inverso (colocando o fator comum em evidência), a expressão 37 vezes 54 mais 37 vezes 46 transforma-se em 37 vezes (54 mais 46). Como 54 mais 46 é igual a 100, a conta fica 37 vezes 100, que resulta em 3.700. Quem realizar as multiplicações separadamente sem notar o fator comum corre alto risco de erro aritmético.",
+      "fonte": "gemini"
+    }
+  ]
+}

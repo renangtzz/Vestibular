@@ -5,7 +5,13 @@
       "dificuldade": "facil",
       "assunto": "propriedades da adição",
       "enunciado": "A propriedade que garante que $a + b = b + a$ chama-se:",
-      "alternativas": ["associativa", "comutativa", "elemento neutro", "distributiva", "fechamento"],
+      "alternativas": [
+        "associativa",
+        "comutativa",
+        "elemento neutro",
+        "distributiva",
+        "fechamento"
+      ],
       "correta": "B",
       "explicacao": "**Comutativa**: a ordem das parcelas não altera a soma. A associativa trata do agrupamento: $(a + b) + c = a + (b + c)$."
     },
@@ -13,7 +19,13 @@
       "dificuldade": "facil",
       "assunto": "algoritmo da adição",
       "enunciado": "Qual é o valor de $2.478 + 1.356$?",
-      "alternativas": ["3.724", "3.834", "3.824", "3.734", "4.834"],
+      "alternativas": [
+        "3.724",
+        "3.834",
+        "3.824",
+        "3.734",
+        "4.834"
+      ],
       "correta": "B",
       "explicacao": "Unidades: $8 + 6 = 14$ (fica 4, vai 1). Dezenas: $7 + 5 + 1 = 13$ (fica 3, vai 1). Centenas: $4 + 3 + 1 = 8$. Milhares: $2 + 1 = 3$. Resultado: $3.834$."
     },
@@ -21,7 +33,13 @@
       "dificuldade": "medio",
       "assunto": "propriedades da adição",
       "enunciado": "Para calcular $47 + 38 + 53$ de cabeça, é mais rápido fazer $(47 + 53) + 38 = 100 + 38$. Quais propriedades permitem essa troca?",
-      "alternativas": ["Só o elemento neutro", "Comutativa e associativa", "Distributiva", "Só o fechamento", "Nenhuma: o resultado muda"],
+      "alternativas": [
+        "Só o elemento neutro",
+        "Comutativa e associativa",
+        "Distributiva",
+        "Só o fechamento",
+        "Nenhuma: o resultado muda"
+      ],
       "correta": "B",
       "explicacao": "Trocamos a ordem de 38 e 53 (**comutativa**) e reagrupamos as parcelas (**associativa**). O resultado não muda: $138$."
     },
@@ -29,7 +47,13 @@
       "dificuldade": "medio",
       "assunto": "problemas de adição",
       "enunciado": "Uma obra recebeu 1.250 kg de aço na segunda-feira, 875 kg na terça e 2.430 kg na quarta. Qual foi o total recebido?",
-      "alternativas": ["4.455 kg", "4.555 kg", "4.545 kg", "3.555 kg", "4.655 kg"],
+      "alternativas": [
+        "4.455 kg",
+        "4.555 kg",
+        "4.545 kg",
+        "3.555 kg",
+        "4.655 kg"
+      ],
       "correta": "B",
       "explicacao": "$1.250 + 875 = 2.125$ e $2.125 + 2.430 = 4.555$ kg."
     },
@@ -37,7 +61,13 @@
       "dificuldade": "dificil",
       "assunto": "soma de sequências",
       "enunciado": "Qual é a soma de todos os números naturais de 1 a 100?",
-      "alternativas": ["5.000", "5.050", "5.100", "10.100", "4.950"],
+      "alternativas": [
+        "5.000",
+        "5.050",
+        "5.100",
+        "10.100",
+        "4.950"
+      ],
       "correta": "B",
       "explicacao": "Truque de Gauss: some o primeiro com o último ($1 + 100 = 101$), o segundo com o penúltimo ($2 + 99 = 101$) e assim por diante. São 50 pares de 101: $50 \\cdot 101 = 5.050$."
     },
@@ -45,9 +75,375 @@
       "dificuldade": "dificil",
       "assunto": "variação da soma",
       "enunciado": "Numa adição de três parcelas, a primeira aumenta 35 unidades, a segunda diminui 12 e a terceira aumenta 7. O que acontece com a soma?",
-      "alternativas": ["Aumenta 54", "Aumenta 30", "Diminui 30", "Aumenta 16", "Não muda"],
+      "alternativas": [
+        "Aumenta 54",
+        "Aumenta 30",
+        "Diminui 30",
+        "Aumenta 16",
+        "Não muda"
+      ],
       "correta": "B",
       "explicacao": "A soma varia o mesmo que a soma das variações: $+35 - 12 + 7 = +30$."
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "propriedades da adição",
+      "enunciado": "Ao calcular a soma 45 + 12 + 55 + 8, um aluno percebeu que poderia reorganizar os números para facilitar. Ele somou (45 + 55) + (12 + 8). Quais propriedades ele utilizou para garantir que o resultado final não fosse alterado?",
+      "alternativas": [
+        "Comutativa e associativa",
+        "Compensação e elemento neutro",
+        "Apenas propriedade associativa",
+        "Apenas propriedade comutativa",
+        "Elemento neutro e fechamento"
+      ],
+      "correta": "A",
+      "explicacao": "A propriedade comutativa permitiu trocar a ordem das parcelas para aproximar 45 de 55 e 12 de 8. A propriedade associativa permitiu agrupar esses pares em parênteses. O resultado não muda porque a ordem e o agrupamento são indiferentes na adição.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "algoritmo da adição",
+      "enunciado": "Ao realizar a soma 1.285 + 437 pelo algoritmo tradicional, qual é o valor correto obtido na coluna das unidades e quanto é levado para a coluna das dezenas?",
+      "alternativas": [
+        "Fica 5 e vai 2",
+        "Fica 7 e vai 0",
+        "Fica 2 e vai 2",
+        "Fica 2 e vai 1",
+        "Fica 5 e vai 1"
+      ],
+      "correta": "D",
+      "explicacao": "Somando as unidades, temos 5 + 7 = 12. O número 2 ocupa a casa das unidades e o 1 (dezena) é levado para a próxima coluna. As demais alternativas confundem o resultado da soma ou o valor que deve ser transportado.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "problemas de adição",
+      "enunciado": "Um canteiro de obras recebeu uma carga de 1.500 kg de cimento e, no dia seguinte, outra carga de 2.350 kg. Qual é o peso total de cimento recebido?",
+      "alternativas": [
+        "3.750 kg",
+        "3.950 kg",
+        "3.850 kg",
+        "4.750 kg",
+        "4.850 kg"
+      ],
+      "correta": "C",
+      "explicacao": "A soma é 1.500 + 2.350. Alinhando as ordens: 0+0=0, 0+5=5, 5+3=8, 1+2=3. Total: 3.850. Erros comuns incluem falhas no alinhamento das centenas ou dezenas.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "variação da soma",
+      "enunciado": "Sabendo que 120 + 80 = 200, se aumentarmos a primeira parcela em 30 unidades e mantivermos a segunda igual, qual será a nova soma?",
+      "alternativas": [
+        "170",
+        "300",
+        "200",
+        "250",
+        "230"
+      ],
+      "correta": "E",
+      "explicacao": "Ao aumentar uma parcela em 30 unidades, a soma total aumenta na mesma proporção. Logo, 200 + 30 = 230. Aumentar a primeira parcela sem alterar a segunda resulta no aumento direto do valor total.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "soma de sequências",
+      "enunciado": "Qual é a soma dos números naturais de 1 até 4 (1 + 2 + 3 + 4)?",
+      "alternativas": [
+        "7",
+        "8",
+        "11",
+        "9",
+        "10"
+      ],
+      "correta": "E",
+      "explicacao": "Agrupando os extremos: (1 + 4) = 5 e (2 + 3) = 5. Somando os dois pares, temos 5 + 5 = 10. Somar um por um também resulta em 10, mas o agrupamento é mais eficiente.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "algoritmo da adição",
+      "enunciado": "Ao somar 567 + 234, qual é o resultado da soma das dezenas (6 + 3) somado ao valor que foi levado da coluna das unidades?",
+      "alternativas": [
+        "9",
+        "11",
+        "12",
+        "10",
+        "13"
+      ],
+      "correta": "D",
+      "explicacao": "Nas unidades, 7 + 4 = 11. Fica o 1 e vai 1 para as dezenas. Nas dezenas, temos 6 + 3 = 9. Somando o 1 que foi levado, temos 9 + 1 = 10.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "propriedades da adição",
+      "enunciado": "Qual das alternativas abaixo demonstra corretamente a propriedade do elemento neutro na adição?",
+      "alternativas": [
+        "5 + 1 = 6",
+        "5 + 5 = 10",
+        "5 + 0 = 5",
+        "5 + 0 = 0",
+        "5 * 0 = 0"
+      ],
+      "correta": "C",
+      "explicacao": "O zero é o elemento neutro da adição, significando que qualquer número adicionado a ele permanece inalterado. As outras opções estão incorretas ou referem-se a outras operações.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "variação da soma",
+      "enunciado": "Se você tem uma soma S = a + b e decide somar 10 à parcela 'a' e subtrair 10 da parcela 'b', o que acontece com a soma total S?",
+      "alternativas": [
+        "Não se altera",
+        "Aumenta em 20",
+        "Diminui em 20",
+        "Aumenta em 10",
+        "Diminui em 10"
+      ],
+      "correta": "A",
+      "explicacao": "Este é o princípio da compensação. Quando você adiciona um valor a uma parcela e retira o mesmo valor da outra, o efeito total na soma é nulo.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "algoritmo da adição",
+      "enunciado": "Na soma 876 + 459, qual é o valor total correto?",
+      "alternativas": [
+        "1.326",
+        "1.325",
+        "1.335",
+        "1.425",
+        "1.225"
+      ],
+      "correta": "C",
+      "explicacao": "6+9=15 (fica 5, vai 1). 1+7+5=13 (fica 3, vai 1). 1+8+4=13. Resultado: 1.335. Erros comuns incluem esquecer de somar o 'vai um' nas colunas seguintes.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "variação da soma",
+      "enunciado": "Em uma adição de duas parcelas, se a primeira aumenta 25 unidades e a segunda aumenta 15 unidades, qual é a variação total na soma?",
+      "alternativas": [
+        "Aumenta 10",
+        "Aumenta 30",
+        "Diminui 40",
+        "Aumenta 40",
+        "Não altera"
+      ],
+      "correta": "D",
+      "explicacao": "A variação total é a soma das variações individuais das parcelas. 25 + 15 = 40. Portanto, a soma aumenta 40 unidades.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "soma de sequências",
+      "enunciado": "Calcule a soma dos números pares de 2 a 12 (2 + 4 + 6 + 8 + 10 + 12).",
+      "alternativas": [
+        "42",
+        "50",
+        "36",
+        "40",
+        "48"
+      ],
+      "correta": "A",
+      "explicacao": "Agrupando os pares: (2+12) = 14, (4+10) = 14, (6+8) = 14. Temos 3 pares de 14. 3 * 14 = 42.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "problemas de adição",
+      "enunciado": "Uma obra consumiu 1.200 kg de ferro na primeira etapa, 850 kg na segunda e 1.450 kg na terceira. Qual o consumo total?",
+      "alternativas": [
+        "3.550 kg",
+        "3.600 kg",
+        "3.400 kg",
+        "3.700 kg",
+        "3.500 kg"
+      ],
+      "correta": "E",
+      "explicacao": "1.200 + 850 + 1.450. Somando 850 + 1.450 = 2.300. Depois 2.300 + 1.200 = 3.500.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "algoritmo da adição",
+      "enunciado": "Ao somar 2.999 + 1, o que ocorre no algoritmo da adição?",
+      "alternativas": [
+        "Ocorre transporte em todas as colunas até a unidade de milhar",
+        "A coluna das centenas permanece igual",
+        "O resultado é 2.100",
+        "Apenas a coluna das unidades é alterada",
+        "O resultado é 3.000"
+      ],
+      "correta": "A",
+      "explicacao": "Como 9+1=10, transportamos o 1 sucessivamente: 9+1 na dezena vira 10, 9+1 na centena vira 10, e 2+1 na milhar vira 3. O transporte ocorre em todas as colunas.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "variação da soma",
+      "enunciado": "Se a soma de dois números é 500 e você subtrai 50 de cada um, qual é a nova soma?",
+      "alternativas": [
+        "600",
+        "500",
+        "450",
+        "550",
+        "400"
+      ],
+      "correta": "E",
+      "explicacao": "Se cada parcela diminui 50, a soma total diminui 50 + 50 = 100. Portanto, 500 - 100 = 400.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "problemas de adição",
+      "enunciado": "Um engenheiro calculou que o custo de uma reforma seria 12.500 reais em materiais e 8.700 reais em mão de obra. Qual o custo total?",
+      "alternativas": [
+        "20.200 reais",
+        "21.300 reais",
+        "21.200 reais",
+        "22.200 reais",
+        "20.100 reais"
+      ],
+      "correta": "C",
+      "explicacao": "12.500 + 8.700 = 21.200. Somando 12+8=20, 500+700=1.200. Total 20.000 + 1.200 = 21.200.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "soma de sequências",
+      "enunciado": "Qual é a soma dos primeiros 5 números naturais ímpares (1 + 3 + 5 + 7 + 9)?",
+      "alternativas": [
+        "40",
+        "30",
+        "35",
+        "25",
+        "20"
+      ],
+      "correta": "D",
+      "explicacao": "Agrupando extremos: (1+9)=10, (3+7)=10, sobra o 5. Total: 10 + 10 + 5 = 25.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "variação da soma",
+      "enunciado": "Uma soma de três parcelas resulta em 1.000. Se a primeira parcela aumenta 120, a segunda diminui 80 e a terceira aumenta 50, qual será a nova soma?",
+      "alternativas": [
+        "1.100",
+        "1.000",
+        "1.150",
+        "1.090",
+        "1.050"
+      ],
+      "correta": "D",
+      "explicacao": "A variação total é +120 - 80 + 50 = +90. A nova soma é 1.000 + 90 = 1.090.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "soma de sequências",
+      "enunciado": "Um engenheiro deve somar a quantidade de tijolos em 10 pilhas, onde a primeira tem 100 e cada pilha seguinte tem 10 a mais que a anterior. Qual o total?",
+      "alternativas": [
+        "1.550",
+        "1.650",
+        "1.750",
+        "1.850",
+        "1.450"
+      ],
+      "correta": "E",
+      "explicacao": "A sequência é 100, 110, 120, 130, 140, 150, 160, 170, 180, 190. Agrupando: (100+190)=290, (110+180)=290, (120+170)=290, (130+160)=290, (140+150)=290. 5 pares de 290 = 1.450.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "algoritmo da adição",
+      "enunciado": "Ao somar 999 + 99 + 9, qual é o valor total?",
+      "alternativas": [
+        "1.107",
+        "1.007",
+        "1.100",
+        "1.117",
+        "1.097"
+      ],
+      "correta": "A",
+      "explicacao": "999 + 1 = 1.000, sobra 8. 99 + 1 = 100, sobra 8. 9 + 8 = 17. Total: 1.000 + 100 + 7 = 1.107.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "propriedades da adição",
+      "enunciado": "Se a + b = 50 e c + d = 20, qual o valor de (a + c) + (b + d)?",
+      "alternativas": [
+        "60",
+        "100",
+        "70",
+        "90",
+        "80"
+      ],
+      "correta": "C",
+      "explicacao": "Pelas propriedades comutativa e associativa, podemos reorganizar (a + c) + (b + d) como (a + b) + (c + d). Logo, 50 + 20 = 70.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "variação da soma",
+      "enunciado": "Em uma conta de somar três parcelas, se a soma é 500 e você dobra todas as parcelas, o que acontece com a soma?",
+      "alternativas": [
+        "Permanece 500",
+        "Aumenta 500",
+        "Triplica para 1.500",
+        "Quadruplica para 2.000",
+        "Dobra para 1.000"
+      ],
+      "correta": "E",
+      "explicacao": "Se a = a1+a2+a3 = 500, então 2*a1 + 2*a2 + 2*a3 = 2*(a1+a2+a3) = 2*500 = 1.000.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "soma de sequências",
+      "enunciado": "Qual a soma dos números de 10 a 20 (10+11+12+13+14+15+16+17+18+19+20)?",
+      "alternativas": [
+        "150",
+        "160",
+        "165",
+        "155",
+        "170"
+      ],
+      "correta": "C",
+      "explicacao": "Temos 11 números. Pares: (10+20)=30, (11+19)=30, (12+18)=30, (13+17)=30, (14+16)=30. Sobra o 15. Total: 5*30 + 15 = 150 + 15 = 165.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "problemas de adição",
+      "enunciado": "Uma obra utiliza 3 tipos de materiais. O custo do tipo A é 450, o do tipo B é o dobro de A, e o do tipo C é a soma de A e B. Qual o custo total?",
+      "alternativas": [
+        "4.050",
+        "1.800",
+        "3.600",
+        "2.700",
+        "3.150"
+      ],
+      "correta": "D",
+      "explicacao": "A=450. B=900. C=450+900=1.350. Total: 450 + 900 + 1.350 = 2.700.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "propriedades da adição",
+      "enunciado": "A soma S = 1 + 2 + 3 + ... + 99. Qual o valor de S?",
+      "alternativas": [
+        "4.950",
+        "5.050",
+        "4.850",
+        "5.000",
+        "4.900"
+      ],
+      "correta": "A",
+      "explicacao": "Existem 99 números. Pares de 1+99=100. Temos 49 pares de 100 e sobra o 50. (49 * 100) + 50 = 4.900 + 50 = 4.950.",
+      "fonte": "gemini"
     }
   ]
 }

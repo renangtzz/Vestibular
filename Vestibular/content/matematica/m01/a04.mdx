@@ -1,0 +1,299 @@
+export const meta = {
+  objetivos: [
+    "Compreender a multiplicação como a adição de parcelas iguais",
+    "Identificar os elementos da multiplicação: fatores e produto",
+    "Aplicar as propriedades comutativa, associativa, distributiva e dos elementos neutro e nulo",
+    "Dominar o algoritmo da multiplicação com números de múltiplos algarismos",
+  ],
+  duracaoMin: 25,
+  assuntos: [
+    "multiplicação",
+    "fatores e produto",
+    "propriedades da multiplicação",
+    "algoritmo da multiplicação",
+  ],
+  preRequisitos: ["matematica-m01-a02"],
+};
+
+## Para que serve
+
+Na Engenharia Civil, a multiplicação é a ferramenta que transforma contas longas e repetitivas em operações rápidas e precisas. Se você precisa encomendar sacos de cimento para 15 pilares idênticos e cada pilar exige 8 sacos, você não precisa somar o número 8 quinze vezes. A multiplicação encurta o caminho e fornece a resposta exata.
+
+<Destaque tipo="engenharia">
+O cálculo de áreas de terrenos, o volume de peças estruturais de concreto, a estimativa do peso total de armaduras de aço e o orçamento global de uma obra dependem diretamente da multiplicação.
+</Destaque>
+
+## O que é a multiplicação?
+
+A **multiplicação** é uma forma simplificada de escrever a adição de várias parcelas iguais. 
+
+Imagine que um caminhão entrega 4 paletes de tijolos na obra, e cada palete contém 250 tijolos. Para saber a quantidade total de tijolos, podemos fazer uma adição:
+
+$$
+250 + 250 + 250 + 250 = 1000
+$$
+
+Note que a parcela $250$ se repete $4$ vezes. Em vez de somar repetidamente, escrevemos a operação de multiplicação:
+
+$$
+4 \cdot 250 = 1000 \quad \text{ou} \quad 4 \times 250 = 1000
+$$
+
+### Nomenclatura dos termos
+
+Na operação $a \cdot b = c$:
+- Os números $a$ e $b$ que estão sendo multiplicados são chamados de **fatores**.
+- O resultado $c$ é chamado de **produto**.
+
+$$
+\underbrace{4}_{\text{Fator}} \cdot \underbrace{250}_{\text{Fator}} = \underbrace{1000}_{\text{Produto}}
+$$
+
+Sempre que você ler termos como "o produto de dois números" ou "o dobro" (multiplicar por 2), "o triplo" (multiplicar por 3) e "o quádruplo" (multiplicar por 4), saiba que estamos tratando de uma multiplicação.
+
+## Propriedades da multiplicação
+
+As propriedades da multiplicação são regras fundamentais que ajudam a simplificar contas e a resolver equações complexas na faculdade.
+
+### 1. Propriedade comutativa
+A ordem dos fatores não altera o produto. Multiplicar $a \cdot b$ gera o mesmo resultado que $b \cdot a$.
+
+$$
+5 \cdot 3 = 15 \quad \text{e} \quad 3 \cdot 5 = 15
+$$
+
+Na prática: calcular a área de um cômodo retangular de $4\text{ m}$ por $6\text{ m}$ dá o mesmo resultado que calcular $6\text{ m}$ por $4\text{ m}$ ($24\text{ m}^2$).
+
+### 2. Propriedade associativa
+Quando multiplicamos três ou mais fatores, a ordem em que agrupamos os fatores não altera o produto final:
+
+$$
+(a \cdot b) \cdot c = a \cdot (b \cdot c)
+$$
+
+Por exemplo, para calcular o volume de um bloco de concreto com $2\text{ m}$ de largura, $3\text{ m}$ de comprimento e $4\text{ m}$ de altura:
+
+$$
+(2 \cdot 3) \cdot 4 = 6 \cdot 4 = 24\text{ m}^3
+$$
+
+$$
+2 \cdot (3 \cdot 4) = 2 \cdot 12 = 24\text{ m}^3
+$$
+
+### 3. Elemento neutro
+O número $1$ é o elemento neutro da multiplicação. Qualquer número multiplicado por $1$ resulta nele mesmo:
+
+$$
+a \cdot 1 = a
+$$
+
+Exemplo: $47 \cdot 1 = 47$.
+
+### 4. Elemento nulo
+O número $0$ é o elemento nulo da multiplicação. Qualquer número multiplicado por $0$ resulta em zero:
+
+$$
+a \cdot 0 = 0
+$$
+
+Exemplo: $128 \cdot 0 = 0$.
+
+### 5. Propriedade distributiva
+A propriedade distributiva relaciona a multiplicação com a adição (ou subtração). Multiplicar um número por uma soma é o mesmo que multiplicar esse número por cada parcela e somar os resultados:
+
+$$
+a \cdot (b + c) = a \cdot b + a \cdot c
+$$
+
+$$
+a \cdot (b - c) = a \cdot b - a \cdot c
+$$
+
+<Exemplo titulo="Aplicando a propriedade distributiva">
+Como calcular $7 \cdot 12$ mentalmente usando a distribuição?
+
+Podemos decompor o número $12$ como $(10 + 2)$:
+
+$$
+7 \cdot 12 = 7 \cdot (10 + 2)
+$$
+
+Agora aplicamos a distributiva multiplicando $7$ por cada parte:
+
+$$
+7 \cdot 10 + 7 \cdot 2 = 70 + 14 = 84
+$$
+
+Essa técnica é muito útil para cálculos mentais rápidos no canteiro de obras.
+</Exemplo>
+
+<MiniQuiz
+  pergunta="Qual propriedade justifica a igualdade 4 × (10 + 5) = 40 + 20 = 60?"
+  alternativas={[
+    "Propriedade Comutativa",
+    "Propriedade Associativa",
+    "Propriedade Distributiva",
+    "Elemento Neutro"
+  ]}
+  correta={2}
+  explicacao="A propriedade distributiva permite 'distribuir' a multiplicação sobre os termos da adição: 4 × 10 + 4 × 5."
+/>
+
+## Visualizando a variação proporcional
+
+A multiplicação expressa uma relação de proporcionalidade direta. Se o custo unitário de um tubo de PVC é fixo, o custo total aumenta de forma diretamente proporcional à quantidade comprada.
+
+No gráfico interativo abaixo, veja como o custo total ($y$) varia em função da quantidade de unidades ($x$) para diferentes preços unitários ($k$).
+
+<Grafico
+  titulo="Custo total em função da quantidade comprada"
+  funcoes={[{ expr: "k*x", rotulo: "Custo total = k · x" }]}
+  parametros={[{ nome: "k", rotulo: "Preço unitário (R$)", min: 5, max: 25, passo: 5, valor: 15 }]}
+  pontos={[{ x: 10, y: "10*k", rotulo: "10 unidades" }]}
+  x={[0, 20]}
+  y={[0, 500]}
+  rotuloX="Quantidade de tubos"
+  rotuloY="Custo total (R$)"
+/>
+
+## Multiplicação por potências de 10
+
+Multiplicar um número inteiro por $10$, $100$, $1.000$ ou qualquer outra potência de $10$ é extremamente simples no sistema decimal: basta acrescentar à direita do número a quantidade de zeros correspondente.
+
+- $35 \cdot 10 = 350$ (acrescentamos 1 zero)
+- $35 \cdot 100 = 3.500$ (acrescentamos 2 zeros)
+- $35 \cdot 1.000 = 35.000$ (acrescentamos 3 zeros)
+
+Se o número possuir parte decimal, a vírgula avança para a direita quantas casas forem os zeros:
+
+- $2{,}45 \cdot 10 = 24{,}5$
+- $2{,}45 \cdot 100 = 245$
+- $2{,}45 \cdot 1.000 = 2.450$
+
+## O algoritmo tradicional da multiplicação
+
+Para multiplicar números com dois ou mais algarismos, usamos o algoritmo de "armar a conta". A lógica consiste em multiplicar o primeiro fator por cada ordem (unidades, dezenas, centenas) do segundo fator e depois somar os resultados parciais.
+
+Vamos calcular $143 \cdot 25$:
+
+1. Escrevemos os números alinhados à direita:
+
+$$
+\begin{array}{r}
+143 \\
+\times \quad 25 \\
+\hline
+\end{array}
+$$
+
+2. Multiplicamos o número de cima ($143$) pelo algarismo das unidades do número de baixo ($5$):
+
+$$
+143 \cdot 5 = 715
+$$
+
+3. Multiplicamos o número de cima ($143$) pelo algarismo das dezenas do número de baixo ($2$, que representa $20$). Por isso, colocamos o resultado deslocado uma casa à esquerda (ou preenchemos a unidade com $0$):
+
+$$
+143 \cdot 20 = 2860
+$$
+
+4. Somamos os dois produtos parciais:
+
+$$
+\begin{array}{r}
+715 \\
++ \quad 2860 \\
+\hline
+3575
+\end{array}
+$$
+
+Portanto, $143 \cdot 25 = 3.575$.
+
+<Destaque tipo="atencao">
+Não se esqueça de somar as dezenas que "subiram" ao multiplicar cada ordem! Ao fazer $5 \cdot 3 = 15$, fica o $5$ na unidade e vai $1$ para a dezena. Na etapa seguinte, $5 \cdot 4 = 20$, somamos o $1$ que subiu, resultando em $21$.
+</Destaque>
+
+<Exemplo titulo="Cálculo de quantidade de blocos para uma alvenaria">
+Uma parede de vedação consome $16$ blocos cerâmicos por metro quadrado ($m^2$). Se a área total de alvenaria de um pavimento é de $235\text{ m}^2$, quantos blocos serão necessários no total?
+
+**Solução:**
+Devemos calcular o produto $235 \cdot 16$.
+
+1. Decompondo $16$ em $10 + 6$:
+
+$$
+235 \cdot 16 = 235 \cdot (6 + 10)
+$$
+
+2. Primeiro produto parcial ($235 \cdot 6$):
+
+$$
+235 \cdot 6 = (200 \cdot 6) + (30 \cdot 6) + (5 \cdot 6) = 1200 + 180 + 30 = 1410
+$$
+
+3. Segundo produto parcial ($235 \cdot 10$):
+
+$$
+235 \cdot 10 = 2350
+$$
+
+4. Soma dos produtos parciais:
+
+$$
+1410 + 2350 = 3760
+$$
+
+Serão necessários **3.760 blocos cerâmicos**.
+</Exemplo>
+
+<MiniQuiz
+  pergunta="Um galpão industrial possui 12 fileiras de colunas, e cada fileira contém 15 colunas. Quantas colunas existem no galpão?"
+  alternativas={[
+    "150",
+    "170",
+    "180",
+    "200"
+  ]}
+  correta={2}
+  explicacao="Calculamos 12 × 15. Usando a distributiva: 12 × (10 + 5) = 120 + 60 = 180 colunas."
+/>
+
+<Resumo>
+- A **multiplicação** é a operação que simplifica a soma repetida de parcelas iguais.
+- Os elementos da multiplicação são chamados de **fatores** e o resultado final é o **produto**.
+- A ordem dos fatores não altera o resultado (**propriedade comutativa**).
+- O agrupamento dos fatores não altera o resultado (**propriedade associativa**).
+- O número $1$ é o **elemento neutro** e o número $0$ é o **elemento nulo**.
+- A **propriedade distributiva** permite multiplicar um valor por termos somados ou subtraídos entre parênteses: $a \cdot (b + c) = a \cdot b + a \cdot c$.
+- Para multiplicar por $10$, $100$ ou $1.000$, basta acrescentar zeros ao número inteiro correspondente.
+</Resumo>
+
+<Cartoes itens={[
+  {
+    frente: "O que são fatores e produto na multiplicação?",
+    verso: "Fatores são os números que estão sendo multiplicados. Produto é o resultado final da operação."
+  },
+  {
+    frente: "O que enuncia a propriedade comutativa da multiplicação?",
+    verso: "A ordem dos fatores não altera o produto (a · b = b · a)."
+  },
+  {
+    frente: "Qual é o elemento neutro da multiplicação e por quê?",
+    verso: "É o número 1, pois qualquer número multiplicado por 1 resulta nele mesmo (a · 1 = a)."
+  },
+  {
+    frente: "Qual é o elemento nulo da multiplicação?",
+    verso: "É o número 0, pois qualquer número multiplicado por 0 resulta em 0 (a · 0 = 0)."
+  },
+  {
+    frente: "Como funciona a propriedade distributiva?",
+    verso: "Multiplica-se o fator externo por cada um dos termos internos do parênteses: a · (b + c) = a · b + a · c."
+  },
+  {
+    frente: "Como multiplicar um número inteiro por 100 de forma rápida?",
+    verso: "Basta acrescentar dois zeros à direita do número inteiro."
+  }
+]} />

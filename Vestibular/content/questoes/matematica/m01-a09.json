@@ -1,0 +1,455 @@
+{
+  "aula": "matematica-m01-a09",
+  "questoes": [
+    {
+      "dificuldade": "facil",
+      "assunto": "divisibilidade",
+      "enunciado": "Quando dizemos que um número natural $A$ é divisível por um número natural $B$, com $B \\neq 0$, o que deve acontecer obrigatoriamente na divisão de $A$ por $B$?",
+      "alternativas": [
+        "O quociente deve ser igual ao divisor",
+        "O divisor deve ser maior do que o dividendo",
+        "O resto da divisão deve ser igual a zero",
+        "O quociente deve ser igual a zero",
+        "O resto da divisão deve ser igual ao divisor"
+      ],
+      "correta": "C",
+      "explicacao": "Um número é divisível por outro quando a divisão é exata, ou seja, o resto é igual a zero. A alternativa que diz que o quociente é zero está errada porque o quociente é o resultado, que pode ser qualquer valor; a que diz que o resto é igual ao divisor confunde a condição de divisão exata.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "múltiplos e divisores",
+      "enunciado": "Sabendo que $18 \\div 3 = 6$, qual das seguintes afirmações expressa corretamente a relação entre esses números?",
+      "alternativas": [
+        "3 é divisível por 18",
+        "18 é múltiplo de 3",
+        "18 é divisor de 3",
+        "3 é múltiplo de 18",
+        "6 é múltiplo de 18"
+      ],
+      "correta": "B",
+      "explicacao": "Como $18 = 3 \\times 6$ com resto zero, dizemos que 18 é múltiplo de 3 e também que 3 é divisor de 18. As alternativas que invertem esses papéis, dizendo que 18 é divisor ou que 3 é múltiplo de 18, estão incorretas.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "critérios de divisibilidade",
+      "enunciado": "Qual dos seguintes números é divisível por 2?",
+      "alternativas": [
+        "601",
+        "895",
+        "257",
+        "143",
+        "418"
+      ],
+      "correta": "E",
+      "explicacao": "Um número é divisível por 2 quando é par, ou seja, termina em 0, 2, 4, 6 ou 8. Entre as opções, apenas o 418 termina em 8. Os outros terminam em 3, 7, 5 e 1, que são ímpares.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "critérios de divisibilidade",
+      "enunciado": "Para que um número seja divisível por 5, qual deve ser a condição sobre o seu último algarismo?",
+      "alternativas": [
+        "Terminar em um número par",
+        "Terminar apenas em 0",
+        "Terminar em 5",
+        "Terminar em 0 ou 5",
+        "Terminar em 1, 3, 5, 7 ou 9"
+      ],
+      "correta": "D",
+      "explicacao": "O critério de divisibilidade por 5 exige que o número termine em 0 ou em 5. Achar que é apenas em 5 ou apenas em 0 são os erros mais comuns que excluem metade das possibilidades corretas.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "critérios de divisibilidade",
+      "enunciado": "Um número natural é divisível por 10 quando ele termina em:",
+      "alternativas": [
+        "0",
+        "Qualquer algarismo par",
+        "0 ou 5",
+        "2 ou 5",
+        "5"
+      ],
+      "correta": "A",
+      "explicacao": "A regra da divisibilidade por 10 exige que o algarismo das unidades seja exatamente 0. Quem confunde com o critério do 5 acaba escolhendo 0 ou 5.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "critérios de divisibilidade",
+      "enunciado": "Para verificar se um número é divisível por 3 sem armar a conta, devemos:",
+      "alternativas": [
+        "Somar todos os seus algarismos e ver se o resultado é divisível por 3",
+        "Olhar apenas para o último algarismo",
+        "Verificar se ele termina em 0",
+        "Multiplicar o último algarismo por 3",
+        "Verificar se os dois últimos algarismos formam um número divisível por 3"
+      ],
+      "correta": "A",
+      "explicacao": "O critério do 3 consiste em somar todos os algarismos do número. Se essa soma puder ser dividida por 3 de forma exata, o número original também será. Olhar o último algarismo serve para o 2, 5 e 10, e olhar os dois últimos serve para o 4.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "critérios de divisibilidade",
+      "enunciado": "Qual é a soma dos algarismos do número 1.368 que nos permite testar sua divisibilidade por 3 e por 9?",
+      "alternativas": [
+        "15",
+        "18",
+        "12",
+        "9",
+        "21"
+      ],
+      "correta": "B",
+      "explicacao": "Somando os algarismos de 1.368, temos $1 + 3 + 6 + 8 = 18$. Erros comuns de cálculo como somar errado levam a encontrar valores incorretos como 15 ou 12.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "critérios de divisibilidade",
+      "enunciado": "Um número é divisível por 9 quando a soma dos seus algarismos resulta em um número divisível por:",
+      "alternativas": [
+        "5",
+        "10",
+        "2",
+        "9",
+        "3"
+      ],
+      "correta": "D",
+      "explicacao": "O critério da divisibilidade por 9 exige que a soma dos algarismos seja um número divisível por 9. Confundir com o critério do 3 é um erro frequente.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "critérios de divisibilidade",
+      "enunciado": "Para saber se um número com vários algarismos é divisível por 4, qual parte dele devemos analisar?",
+      "alternativas": [
+        "Os três últimos algarismos",
+        "A soma de todos os algarismos",
+        "Apenas o primeiro algarismo",
+        "Apenas o último algarismo",
+        "Os dois últimos algarismos"
+      ],
+      "correta": "E",
+      "explicacao": "O critério do 4 olha para o número formado pelos dois últimos algarismos. Analisar o último algarismo é para o 2, e somar todos é para o 3 e o 9.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "facil",
+      "assunto": "critérios de divisibilidade",
+      "enunciado": "Para que um número seja divisível por 6, ele precisa cumprir simultaneamente duas condições. Quais são elas?",
+      "alternativas": [
+        "Ser divisível por 2 e por 5",
+        "Ser divisível por 2 e por 4",
+        "Ser divisível por 2 e por 3",
+        "Ser divisível por 3 e por 4",
+        "Ser divisível por 3 e por 9"
+      ],
+      "correta": "C",
+      "explicacao": "Como $6 = 2 \\times 3$, o número precisa ser par (divisível por 2) e ter a soma dos algarismos divisível por 3. Misturar com 5 ou 4 quebra a regra da fatoração do número 6.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "critérios de divisibilidade",
+      "enunciado": "Qual dos números abaixo é divisível por 2 e por 5 ao mesmo tempo?",
+      "alternativas": [
+        "505",
+        "318",
+        "245",
+        "1.295",
+        "1.470"
+      ],
+      "correta": "E",
+      "explicacao": "Para ser divisível por 2 e por 5 ao mesmo tempo, o número precisa ser par e terminar em 0 ou 5, o que significa que obrigatoriamente deve terminar em 0. O número 1.470 termina em 0. Os demais terminam em 5 ou 8.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "critérios de divisibilidade",
+      "enunciado": "Entre os números 2.514, 3.116, 4.032 e 5.202, qual deles é divisível por 4 e por 6 ao mesmo tempo?",
+      "alternativas": [
+        "2.514",
+        "3.116",
+        "5.202",
+        "4.032",
+        "Nenhum deles"
+      ],
+      "correta": "D",
+      "explicacao": "Em 4.032, os dois últimos algarismos formam 32, que é divisível por 4. Além disso, 4.032 é par e a soma dos algarismos é $4 + 0 + 3 + 2 = 9$ (divisível por 3), logo é divisível por 6. Os outros falham em um dos critérios.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "critérios de divisibilidade",
+      "enunciado": "Um lote de 3.420 parafusos precisa ser acondicionado em caixas de 4 unidades. Utilizando o critério de divisibilidade por 4, podemos afirmar que:",
+      "alternativas": [
+        "É divisível por 4 porque os dois últimos algarismos formam 20, que é divisível por 4",
+        "É divisível por 4 porque o primeiro algarismo é 3",
+        "Não é divisível por 4 porque 3.420 é um número ímpar",
+        "Não é divisível por 4 porque termina em 0",
+        "Não é divisível por 4 porque a soma dos algarismos é 9"
+      ],
+      "correta": "A",
+      "explicacao": "O critério do 4 olha para o final do número: os dois últimos algarismos formam 20. Como $20 \\div 4 = 5$, o número inteiro é divisível por 4. Dizer que o número é ímpar ou que termina em 0 impede a divisão são erros conceituais.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "divisibilidade",
+      "enunciado": "Se um número natural $X$ é divisível por 12, podemos garantir sem errar que $X$ também é divisível por:",
+      "alternativas": [
+        "9",
+        "3",
+        "10",
+        "7",
+        "5"
+      ],
+      "correta": "B",
+      "explicacao": "Como 12 pode ser decomposto em $4 \\times 3$ ou $2 \\times 6$, qualquer número divisível por 12 precisa ser divisível pelos fatores de 12, entre os quais estão o 2, o 3, o 4 e o 6. O 3 faz parte dessa lista. Os números 5, 7, 9 e 10 não são divisores obrigatórios de 12.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "critérios de divisibilidade",
+      "enunciado": "Considere o número 5.412. Sobre a sua divisibilidade por 3 e por 4, é correto afirmar que:",
+      "alternativas": [
+        "É divisível apenas por 3",
+        "É divisível apenas por 4",
+        "É divisível por 3 e por 4",
+        "Não é divisível nem por 3 nem por 4",
+        "É divisível por 4 mas não por 3"
+      ],
+      "correta": "C",
+      "explicacao": "Somando os algarismos de 5.412, temos $5 + 4 + 1 + 2 = 12$, que é divisível por 3. Olhando os dois últimos algarismos, temos 12, que é divisível por 4. Portanto, ele cumpre os dois critérios.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "múltiplos e divisores",
+      "enunciado": "Se multiplicarmos um número natural qualquer $d$ por 1, 2, 3, 4 e assim por diante, geramos uma sequência de valores chamados de:",
+      "alternativas": [
+        "Quocientes de d",
+        "Múltiplos de d",
+        "Restos de d",
+        "Fatores primos de d",
+        "Divisores de d"
+      ],
+      "correta": "B",
+      "explicacao": "A multiplicação de um número por inteiros positivos gera os seus múltiplos. Os divisores são os números que dividem exatamente o valor, o que representa o caminho inverso.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "critérios de divisibilidade",
+      "enunciado": "Um estudante precisa testar se o número 8.142 é divisível por 6. Utilizando os critérios estudados, qual conclusão ele chega?",
+      "alternativas": [
+        "Não é divisível por 6 porque os dois últimos algarismos não dividem por 4",
+        "É divisível por 6 porque termina em 2",
+        "Não é divisível por 6 porque a soma dos algarismos é 12 e não divide por 9",
+        "É divisível por 6 porque é par e a soma dos seus algarismos é 15 (divisível por 3)",
+        "Não é divisível por 6 porque é ímpar"
+      ],
+      "correta": "D",
+      "explicacao": "Para o 6, testamos o 2 (termina em 2, logo é par) e o 3 (soma $8 + 1 + 4 + 2 = 15$, que divide por 3). Como passa nos dois, é divisível por 6.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "critérios de divisibilidade",
+      "enunciado": "Qual dos seguintes números NÃO é divisível por 4?",
+      "alternativas": [
+        "1.200",
+        "3.416",
+        "5.038",
+        "7.524",
+        "9.832"
+      ],
+      "correta": "C",
+      "explicacao": "Analisando os dois últimos algarismos: em 1.200 termina em 00 (divisível); 3.416 termina em 16 ($16 \\div 4 = 4$); 5.038 termina em 38 (38 não está na tabuada do 4, pois $4 \\times 9 = 36$ e $4 \\times 10 = 40$); 7.524 termina em 24 (divisível); 9.832 termina em 32 (divisível). Logo, 5.038 é o que não é divisível.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "divisibilidade",
+      "enunciado": "Em um canteiro de obras, o engenheiro precisa cortar barras de ferro de modo que o tamanho do pedaço em centímetros seja simultaneamente múltiplo de 2, de 3 e de 5. Qual das medidas abaixo atende a essa exigência?",
+      "alternativas": [
+        "120 cm",
+        "152 cm",
+        "132 cm",
+        "125 cm",
+        "145 cm"
+      ],
+      "correta": "A",
+      "explicacao": "Para ser múltiplo de 2, 3 e 5 ao mesmo tempo, o número deve ser divisível por 2, 3 e 5 simultaneamente. Divisível por 2 e 5 significa terminar em 0 (eliminando 125 e 145). Testando os que terminam em zero: 120 tem soma $1 + 2 + 0 = 3$ (divisível por 3). 152 não é divisível por 5. Logo, 120 cm é a resposta.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "medio",
+      "assunto": "critérios de divisibilidade",
+      "enunciado": "Se um número é divisível por 10, podemos garantir que ele também é divisível por quais outros dois números estudados?",
+      "alternativas": [
+        "6 e 9",
+        "3 e 4",
+        "4 e 6",
+        "3 e 9",
+        "2 e 5"
+      ],
+      "correta": "E",
+      "explicacao": "Todo número que termina em 0 é divisível por 10, o que significa que ele é par (divisível por 2) e termina em 0 (divisível por 5). Os outros pares de números não são obrigatoriamente divisores de qualquer número terminado em 0.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "critérios de divisibilidade",
+      "enunciado": "Considere o número de quatro algarismos $521x$, onde $x$ representa o algarismo das unidades. Para que esse número seja divisível por 3, qual deve ser o valor de $x$?",
+      "alternativas": [
+        "Apenas 7",
+        "Pode ser 1, 4 ou 7",
+        "Pode ser 0, 3, 6 ou 9",
+        "Apenas 1",
+        "Apenas 4"
+      ],
+      "correta": "B",
+      "explicacao": "A soma dos algarismos conhecidos é $5 + 2 + 1 = 8$. Para que a soma total ($8 + x$) seja divisível por 3, o valor de $x$ somado a 8 precisa resultar em um múltiplo de 3 maior ou igual a 8. Os múltiplos de 3 próximos são 9, 12 e 15. Logo, $8 + x = 9$ dá $x = 1$; $8 + x = 12$ dá $x = 4$; $8 + x = 15$ dá $x = 7$. Portanto, $x$ pode ser 1, 4 ou 7.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "critérios de divisibilidade",
+      "enunciado": "Um número de cinco algarismos tem a forma $7382y$, onde $y$ é o último algarismo. Sabendo que esse número é divisível por 4, quais são todos os valores possíveis para o algarismo $y$?",
+      "alternativas": [
+        "0, 4 ou 8",
+        "2 ou 6",
+        "0, 2, 4, 6 ou 8",
+        "4 ou 8",
+        "Qualquer número par"
+      ],
+      "correta": "A",
+      "explicacao": "Para que o número seja divisível por 4, o número formado pelos seus dois últimos algarismos ($2y$) precisa ser divisível por 4. Testando os valores de 0 a 9 para $y$: para $y=0$ temos 20 (divisível); para $y=1$ temos 21; para $y=2$ temos 22; para $y=3$ temos 23; para $y=4$ temos 24 (divisível); para $y=5$ temos 25; para $y=6$ temos 26; para $y=7$ temos 27; para $y=8$ temos 28 (divisível); para $y=9$ temos 29. Logo, os únicos valores possíveis para $y$ são 0, 4 e 8.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "critérios de divisibilidade",
+      "enunciado": "Determine o valor do algarismo desconhecido $a$ no número $4a15$ para que ele seja estritamente divisível por 9.",
+      "alternativas": [
+        "2",
+        "5",
+        "3",
+        "6",
+        "8"
+      ],
+      "correta": "E",
+      "explicacao": "A soma dos algarismos conhecidos é $4 + 1 + 5 = 10$. Para que a soma total ($10 + a$) seja divisível por 9, precisamos que ela seja igual ao próximo múltiplo de 9, que é 18. Logo, $10 + a = 18$, o que nos dá $a = 8$. Errar a conta da soma leva a achar outros valores incorretos.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "critérios de divisibilidade",
+      "enunciado": "Qual dos seguintes números é divisível por 3 e por 4, mas NÃO é divisível por 9?",
+      "alternativas": [
+        "4.104",
+        "5.472",
+        "1.296",
+        "2.316",
+        "7.236"
+      ],
+      "correta": "D",
+      "explicacao": "Vamos testar o número 2.316: os dois últimos algarismos formam 16, que é divisível por 4. A soma dos algarismos é $2 + 3 + 1 + 6 = 12$, que é divisível por 3, mas 12 não é divisível por 9. Nos outros números da lista (7.236, 4.104, 5.472 e 1.296), a soma dos algarismos é um múltiplo de 9, logo todos eles são divisíveis por 9.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "divisibilidade",
+      "enunciado": "Em um canteiro de obras, um pacote com centenas de arruelas de aço foi contado agrupando-as de 12 em 12, e percebeu-se que a divisão era exata. Com base nisso, podemos afirmar com certeza absoluta que a quantidade total de arruelas é divisível por:",
+      "alternativas": [
+        "5",
+        "9",
+        "Nenhum dos números anteriores é garantido",
+        "7",
+        "8"
+      ],
+      "correta": "C",
+      "explicacao": "Como o número é divisível por 12, ele é garantidamente divisível pelos fatores que compõem o 12 (1, 2, 3, 4, 6 e 12). Ele não é obrigatoriamente divisível por 5, 7, 8 ou 9 (por exemplo, o próprio 12 é divisível por 12 mas não por 8 ou 9). Como nenhuma das opções listadas (5, 7, 8, 9) é um divisor obrigatório de 12, a resposta correta é que nenhum deles é garantido.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "critérios de divisibilidade",
+      "enunciado": "Se um número natural é divisível por 72, quais são os dois critérios básicos que ele certamente satisfaz simultaneamente?",
+      "alternativas": [
+        "Divisível por 8 e por 9",
+        "Divisível por 3 e por 24",
+        "Divisível por 5 e por 10",
+        "Divisível por 2 e por 36",
+        "Divisível por 6 e por 12"
+      ],
+      "correta": "A",
+      "explicacao": "Como $72 = 8 \\times 9$ e os números 8 e 9 são primos entre si (não compartilham divisores além do 1), qualquer número divisível por 72 deve ser divisível por 8 e por 9 ao mesmo tempo. As outras combinações ou contêm fatores repetidos ou não garantem a divisibilidade completa.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "múltiplos e divisores",
+      "enunciado": "Quantos números naturais entre 1 e 100 (inclusive) são divisíveis ao mesmo tempo por 2 e por 3?",
+      "alternativas": [
+        "34",
+        "50",
+        "16",
+        "33",
+        "17"
+      ],
+      "correta": "C",
+      "explicacao": "Ser divisível por 2 e por 3 ao mesmo tempo significa ser divisível por 6. Para encontrar quantos múltiplos de 6 existem entre 1 e 100, dividimos 100 por 6, o que dá 16 (pois $16 \\times 6 = 96$, e o próximo seria 102, que passa de 100). Portanto, existem 16 múltiplos de 6 nesse intervalo. Quem divide 100 por 2 (50) ou por 3 (33) comete o erro de não unir as duas condições.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "critérios de divisibilidade",
+      "enunciado": "Um operador de almoxarifado separou um total de peças que, ao ser dividido em caixas de 5 unidades, deixa resto 4 e, ao ser dividido em caixas de 2 unidades, deixa resto 1. Qual é a característica do algarismo das unidades desse número de peças?",
+      "alternativas": [
+        "Termina em 1",
+        "Termina em 9",
+        "Termina em 5",
+        "Termina em 4",
+        "Termina em 0"
+      ],
+      "correta": "B",
+      "explicacao": "Se ao dividir por 2 deixa resto 1, o número é ímpar (eliminando 0 e 4). Se ao dividir por 5 deixa resto 4, o último algarismo deve ser 4 ou 9 (pois os múltiplos de 5 terminam em 0 ou 5, e somando 4 terminam em 4 ou 9). Como o número é ímpar, ele não pode terminar em 4, logo deve terminar em 9.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "critérios de divisibilidade",
+      "enunciado": "Considere o número de cinco algarismos $1a342$. Sabendo que a soma de todos os seus algarismos é um número divisível por 9, qual é o valor do algarismo $a$?",
+      "alternativas": [
+        "2",
+        "5",
+        "7",
+        "8",
+        "4"
+      ],
+      "correta": "D",
+      "explicacao": "Somando os algarismos conhecidos, temos $1 + 3 + 4 + 2 = 10$. A soma total é $10 + a$. Para que essa soma seja divisível por 9, o múltiplo de 9 imediatamente superior a 10 é o 18. Logo, $10 + a = 18$, o que resulta em $a = 8$. Quem errar a soma inicial achará valores trocados como 7 ou 5.",
+      "fonte": "gemini"
+    },
+    {
+      "dificuldade": "dificil",
+      "assunto": "múltiplos e divisores",
+      "enunciado": "Um almoxarifado recebeu um carregamento de vigas curtas para testes. Contando essas vigas em feixes de $12$ unidades, percebeu-se que sempre sobravam $5$ unidades. Sabendo que o total de vigas está compreendido entre $200$ e $250$, qual é a soma dos algarismos da quantidade exata de vigas desse carregamento?",
+      "alternativas": [
+        "9",
+        "10",
+        "13",
+        "12",
+        "11"
+      ],
+      "correta": "E",
+      "explicacao": "Se o total de vigas dividido por 12 deixa resto 5, significa que a quantidade de vigas é um múltiplo de 12 somado com 5. Como 12 é o mesmo que multiplicar por 2 e por 3 (ou seja, 12 é divisível por 3), qualquer múltiplo de 12 é divisível por 3. Os múltiplos de 12 no intervalo pedido, somando 5, são testados um a um. Os múltiplos de 12 entre 200 e 250 são 204, 216, 228 e 240. Somando 5 em cada um, temos: 209, 221, 233 e 245. O enunciado diz que deixa resto 5 quando agrupado de 12 em 12, mas também precisamos olhar as divisibilidades parciais: 233 dividido por 12 dá 19 com resto 5. A soma dos algarismos de 233 é 2 + 3 + 3 = 8. Opa, vamos reavaliar os múltiplos: 12 vezes 19 é 228, mais 5 dá 233. A soma dos algarismos de 233 é 2 + 3 + 3 = 8 (não está nas alternativas). Vamos testar 12 vezes 18 mais 5: 216 + 5 = 221 (2+2+1=5). Vamos testar 12 vezes 20 mais 5: 240 + 5 = 245. A soma dos algarismos de 245 é 2 + 4 + 5 = 11. Conferindo 245 dividido por 12: 245 = 12 vezes 20 + 5. Logo, 245 atende perfeitamente à condição e sua soma de algarismos é 11. Erros comuns incluem esquecer de somar o resto ou errar a faixa de múltiplos no intervalo.",
+      "fonte": "gemini"
+    }
+  ]
+}

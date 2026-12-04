@@ -77,7 +77,8 @@ export default async function PaginaAula({ params }: { params: Params }) {
       </div>
 
       {a.tipo === "conteudo" && (
-        <Cartao className="mt-12">
+        <section id="exercicios" className="mt-12 scroll-mt-8">
+        <Cartao>
           <h2 className="flex items-center gap-2 font-titulo text-lg font-semibold">
             <IconeTipo tipo="exercicios" size={18} className="text-marca" /> Exercícios desta aula
           </h2>
@@ -86,6 +87,7 @@ export default async function PaginaAula({ params }: { params: Params }) {
           </p>
           <IniciarExercicios modo="aula" aula={atual.id} />
         </Cartao>
+        </section>
       )}
 
       <footer className="mt-12 flex flex-col gap-8 border-t border-borda pt-8">
@@ -130,7 +132,7 @@ function CabecalhoAula({ meta }: { meta: MetaAula }) {
             {meta.preRequisitos.map((id, i) => {
               const p = getAulaPorId(id);
               return p ? (
-                <span key={id}>{i > 0 && ", "}<Link href={p.href} className="text-marca hover:underline">{p.aula.titulo}</Link></span>
+                <span key={id}>{i > 0 && ", "}<Link href={p.href} className="text-marca underline underline-offset-2">{p.aula.titulo}</Link></span>
               ) : null;
             })}
           </p>
@@ -160,7 +162,7 @@ function EmProducao() {
         <li>Exercícios de múltipla escolha (fácil, médio e difícil)</li>
       </ol>
       <p className="mt-4 text-sm text-texto-suave">
-        Veja um <Link href="/modelo-de-aula" className="text-marca hover:underline">exemplo do formato</Link>. Você já pode marcar a aula como concluída se estudou o assunto por outro material.
+        Veja um <Link href="/modelo-de-aula" className="text-marca underline underline-offset-2">exemplo do formato</Link>. Você já pode marcar a aula como concluída se estudou o assunto por outro material.
       </p>
     </Cartao>
   );

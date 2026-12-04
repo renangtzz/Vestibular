@@ -1,0 +1,244 @@
+export const meta = {
+  objetivos: [
+    "Identificar os elementos de uma expressão numérica e seus agrupadores",
+    "Resolver expressões respeitando a hierarquia de parênteses, colchetes e chaves",
+    "Calcular expressões que contenham potências e as quatro operações básicas",
+    "Traduzir situações práticas do dia a dia e da engenharia em expressões numéricas",
+  ],
+  duracaoMin: 25,
+  assuntos: [
+    "ordem das operações",
+    "parênteses",
+    "potências em expressões",
+    "parênteses, colchetes e chaves",
+    "montar expressões",
+  ],
+  preRequisitos: ["matematica-m01-a04", "matematica-m01-a05"],
+};
+
+## Para que serve
+
+No canteiro de obras, você raramente faz apenas uma conta isolada. Um engenheiro precisa calcular o custo diário somando aluguel de máquinas, diárias de operários e entrega de agregados. Tudo isso acontece ao mesmo tempo em uma única planilha de custos.
+
+Uma expressão numérica é a ferramenta matemática que organiza várias operações em uma linha contínua, garantindo que qualquer profissional chegue exatamente ao mesmo resultado final.
+
+<Destaque tipo="engenharia">
+O cálculo do volume total de concreto para sapatas de fundação com dimensões variadas, somado às perdas previstas em norma, é estruturado como uma grande expressão numérica antes de virar pedido para a usina.
+</Destaque>
+
+## O que é uma expressão numérica?
+
+Uma **expressão numérica** é uma sequência de números ligados por sinais de operação ($+$, $-$, $\cdot$, $\div$, potenciação). Ela representa um valor único, que descobrimos ao efetuar as operações passo a passo.
+
+Se você escrever:
+
+$$
+5 + 3 \cdot 2
+$$
+
+Poderia haver dúvida: somamos primeiro ($5 + 3 = 8$ e depois $8 \cdot 2 = 16$) ou multiplicamos primeiro ($3 \cdot 2 = 6$ e depois $5 + 6 = 11$)?
+
+Para evitar confusões, a Matemática estabeleceu convenções rígidas sobre a ordem das operações:
+1. Primeiro efetuamos multiplicações e divisões (na ordem em que aparecem, da esquerda para a direita).
+2. Depois efetuamos adições e subtrações (também da esquerda para a direita).
+
+Portanto, o valor correto é:
+
+$$
+5 + 3 \cdot 2 = 5 + 6 = 11
+$$
+
+## Sinais de agrupamento: parênteses, colchetes e chaves
+
+Quando queremos forçar uma operação a ser feita antes do seu turno natural, usamos **sinais de associação**. 
+
+Os sinais são resolvidos de dentro para fora:
+1. **Parênteses** $( \ )$: resolvem-se primeiro.
+2. **Colchetes** $[ \ ]$: resolvem-se em seguida, eliminando o que estava dentro deles.
+3. **Chaves** $\{ \ \}$: resolvem-se por último, antes de finalizar as contas externas.
+
+Veja a diferença que um par de parênteses faz na mesma conta anterior:
+
+$$
+(5 + 3) \cdot 2 = 8 \cdot 2 = 16
+$$
+
+Os parênteses indicam que a soma de $5 + 3$ precisava ser concluída antes da multiplicação por $2$.
+
+<Exemplo titulo="Resolvendo com parênteses, colchetes e chaves: 40 - { 10 + [ 8 + (6 - 2) × 3 ] }">
+Resolvemos de dentro para fora:
+
+1. Primeiro, os parênteses: $(6 - 2) = 4$.
+$$
+40 - \{ 10 + [ 8 + 4 \cdot 3 ] \}
+$$
+
+2. Dentro dos colchetes, a multiplicação tem prioridade sobre a soma: $4 \cdot 3 = 12$.
+$$
+40 - \{ 10 + [ 8 + 12 ] \}
+$$
+
+3. Terminamos os colchetes: $8 + 12 = 20$.
+$$
+40 - \{ 10 + 20 \}
+$$
+
+4. Resolvemos as chaves: $10 + 20 = 30$.
+$$
+40 - 30 = 10
+$$
+
+Resultado final: **10**.
+</Exemplo>
+
+<MiniQuiz
+  pergunta="Qual é o resultado da expressão 18 - 2 × (3 + 4)?"
+  alternativas={["112", "4", "32", "14"]}
+  correta={1}
+  explicacao="Primeiro resolvemos os parênteses: (3 + 4) = 7. A expressão fica 18 - 2 × 7. Depois a multiplicação: 2 × 7 = 14. Por fim, a subtração: 18 - 14 = 4."
+/>
+
+## Potências em expressões
+
+Quando a expressão contém potências (expoentes), elas têm prioridade máxima entre as operações aritméticas. 
+
+A hierarquia completa das operações fica:
+1. **Potenciação** (e raízes)
+2. **Multiplicação e divisão** (da esquerda para a direita)
+3. **Adição e subtração** (da esquerda para a direita)
+
+Lembre-se: sinais de associação (parênteses, colchetes e chaves) continuam mandando em tudo. Se houver uma potência dentro do parênteses, resolva-a; se houver uma conta dentro do parênteses elevada a uma potência fora, resolva o interior primeiro.
+
+$$
+(2 + 3)^2 = 5^2 = 25
+$$
+
+Diferente de:
+
+$$
+2 + 3^2 = 2 + 9 = 11
+$$
+
+<Exemplo titulo="Expressão com potência e agrupadores: 50 - [ 3 × 2³ + (10 - 2²) ]">
+Acompanhe a eliminação ordenada:
+
+1. Dentro dos parênteses, calculamos a potência: $2^2 = 4$.
+$$
+50 - [ 3 \cdot 2^3 + (10 - 4) ]
+$$
+
+2. Resolvemos os parênteses: $10 - 4 = 6$.
+$$
+50 - [ 3 \cdot 2^3 + 6 ]
+$$
+
+3. Dentro dos colchetes, calculamos a potência $2^3 = 2 \cdot 2 \cdot 2 = 8$.
+$$
+50 - [ 3 \cdot 8 + 6 ]
+$$
+
+4. Ainda nos colchetes, a multiplicação vem antes da soma: $3 \cdot 8 = 24$.
+$$
+50 - [ 24 + 6 ] = 50 - 30
+$$
+
+5. Subtração final:
+$$
+50 - 30 = 20
+$$
+</Exemplo>
+
+## Montando expressões a partir de problemas reais
+
+Na prática da Engenharia, os problemas não chegam prontos em formato de fórmula. Você lê a situação, identifica as quantidades, as repetições e organiza a linha de cálculo.
+
+Considere a seguinte situação:
+Uma concretagem requer uma taxa fixa de mobilização de caminhão de R$ 350,00, mais R$ 420,00 por metro cúbico ($x$) de concreto bombeado. Se a obra contratar $x$ metros cúbicos com um desconto de R$ 50,00 por metro cúbico caso o volume passe de 10 m³, como fica o custo total?
+
+Podemos modelar o custo direto por uma expressão dependente do volume. No gráfico abaixo, veja como o custo total $C(x)$ se comporta conforme variamos o custo do metro cúbico e o valor da taxa fixa de entrega.
+
+<Grafico
+  titulo="Custo total de concretagem: C = Fixo + Preço × Volume"
+  funcoes={[{ expr: "b + a*x", rotulo: "Custo total (R$)" }]}
+  parametros={[
+    { nome: "a", rotulo: "Preço do m³ (R$)", min: 300, max: 500, passo: 20, valor: 400 },
+    { nome: "b", rotulo: "Taxa fixa (R$)", min: 100, max: 600, passo: 50, valor: 350 }
+  ]}
+  x={[0, 15]}
+  y={[0, 7000]}
+  rotuloX="m³ de concreto"
+  rotuloY="Reais (R$)"
+/>
+
+<Exemplo titulo="Montando a expressão do consumo de tijolos">
+Um pedreiro assenta 3 paredes de 12 m² cada e 2 paredes menores de 8 m² cada. Sabe-se que cada metro quadrado consome 25 tijolos e que a obra prevê uma sobra de 50 tijolos para perdas. Quantos tijolos devem ser pedidos?
+
+Escrevemos a área total agrupada e multiplicamos pelo consumo unitário, somando a perda:
+
+$$
+\text{Total} = [ (3 \cdot 12) + (2 \cdot 8) ] \cdot 25 + 50
+$$
+
+Resolvendo passo a passo:
+1. Parênteses das áreas: $3 \cdot 12 = 36$ e $2 \cdot 8 = 16$.
+$$
+[ 36 + 16 ] \cdot 25 + 50
+$$
+2. Soma dos colchetes: $36 + 16 = 52\text{ m}^2$.
+$$
+52 \cdot 25 + 50
+$$
+3. Multiplicação do consumo: $52 \cdot 25 = 1300$.
+$$
+1300 + 50 = 1350
+$$
+
+Serão necessários **1.350 tijolos**.
+</Exemplo>
+
+<MiniQuiz
+  pergunta="Qual das seguintes expressões representa o dobro da soma de 15 com o quadrado de 3?"
+  alternativas={[
+    "2 × 15 + 3²",
+    "2 × (15 + 3²)",
+    "(2 × 15 + 3)²",
+    "2 + (15 + 3²)"
+  ]}
+  correta={1}
+  explicacao="O quadrado de 3 é 3². A soma de 15 com o quadrado de 3 é (15 + 3²). O dobro dessa soma inteira exige multiplicar todo o bloco por 2: 2 × (15 + 3²)."
+/>
+
+<Destaque tipo="atencao">
+A falta de parênteses altera completamente o resultado. Escrever $2 \cdot 15 + 3^2$ resulta em $30 + 9 = 39$, enquanto $2 \cdot (15 + 3^2)$ resulta em $2 \cdot (15 + 9) = 2 \cdot 24 = 48$.
+</Destaque>
+
+<Resumo>
+- Uma expressão numérica reúne números e operações que se condensam em um único valor final.
+- **Hierarquia de símbolos**: resolve-se primeiro o que está entre parênteses $( \ )$, depois entre colchetes $[ \ ]$ e por fim entre chaves $\{ \ \}$.
+- **Hierarquia de operações**: primeiro potências, depois multiplicações e divisões, e por fim adições e subtrações.
+- Operações de mesmo nível de prioridade são calculadas da esquerda para a direita.
+- Montar expressões exige traduzir frases do problema em blocos de operações unidos por agrupadores.
+</Resumo>
+
+<Cartoes itens={[
+  {
+    frente: "Qual é a ordem correta para eliminar os agrupadores em uma expressão?",
+    verso: "Primeiro os parênteses ( ), em seguida os colchetes [ ] e por último as chaves { }."
+  },
+  {
+    frente: "Em uma expressão sem parênteses com adição e multiplicação, qual operação tem prioridade?",
+    verso: "A multiplicação deve ser resolvida antes da adição."
+  },
+  {
+    frente: "Qual operação deve ser resolvida antes: uma multiplicação ou uma potência?",
+    verso: "A potenciação tem prioridade sobre a multiplicação."
+  },
+  {
+    frente: "O que significa resolver operações de mesma prioridade da esquerda para a direita?",
+    verso: "Significa efetuar as contas na sequência em que estão escritas, sem pular etapas adiante."
+  },
+  {
+    frente: "Como se traduz o triplo da soma entre 4 e 5 em uma expressão numérica?",
+    verso: "Escreve-se 3 × (4 + 5), usando parênteses para somar antes de multiplicar."
+  }
+]} />

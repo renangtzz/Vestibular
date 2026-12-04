@@ -1,0 +1,219 @@
+export const meta = {
+  objetivos: [
+    "Identificar os quatro elementos da divisão: dividendo, divisor, quociente e resto",
+    "Diferenciar divisão exata de divisão não exata",
+    "Aplicar a relação fundamental da divisão para conferir contas e encontrar termos desconhecidos",
+    "Resolver problemas práticos de divisão aplicados ao cotidiano e à Engenharia Civil",
+  ],
+  duracaoMin: 25,
+  assuntos: ["divisão exata", "resto da divisão", "relação fundamental da divisão", "problemas de divisão"],
+  preRequisitos: ["matematica-m01-a01", "matematica-m01-a03", "matematica-m01-a04"],
+};
+
+## Para que serve
+
+Dividir é uma das ideias mais práticas da matemática: serve para repartir uma quantidade em partes iguais ou para descobrir quantas vezes um valor cabe dentro de outro. Se você já sabe somar, subtrair e multiplicar, a divisão fecha esse conjunto básico de operações.
+
+<Destaque tipo="engenharia">
+No canteiro de obras, a divisão aparece o tempo todo. Você usa essa operação para calcular quantos caminhões-betoneira são necessários para concretar uma laje, definir quantas viagens um guincho fará com sacos de cimento ou distribuir armaduras ao longo de uma viga.
+</Destaque>
+
+## O que é a divisão e seus termos
+
+Imagine que você tem 14 capacetes de segurança e quer distribuí-los igualmente entre 3 equipes da obra. Cada equipe recebe 4 capacetes, e ainda sobram 2 no almoxarifado.
+
+Na matemática, escrevemos essa situação assim:
+
+$$
+14 \div 3 = 4 \quad \text{com resto } 2
+$$
+
+Em uma divisão inteira, cada número ocupa um papel bem definido e recebe um nome próprio:
+
+- **Dividendo ($D$):** é o total que você quer dividir. No exemplo, $D = 14$.
+- **Divisor ($d$):** é o número de partes iguais em que você divide o total (ou o tamanho de cada grupo). No exemplo, $d = 3$.
+- **Quociente ($q$):** é o resultado inteiro da divisão, ou seja, quanto cabe em cada parte. No exemplo, $q = 4$.
+- **Resto ($r$):** é o que sobra quando a divisão não fecha em partes exatas. No exemplo, $r = 2$.
+
+Você também pode encontrar a divisão escrita com dois pontos ($14 : 3$), com a barra ($14 / 3$) ou em forma de fração ($\frac{14}{3}$). Todas representam a mesma operação.
+
+## Divisão exata e resto da divisão
+
+Quando dividimos dois números naturais, existem apenas dois caminhos possíveis para o resto:
+
+1. **Divisão exata:** acontece quando não sobra nada, isto é, quando o resto é igual a zero ($r = 0$).
+   - Por exemplo, $20 \div 4 = 5$, com resto $0$, porque $4 \cdot 5 = 20$.
+2. **Divisão não exata:** acontece quando há sobra, ou seja, o resto é maior que zero ($r > 0$).
+   - Por exemplo, $23 \div 5 = 4$, com resto $3$, porque $5 \cdot 4 = 20$ e ainda faltam $3$ unidades para chegar a $23$.
+
+Existe uma regra fundamental sobre o tamanho do resto: ele precisa ser sempre **menor que o divisor**. Pense bem: se você dividiu capacetes para 3 equipes e sobraram 3 ou mais capacetes, ainda daria para entregar mais um capacete para cada equipe.
+
+Em linguagem matemática, para toda divisão inteira com divisor $d$ maior que zero, vale a condição:
+
+$$
+0 \le r < d
+$$
+
+<Destaque tipo="atencao">
+Ao terminar uma conta de divisão, olhe sempre para o resto. Se o resto for igual ou maior que o divisor, o quociente está pequeno demais e a conta precisa ser refeita.
+</Destaque>
+
+<MiniQuiz
+  pergunta="Em uma divisão inteira cujo divisor é 7, qual é o maior resto possível?"
+  alternativas={["7", "6", "8", "0"]}
+  correta={1}
+  explicacao="O resto precisa ser sempre menor que o divisor. Como o divisor é 7, os restos possíveis vão de 0 até 6. Portanto, o maior resto possível é 6."
+/>
+
+## A Relação Fundamental da Divisão
+
+A divisão e a multiplicação são operações inversas. Por isso, existe uma fórmula simples que conecta os quatro termos da divisão e serve tanto para tirar a prova real da conta quanto para descobrir um valor que está faltando:
+
+$$
+D = d \cdot q + r
+$$
+
+Em palavras: o **dividendo** é igual ao **divisor** vezes o **quociente**, somado ao **resto** (lembrando sempre que $0 \le r < d$).
+
+Vamos conferir essa fórmula no nosso exemplo dos capacetes ($D = 14$, $d = 3$, $q = 4$ e $r = 2$):
+
+$$
+3 \cdot 4 + 2 = 12 + 2 = 14
+$$
+
+Deu exatamente o dividendo inicial! Quando a divisão é exata ($r = 0$), a relação fica ainda mais curta: $D = d \cdot q$.
+
+<MiniQuiz
+  pergunta="Em uma conta de divisão, o divisor é 6, o quociente é 8 e o resto é 3. Qual é o dividendo?"
+  alternativas={["48", "51", "45", "54"]}
+  correta={1}
+  explicacao="Pela relação fundamental da divisão, D = d × q + r. Fazendo a conta: 6 × 8 + 3 = 48 + 3 = 51."
+/>
+
+Se pensarmos no caso da divisão exata ($q = D \div d$), podemos enxergar no gráfico como o quociente $q$ cresce de forma constante conforme aumentamos o dividendo $D$. Mova o controle do divisor $d$ e observe o que acontece com o resultado: quanto maior o divisor, menor fica o quociente.
+
+<Grafico
+  titulo="Quociente em função do dividendo (q = D ÷ d)"
+  funcoes={[{ expr: "x / d", rotulo: "Quociente q" }]}
+  parametros={[{ nome: "d", rotulo: "Divisor (d)", min: 1, max: 10, passo: 1, valor: 4 }]}
+  pontos={[{ x: 20, y: "20 / d", rotulo: "D = 20" }]}
+  x={[0, 40]}
+  y={[0, 20]}
+  rotuloX="Dividendo (D)"
+  rotuloY="Quociente (q)"
+/>
+
+## Por que não existe divisão por zero
+
+Você pode dividir zero por qualquer número diferente de zero. Se há $0$ sacos de cimento para dividir entre $5$ equipes, cada equipe recebe $0$ sacos:
+
+$$
+0 \div 5 = 0 \quad \text{pois } 5 \cdot 0 = 0
+$$
+
+O problema aparece quando o **zero está no divisor**. Veja o que acontece pela relação fundamental da divisão se tentarmos calcular $5 \div 0 = q$:
+
+$$
+0 \cdot q = 5
+$$
+
+Nenhum número multiplicado por zero dá $5$, porque todo número multiplicado por zero resulta em zero. Logo, essa divisão é **impossível**.
+
+E se tentarmos calcular $0 \div 0 = q$? Pela mesma regra, teríamos:
+
+$$
+0 \cdot q = 0
+$$
+
+Nesse caso, qualquer número ($1$, $10$, $500$, $0$) funcionaria no lugar de $q$. Como não existe uma resposta única e bem definida, dizemos que $0 \div 0$ é uma **indeterminação**.
+
+Por isso, guarde esta regra para toda a matemática: **o divisor nunca pode ser zero ($d \neq 0$)**.
+
+## O algoritmo da divisão passo a passo
+
+Para dividir números maiores sem calculadora, usamos o método da chave. A ideia é dividir o dividendo da esquerda para a direita, usando a tabuada (que vamos reforçar na próxima aula) e a subtração.
+
+Vamos resolver passo a passo a divisão de $735$ por $3$:
+
+1. **Olhe o primeiro algarismo da esquerda ($7$):** como $7$ é maior ou igual a $3$, já podemos começar por ele. Quantas vezes o $3$ cabe dentro do $7$? Cabe $2$ vezes, pois $3 \cdot 2 = 6$ (se usássemos $3$, daria $9$, que passa de $7$).
+2. **Subtraia para achar a primeira sobra:** escrevemos $2$ no quociente e fazemos $7 - 6 = 1$.
+3. **Baixe o próximo algarismo ($3$):** colocamos o $3$ ao lado da sobra $1$, formando o número $13$.
+4. **Divida o novo número ($13 \div 3$):** o $3$ cabe $4$ vezes dentro do $13$, pois $3 \cdot 4 = 12$. Escrevemos $4$ no quociente e subtraímos: $13 - 12 = 1$.
+5. **Baixe o último algarismo ($5$):** colocamos o $5$ ao lado do $1$, formando $15$.
+6. **Faça a divisão final ($15 \div 3$):** o $3$ cabe exatamente $5$ vezes em $15$, pois $3 \cdot 5 = 15$. Subtraímos $15 - 15 = 0$.
+
+Como não há mais algarismos para baixar e o resto foi $0$, encerramos a conta: $735 \div 3 = 245$, uma divisão exata. Conferindo pela relação fundamental: $3 \cdot 245 + 0 = 735$.
+
+E se o primeiro algarismo da esquerda for menor que o divisor? Nesse caso, juntamos os dois primeiros algarismos logo no começo, como veremos no próximo exemplo.
+
+## Problemas de divisão na prática
+
+Na hora de resolver um problema, fazer a conta certa é só metade do trabalho. A outra metade é interpretar o quociente e o resto de acordo com a realidade da situação.
+
+<Exemplo titulo="Distribuição de espaçamentos em uma viga de concreto">
+Uma viga de concreto armado tem 245 cm de comprimento útil para receber estribos de aço espaçados a cada 15 cm. Quantos espaçamentos completos de 15 cm cabem nesse trecho, quantos centímetros sobram e como conferir o resultado?
+
+**Passo 1: Identificar os termos**
+
+Queremos descobrir quantas vezes $15$ cabe em $245$. Portanto, o dividendo é $D = 245$ e o divisor é $d = 15$.
+
+**Passo 2: Executar a divisão pelo algoritmo**
+
+- Como o primeiro algarismo ($2$) é menor que $15$, pegamos os dois primeiros: $24$.
+- Em $24$, o $15$ cabe $1$ vez ($15 \cdot 1 = 15$). Subtraímos: $24 - 15 = 9$.
+- Baixamos o algarismo $5$ ao lado do $9$, formando $95$.
+- Em $95$, o $15$ cabe $6$ vezes, porque $15 \cdot 6 = 90$ (e $15 \cdot 7 = 105$, que passa de $95$).
+- Subtraímos: $95 - 90 = 5$.
+
+Assim, encontramos quociente $q = 16$ e resto $r = 5$.
+
+**Passo 3: Conferir pela relação fundamental**
+
+$$
+D = d \cdot q + r = 15 \cdot 16 + 5 = 240 + 5 = 245
+$$
+
+A conta está correta e o resto ($5$) é menor que o divisor ($15$).
+
+**Resposta:** cabem **16 espaçamentos completos** de 15 cm e sobram **5 cm**.
+</Exemplo>
+
+<Exemplo titulo="Transporte de sacos de cimento em um guincho">
+Um mestre de obras precisa subir 188 sacos de cimento para a laje superior de um prédio. O guincho suporta no máximo 12 sacos por viagem. Quantas viagens no total serão necessárias para levar toda a carga?
+
+**Passo 1: Montar a divisão**
+
+Dividimos o total de sacos ($D = 188$) pela capacidade de cada viagem ($d = 12$):
+
+- Pegamos $18$: o $12$ cabe $1$ vez em $18$ ($12 \cdot 1 = 12$), e sobram $18 - 12 = 6$.
+- Baixamos o $8$, formando $68$.
+- Em $68$, o $12$ cabe $5$ vezes, pois $12 \cdot 5 = 60$. Subtraímos: $68 - 60 = 8$.
+
+Resultado da divisão: quociente $q = 15$ e resto $r = 8$.
+
+**Passo 2: Interpretar o resto no problema**
+
+O guincho fará **15 viagens completas** levando 12 sacos em cada uma ($15 \cdot 12 = 180$ sacos). Porém, ainda restam $8$ sacos lá embaixo, que não podem ficar para trás.
+
+Para levar esses últimos $8$ sacos, o guincho precisará fazer **mais 1 viagem** (com carga menor que a máxima).
+
+**Resposta:** serão necessárias **16 viagens** no total (15 viagens com 12 sacos e 1 última viagem com 8 sacos).
+</Exemplo>
+
+<Resumo>
+- A divisão reparte um total em partes iguais ou mede quantas vezes uma quantidade cabe em outra.
+- Os quatro elementos da divisão são: dividendo ($D$), divisor ($d$), quociente ($q$) e resto ($r$).
+- Na divisão exata, o resto é zero ($r = 0$); na não exata, o resto é maior que zero e sempre menor que o divisor ($0 \le r < d$).
+- A Relação Fundamental da Divisão é $D = d \cdot q + r$, útil para conferir cálculos e descobrir termos desconhecidos.
+- O divisor nunca pode ser igual a zero ($d \neq 0$).
+- Em problemas práticos, é essencial interpretar o significado do quociente e do resto (às vezes o resto exige arredondar o número de viagens ou embalagens para cima).
+</Resumo>
+
+<Cartoes itens={[
+  { frente: "Quais são os quatro elementos da divisão?", verso: "Dividendo (D), divisor (d), quociente (q) e resto (r)." },
+  { frente: "O que é uma divisão exata?", verso: "É a divisão em que o resto é igual a zero (r = 0)." },
+  { frente: "Qual condição o resto deve obedecer em toda divisão inteira?", verso: "O resto deve ser maior ou igual a zero e menor que o divisor (0 ≤ r < d)." },
+  { frente: "Qual é a Relação Fundamental da Divisão?", verso: "Dividendo = Divisor × Quociente + Resto (D = d × q + r)." },
+  { frente: "Por que não podemos dividir um número por zero?", verso: "Porque dividir um número diferente de zero por zero é impossível, e dividir zero por zero não tem resposta única (é indeterminado)." },
+  { frente: "Se o divisor é 9, o quociente é 4 e o resto é 5, qual é o dividendo?", verso: "41, pois 9 × 4 + 5 = 36 + 5 = 41." }
+]} />

@@ -1,0 +1,281 @@
+export const meta = {
+  objetivos: [
+    "Identificar os termos da subtração e sua relação com a adição",
+    "Compreender por que a subtração não é comutativa nem associativa",
+    "Dominar o algoritmo da subtração com reagrupamento",
+    "Aplicar a subtração na resolução de problemas práticos e cálculo mental",
+  ],
+  duracaoMin: 25,
+  assuntos: ["termos da subtração", "propriedades da subtração", "algoritmo com reagrupamento", "relação fundamental"],
+  preRequisitos: ["matematica-m01-a01", "matematica-m01-a02"],
+};
+
+## Para que serve
+
+Na vida cotidiana e na construção civil, medir não é apenas somar elementos: é também descobrir o que resta, comparar grandezas e controlar perdas. Se você comprou 5.000 tijolos e utilizou 3.250 no primeiro pavimento, precisa saber imediatamente quantos sobraram no canteiro para planejar a próxima etapa.
+
+A subtração é a operação matemática que modela três situações fundamentais:
+1. **Retirar** uma quantidade de outra (quanto sobrou?).
+2. **Comparar** duas quantidades (quanto uma tem a mais que a outra?).
+3. **Completar** uma quantidade para atingir uma meta (quanto falta?).
+
+<Destaque tipo="engenharia">
+No gerenciamento de obras, a subtração é essencial para o controle de estoques, o cálculo de desníveis topográficos (cota superior menos cota inferior) e o balanço financeiro entre o orçamento previsto e o custo real executado.
+</Destaque>
+
+## Os termos e a ideia da subtração
+
+Na adição, juntamos parcelas para obter uma soma. Na subtração, partimos de um total e retiramos uma parte. Cada posição na conta possui um nome específico:
+
+$$
+\begin{aligned}
+a &\quad\rightarrow\quad \text{Minuendo (o valor total inicial)} \\
+-\; b &\quad\rightarrow\quad \text{Subtraendo (a quantidade que se retira)} \\
+\hline
+c &\quad\rightarrow\quad \text{Resto ou Diferença (o resultado)}
+\end{aligned}
+$$
+
+Escrevemos horizontalmente como $a - b = c$. 
+
+No conjunto dos números naturais ($\mathbb{N} = \{0, 1, 2, 3, \dots\}$), a subtração só é possível quando o minuendo é maior ou igual ao subtraendo ($a \ge b$). Se tentarmos tirar 8 unidades de 5 no conjunto dos naturais, a operação não tem resposta dentro desse conjunto.
+
+A subtração é a **operação inversa** da adição. Isso significa que podemos desfazer uma subtração somando o que foi tirado:
+
+$$
+a - b = c \iff c + b = a
+$$
+
+Essa equivalência é chamada de **relação fundamental da subtração** ou, popularmente, "prova real".
+
+## Propriedades da subtração: o que ela NÃO pode fazer
+
+Na aula anterior, você viu que a adição tem propriedades muito convenientes: você pode trocar a ordem das parcelas (comutatividade) e agrupá-las de qualquer jeito (associatividade).
+
+Com a subtração, a história é diferente. Conhecer as regras significa também entender os limites da operação.
+
+### 1. A subtração NÃO é comutativa
+A ordem dos fatores altera o resultado:
+
+$$
+7 - 3 = 4
+$$
+
+No entanto, $3 - 7$ não resulta em 4 (e nem sequer existe no conjunto dos números naturais). Portanto:
+
+$$
+a - b \ne b - a \quad (\text{para } a \ne b)
+$$
+
+### 2. A subtração NÃO é associativa
+O modo como colocamos os parênteses muda totalmente o valor final. Veja o teste com os números 10, 5 e 2:
+
+- Fazendo $(10 - 5) - 2$:
+  $$
+  (10 - 5) - 2 = 5 - 2 = 3
+  $$
+- Fazendo $10 - (5 - 2)$:
+  $$
+  10 - (5 - 2) = 10 - 3 = 7
+  $$
+
+Como $3 \ne 7$, concluímos que:
+
+$$
+(a - b) - c \ne a - (b - c)
+$$
+
+### 3. Elemento neutro? Apenas à direita!
+O zero funciona como neutro se estiver no subtraendo:
+
+$$
+a - 0 = a
+$$
+
+Porém, se o zero estiver no minuendo, temos $0 - a$, que não resulta em $a$. Por não funcionar em ambos os lados, a subtração **não possui elemento neutro**.
+
+<MiniQuiz
+  pergunta="Um auxiliar de engenharia calculou (15 - 6) - 2 e obteve 7. Depois calculou 15 - (6 - 2) e obteve 11. Qual propriedade da matemática explica por que os resultados foram diferentes?"
+  alternativas={[
+    "A comutatividade da adição",
+    "A não associatividade da subtração",
+    "A existência do elemento neutro",
+    "O fechamento dos números naturais"
+  ]}
+  correta={1}
+  explicacao="A subtração não é associativa: mudar os parênteses altera a ordem em que as diferenças são calculadas, produzindo resultados distintos."
+/>
+
+## A subtração como função de consumo
+
+Podemos enxergar a subtração de forma dinâmica. Imagine um silo de cimento no canteiro com 100 toneladas. Conforme os dias passam e o cimento é consumido, o estoque restante diminui na mesma proporção do consumo.
+
+Se o consumo for de $x$ toneladas, o estoque final $y$ é dado por:
+
+$$
+y = S - x
+$$
+
+Observe no gráfico abaixo como a reta desce: quanto maior o subtraendo $x$ (consumo), menor o resto $y$ (estoque). Você pode alterar a capacidade inicial do silo no controle deslizante.
+
+<Grafico
+  titulo="Estoque restante de material em função do consumo"
+  funcoes={[{ expr: "S - x", rotulo: "Estoque restante = S - consumo" }]}
+  parametros={[{ nome: "S", rotulo: "Estoque inicial (t)", min: 50, max: 150, passo: 10, valor: 100 }]}
+  pontos={[{ x: 40, y: "S - 40", rotulo: "Consumo de 40 t" }]}
+  x={[0, 150]}
+  y={[0, 150]}
+  rotuloX="Consumo (t)"
+  rotuloY="Resto (t)"
+/>
+
+## O algoritmo da subtração com reagrupamento
+
+Para subtrair números com dois ou mais algarismos, armamos a conta alinhando as ordens: unidades sob unidades, dezenas sob dezenas, centenas sob centenas.
+
+Quando o algarismo do minuendo é menor do que o algarismo correspondente do subtraendo, fazemos o **reagrupamento** (o tradicional "pedir emprestado").
+
+Lembre-se do nosso sistema decimal:
+- 1 dezena = 10 unidades
+- 1 centena = 10 dezenas
+- 1 unidade de milhar = 10 centenas
+
+Ao tirar 1 da ordem imediatamente superior à esquerda, esse 1 chega na ordem atual valendo 10.
+
+<Exemplo titulo="Subtrair com reagrupamento simples: 82 - 37">
+Armamos a conta alinhando as ordens:
+
+$$
+\begin{array}{r@{\quad}l}
+  82 & \text{(8 dezenas e 2 unidades)} \\
+-\; 37 & \text{(3 dezenas e 7 unidades)} \\
+\hline
+\end{array}
+$$
+
+**Passo 1: Coluna das unidades**
+Temos 2 unidades e precisamos retirar 7. Como 2 é menor que 7, trocamos 1 das 8 dezenas por 10 unidades:
+- As 8 dezenas viram 7 dezenas.
+- As 2 unidades ganham 10 e viram 12 unidades.
+
+Subtraímos: $12 - 7 = 5$.
+
+**Passo 2: Coluna das dezenas**
+Restaram 7 dezenas no minuendo. Subtraímos as 3 dezenas do subtraendo:
+$$
+7 - 3 = 4
+$$
+
+Resultado final:
+$$
+82 - 37 = 45
+$$
+
+**Verificação (prova real):**
+Somamos a diferença ao subtraendo: $45 + 37 = 82$. O cálculo está correto.
+</Exemplo>
+
+## Reagrupamento com zeros intermediários
+
+Um erro comum ocorre quando precisamos pedir emprestado, mas a ordem imediatamente à esquerda é zero. 
+
+Como o zero não tem nada para ceder diretamente, o empréstimo precisa vir da primeira ordem não nula mais à esquerda, propagando o reagrupamento ordem por ordem.
+
+<Exemplo titulo="Subtrair com zeros no minuendo: 1.004 - 368">
+Armamos a operação:
+
+$$
+\begin{array}{r@{\quad}l}
+  1.004 \\
+-\;\; 368 \\
+\hline
+\end{array}
+$$
+
+**Passo 1: Unidades**
+Não é possível tirar 8 de 4. Nas dezenas há 0 e nas centenas há 0. Buscamos na unidade de milhar (1).
+
+**Passo 2: Propagação do reagrupamento**
+1. O 1 da unidade de milhar vira 0, transformando-se em 10 centenas.
+2. Dessas 10 centenas, deixamos 9 centenas e passamos 1 centena (10 dezenas) para as dezenas.
+3. Dessas 10 dezenas, deixamos 9 dezenas e passamos 1 dezena (10 unidades) para as unidades.
+4. As 4 unidades agora são $10 + 4 = 14$ unidades.
+
+O minuendo foi reescrito como:
+- 0 milhares + 9 centenas ($900$) + 9 dezenas ($90$) + 14 unidades ($14$) = $1.004$.
+
+**Passo 3: Subtração coluna a coluna**
+- Unidades: $14 - 8 = 6$
+- Dezenas: $9 - 6 = 3$
+- Centenas: $9 - 3 = 6$
+- Milhares: $0 - 0 = 0$
+
+$$
+1.004 - 368 = 636
+$$
+
+**Prova real:**
+$$
+636 + 368 = 1.004
+$$
+</Exemplo>
+
+<MiniQuiz
+  pergunta="Ao efetuar a subtração 500 - 184, qual transformação correta ocorre no número 500 durante o reagrupamento?"
+  alternativas={[
+    "4 centenas, 9 dezenas e 10 unidades",
+    "4 centenas, 10 dezenas e 0 unidades",
+    "5 centenas, 9 dezenas e 10 unidades",
+    "3 centenas, 19 dezenas e 10 unidades"
+  ]}
+  correta={0}
+  explicacao="500 equivale a 5 centenas. Ao reagrupar para as unidades, cedemos 1 centena (ficam 4), que vira 10 dezenas; cedemos 1 dezena (ficam 9), que vira 10 unidades. Assim, 500 = 400 + 90 + 10."
+/>
+
+## Estratégias de cálculo mental para a subtração
+
+No canteiro de obras ou em cálculos rápidos de projeto, três técnicas mentais facilitam a subtração:
+
+### 1. Compensação (adicionar a mesma quantia aos dois termos)
+Se você somar o mesmo número ao minuendo e ao subtraendo, a diferença não muda:
+
+$$
+a - b = (a + k) - (b + k)
+$$
+
+Para calcular $83 - 39$, adicione 1 a ambos os termos para transformar o 39 em 40:
+$$
+83 - 39 = (83 + 1) - (39 + 1) = 84 - 40 = 44
+$$
+
+### 2. Decomposição do subtraendo
+Em vez de retirar tudo de uma vez, retire em etapas.
+
+Para calcular $154 - 67$:
+1. Subtraia 60: $154 - 60 = 94$.
+2. Subtraia 7: $94 - 7 = 87$.
+
+### 3. Pensar pelo complemento (quanto falta?)
+Transforme a subtração em uma pergunta de adição. De 368 para chegar a 400 faltam 32; de 400 para 1.004 faltam 604; logo $32 + 604 = 636$.
+
+<Destaque tipo="atencao">
+Sempre que o subtraendo terminar em 7, 8 ou 9, a compensação simplifica o cálculo. Por exemplo: $342 - 198 = (342 + 2) - (198 + 2) = 344 - 200 = 144$.
+</Destaque>
+
+<Resumo>
+- Os termos da subtração são **minuendo** ($a$), **subtraendo** ($b$) e **resto ou diferença** ($c$).
+- Relação fundamental: $a - b = c \iff c + b = a$ (a adição desfaz a subtração).
+- A subtração **não** é comutativa ($a - b \ne b - a$) e **não** é associativa ($(a - b) - c \ne a - (b - c)$).
+- O zero é neutro apenas à direita ($a - 0 = a$), portanto a operação não possui elemento neutro pleno.
+- No algoritmo com reagrupamento, 1 unidade de uma ordem superior converte-se em 10 unidades da ordem inferior.
+- Somar o mesmo valor ao minuendo e ao subtraendo mantém a diferença inalterada: $(a + k) - (b + k) = a - b$.
+</Resumo>
+
+<Cartoes itens={[
+  { frente: "Quais são os nomes dos três termos de uma subtração?", verso: "Minuendo (o total), Subtraendo (o que se retira) e Resto ou Diferença (o resultado)." },
+  { frente: "Qual é a relação fundamental da subtração (prova real)?", verso: "Minuendo menos Subtraendo é igual ao Resto se, e somente se, Resto mais Subtraendo for igual ao Minuendo." },
+  { frente: "A subtração é comutativa? Por quê?", verso: "Não. A ordem dos números altera o resultado: 7 - 3 = 4, mas 3 - 7 não resulta em 4 nos números naturais." },
+  { frente: "A subtração é associativa? Dê um exemplo.", verso: "Não. (10 - 5) - 2 = 3, enquanto 10 - (5 - 2) = 7. A mudança dos parênteses altera o resultado." },
+  { frente: "O que acontece ao somar um mesmo valor k ao minuendo e ao subtraendo?", verso: "A diferença permanece inalterada: (a + k) - (b + k) = a - b. Essa é a técnica da compensação." },
+  { frente: "O que significa reagrupar no algoritmo da subtração?", verso: "Significa trocar 1 unidade de uma ordem superior por 10 unidades da ordem imediatamente inferior." },
+]} />

@@ -69,12 +69,12 @@ export function Cartoes({ itens, titulo = "Cartões de memorização" }: { itens
             const v = virados.has(i);
             return (
               <li key={i} className="cartao-3d">
-                <button type="button" onClick={() => virar(i)} aria-pressed={v} aria-label={v ? `Resposta: ${c.verso}` : `Pergunta: ${c.frente}. Toque para virar.`} className={`cartao-giro relative min-h-32 w-full text-left ${v ? "virado" : ""}`}>
-                  <span className="cartao-face flex flex-col justify-between gap-3 rounded-cartao border border-borda bg-superficie p-4 hover:border-marca">
+                <button type="button" onClick={() => virar(i)} aria-pressed={v} className={`cartao-giro relative min-h-32 w-full text-left ${v ? "virado" : ""}`}>
+                  <span aria-hidden={v} className="cartao-face flex flex-col justify-between gap-3 rounded-cartao border border-borda bg-superficie p-4 hover:border-marca">
                     <span className="font-mono text-xs uppercase tracking-wider text-texto-fraco">Cartão {i + 1}</span>
                     <span className="font-medium">{c.frente}</span>
                   </span>
-                  <span className="cartao-face cartao-verso flex flex-col justify-between gap-3 rounded-cartao border border-marca bg-superficie-2 p-4">
+                  <span aria-hidden={!v} className="cartao-face cartao-verso flex flex-col justify-between gap-3 rounded-cartao border border-marca bg-superficie-2 p-4">
                     <span className="font-mono text-xs uppercase tracking-wider text-marca">Resposta</span>
                     <span>{c.verso}</span>
                   </span>
@@ -96,13 +96,13 @@ export function Cartoes({ itens, titulo = "Cartões de memorização" }: { itens
         <div className="mt-4">
           <p className="mb-2 font-mono text-xs text-texto-fraco">Faltam {fila.length} · lembrou {acertos} de {tentativas}</p>
           <div className="cartao-3d">
-            <button type="button" onClick={() => setVerso(!verso)} aria-label={verso ? `Resposta: ${itens[atual].verso}` : `Pergunta: ${itens[atual].frente}. Toque para virar.`} className={`cartao-giro relative min-h-44 w-full text-left ${verso ? "virado" : ""}`}>
-              <span className="cartao-face flex flex-col justify-center gap-3 rounded-cartao border border-borda bg-superficie p-6">
+            <button type="button" onClick={() => setVerso(!verso)} className={`cartao-giro relative min-h-44 w-full text-left ${verso ? "virado" : ""}`}>
+              <span aria-hidden={verso} className="cartao-face flex flex-col justify-center gap-3 rounded-cartao border border-borda bg-superficie p-6">
                 <span className="font-mono text-xs uppercase tracking-wider text-texto-fraco">Pergunta</span>
                 <span className="text-lg font-medium">{itens[atual].frente}</span>
                 <span className="text-xs text-texto-fraco">Toque para virar</span>
               </span>
-              <span className="cartao-face cartao-verso flex flex-col justify-center gap-3 rounded-cartao border border-marca bg-superficie-2 p-6">
+              <span aria-hidden={!verso} className="cartao-face cartao-verso flex flex-col justify-center gap-3 rounded-cartao border border-marca bg-superficie-2 p-6">
                 <span className="font-mono text-xs uppercase tracking-wider text-marca">Resposta</span>
                 <span className="text-lg">{itens[atual].verso}</span>
               </span>
